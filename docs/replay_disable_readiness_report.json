@@ -1,0 +1,1883 @@
+{
+  "schema_version": "foundation-replay-readiness-v1",
+  "generated_at_utc": "2026-02-25T10:59:58.813726Z",
+  "total_unique_axes": 234,
+  "tested_axes": 234,
+  "ready_axes": 234,
+  "ready_keys": [
+    "eng:foundation:quant:maaser_core::axis:sop",
+    "eng:foundation:quant:maaser_core::axis:repeated_add",
+    "eng:foundation:quant:maaser_core::axis:harmonious",
+    "eng:foundation:quant:maaser_core::axis:factor",
+    "eng:foundation:quant:maaser_core::axis:sequence_sum",
+    "eng:foundation:quant:maaser_core::axis:parity_sums",
+    "eng:foundation:quant:maaser_core::axis:big_mul_div",
+    "eng:foundation:quant:maaser_core::axis:comprehensive",
+    "eng:foundation:quant:counting_time_applied::axis:interval_count",
+    "eng:foundation:quant:counting_time_applied::axis:parity_count",
+    "eng:foundation:quant:counting_time_applied::axis:queue_rank",
+    "eng:foundation:quant:counting_time_applied::axis:pairings",
+    "eng:foundation:quant:counting_time_applied::axis:cuts_clips",
+    "eng:foundation:quant:counting_time_applied::axis:markers_spacing",
+    "eng:foundation:quant:counting_time_applied::axis:shapes_count_text",
+    "eng:foundation:quant:counting_time_applied::axis:work_rate",
+    "eng:foundation:quant:counting_time_applied::axis:clock_angles",
+    "eng:foundation:quant:counting_time_applied::axis:time_timeline",
+    "eng:foundation:quant:counting_time_applied::axis:finance_mix",
+    "foundation_probability_stats_count::a_sample_space",
+    "foundation_probability_stats_count::a_prob_basics",
+    "foundation_probability_stats_count::a_prob_complements_unknown",
+    "foundation_probability_stats_count::a_prob_compound",
+    "foundation_probability_stats_count::a_prob_without_replacement",
+    "foundation_probability_stats_count::a_counting_principle",
+    "foundation_probability_stats_count::a_statistics",
+    "foundation_probability_stats_count::a_perm_comb",
+    "foundation_probability_stats_count::a_hybrid",
+    "eng:foundation:quant:maaser_strategy_playbook::trial_filter_equation",
+    "eng:foundation:quant:maaser_strategy_playbook::equality_gate_trials",
+    "eng:foundation:quant:maaser_strategy_playbook::smart_constraints",
+    "eng:foundation:quant:maaser_strategy_playbook::visual_mapping_deltas",
+    "eng:foundation:quant:maaser_strategy_playbook::substitution_comparisons",
+    "eng:foundation:quant:maaser_strategy_playbook::strategy_selector",
+    "maaserCyclesPatterns::decision_gate",
+    "maaserCyclesPatterns::weekly_cycle_7",
+    "maaserCyclesPatterns::hourly_cycle_24",
+    "maaserCyclesPatterns::periodic_indexing",
+    "maaserCyclesPatterns::units_digit_powers",
+    "maaserCyclesPatterns::pattern_filter_next_term",
+    "maaserCyclesPatterns::arithmetic_sequence",
+    "maaserCyclesPatterns::fraction_patterns",
+    "maaserCyclesPatterns::shape_patterns_text",
+    "maaserQuickOpsPlaybook::axis_decision_gate",
+    "maaserQuickOpsPlaybook::axis_shortcuts",
+    "maaserQuickOpsPlaybook::axis_division_workflows",
+    "maaserQuickOpsPlaybook::axis_decompose_7_11",
+    "maaserQuickOpsPlaybook::axis_canceling_fractions",
+    "maaserQuickOpsPlaybook::axis_harmonization",
+    "maaserQuickOpsPlaybook::axis_divisibility",
+    "maaserQuickOpsPlaybook::axis_primes_factorization",
+    "maaserQuickOpsPlaybook::axis_remainders_contracts",
+    "maaserQuickOpsPlaybook::axis_counting_units",
+    "maaserQuickOpsPlaybook::axis_conversions",
+    "maaserEquationsAlgebra::decisionGate",
+    "maaserEquationsAlgebra::linearBalance",
+    "maaserEquationsAlgebra::solutionCountIdentity",
+    "maaserEquationsAlgebra::fractionsEquations",
+    "maaserEquationsAlgebra::placeValueAddition",
+    "maaserEquationsAlgebra::systemsElimination",
+    "maaserEquationsAlgebra::compareReasoning",
+    "maaserEquationsAlgebra::inequalities",
+    "maaserEquationsAlgebra::sightCancel",
+    "maaserEquationsAlgebra::algebraIdentities",
+    "maaserEquationsAlgebra::slopeLines",
+    "maaserEquationsAlgebra::proportions",
+    "maaserEquationsAlgebra::lcmMeetings",
+    "maaserEquationsAlgebra::gcdTiling",
+    "maaserEquationsAlgebra::examMix",
+    "maaserDecimalsOps::dec_align_zeros",
+    "maaserDecimalsOps::dec_carry_borrow",
+    "maaserDecimalsOps::dec_mixed_ops_focus",
+    "maaserDecimalsOps::dec_int_minus_decimal",
+    "maaserDecimalsOps::dec_multiply_places",
+    "maaserDecimalsOps::dec_powers_places",
+    "maaserDecimalsOps::dec_compare_weight",
+    "maaserDecimalsOps::dec_compare_negatives",
+    "maaserDecimalsOps::dec_divide_weight",
+    "maaserDecimalsOps::dec_powers10_shift_units",
+    "maaserDecimalsOps::dec_round_options_word",
+    "maaserFractionsPlaybook::ax_addSub_unify",
+    "maaserFractionsPlaybook::ax_signs_mixed",
+    "maaserFractionsPlaybook::ax_simplify_early",
+    "maaserFractionsPlaybook::ax_mul_fractions",
+    "maaserFractionsPlaybook::ax_div_reciprocal",
+    "maaserFractionsPlaybook::ax_compound_ops",
+    "maaserFractionsPlaybook::ax_compare_fractions",
+    "maaserFractionsPlaybook::ax_between0and1_rules",
+    "maaserFractionsPlaybook::ax_fraction_equations",
+    "maaserFractionsPlaybook::ax_word_problems_remainder",
+    "maaserRootsRadicals::decisionGateway",
+    "maaserRootsRadicals::rootMeaningIndex",
+    "maaserRootsRadicals::famousRoots",
+    "maaserRootsRadicals::approximationRange",
+    "maaserRootsRadicals::simplifyRoots",
+    "maaserRootsRadicals::addSubtractRoots",
+    "maaserRootsRadicals::multiplyDivideRoots",
+    "maaserRootsRadicals::rationalizeConjugate",
+    "maaserRootsRadicals::decimalRoots",
+    "maaserRootsRadicals::radicalEquationsNthRoot",
+    "maaserExponents::speedBank",
+    "maaserExponents::decisionGate",
+    "maaserExponents::zeroExponent",
+    "maaserExponents::equalBase",
+    "maaserExponents::equalExponentOddEven",
+    "maaserExponents::sameExponentDifferentBase",
+    "maaserExponents::reverseEngineering",
+    "maaserExponents::powerOfPower",
+    "maaserExponents::sameBaseMulDiv",
+    "maaserExponents::factorizationGate",
+    "maaserExponents::signManagement",
+    "maaserExponents::negativeExponentFlip",
+    "maaserExponents::bigExponentBenchmark",
+    "maaserSpeedMotion::unitsGovernance",
+    "maaserSpeedMotion::sdtCore",
+    "maaserSpeedMotion::timeOfDay",
+    "maaserSpeedMotion::relativeMotion",
+    "maaserSpeedMotion::catchUp",
+    "maaserSpeedMotion::averageSpeed",
+    "maaserSpeedMotion::wheelRotations",
+    "maaserSpeedMotion::opsComparisons",
+    "maaserRatiosPercents::ratio_format_simplify",
+    "maaserRatiosPercents::convert_speed_bank",
+    "maaserRatiosPercents::percent_core_formula",
+    "maaserRatiosPercents::percent_of_value_forward",
+    "maaserRatiosPercents::whole_from_part_reverse",
+    "maaserRatiosPercents::percent_equations_compare",
+    "maaserRatiosPercents::percent_change_discounts",
+    "maaserRatiosPercents::units_and_tiny_percents",
+    "maaserRatiosPercents::visuals_shading_partition",
+    "maaserRatiosPercents::estimation_shortcuts",
+    "maaserPercentCommerce::pct_change",
+    "maaserPercentCommerce::pct_forward",
+    "maaserPercentCommerce::pct_reverse",
+    "maaserPercentCommerce::profit_loss",
+    "maaserPercentCommerce::bundles_weights",
+    "maaserPercentCommerce::compound",
+    "maaserPercentCommerce::compare_traps",
+    "maaserProportionsRatios::decision_tree",
+    "maaserProportionsRatios::direct_cross",
+    "maaserProportionsRatios::direct_scale",
+    "maaserProportionsRatios::inverse_direct",
+    "maaserProportionsRatios::units_governance",
+    "maaserProportionsRatios::fractions_decimals_percent",
+    "maaserProportionsRatios::max_whole_floor",
+    "maaserProportionsRatios::compound_three",
+    "maaserProportionsRatios::ratio_parts",
+    "maaserProportionsRatios::capacity_substitution",
+    "maaserArithmeticMean::mean_from_sum_count",
+    "maaserArithmeticMean::sum_from_mean_count",
+    "maaserArithmeticMean::mean_with_unknown_one_var",
+    "maaserArithmeticMean::mean_with_expressions_trap_n_is_value",
+    "maaserArithmeticMean::mean_with_two_equations",
+    "maaserArithmeticMean::consecutive_and_arithmetic_sequence_shortcuts",
+    "maaserArithmeticMean::mean_update_fixed_count_delta_rule",
+    "maaserArithmeticMean::add_remove_element_change_count",
+    "maaserArithmeticMean::combined_groups_weighted_mean",
+    "maaserGeometryDiagrams::tri_angles_classify",
+    "maaserGeometryDiagrams::tri_sides_classify",
+    "maaserGeometryDiagrams::coords_midpoint",
+    "maaserGeometryDiagrams::coords_distance",
+    "maaserGeometryDiagrams::arc_length_vs_measure",
+    "maaserGeometryDiagrams::arc_length_compute",
+    "maaserGeometryDiagrams::central_vs_inscribed",
+    "maaserGeometryDiagrams::comp_supp_algebra",
+    "maaserGeometryDiagrams::angle_bisector",
+    "maaserGeometryDiagrams::midsegment",
+    "maaserGeometryDiagrams::parallel_proportionality",
+    "maaserGeometryDiagrams::exterior_angles",
+    "maaserGeometryDiagrams::cyclic_quadrilateral",
+    "maaserGeometryDiagrams::polygons_regular_rules",
+    "maaserTrianglesGeometry::tri_inequality_gate",
+    "maaserTrianglesGeometry::pythagoras_core",
+    "maaserTrianglesGeometry::pythagoras_triples",
+    "maaserTrianglesGeometry::angle_side_decisions",
+    "maaserTrianglesGeometry::special_45_45_90",
+    "maaserTrianglesGeometry::special_30_60_90",
+    "maaserTrianglesGeometry::radicals_pythagoras",
+    "maaserTrianglesGeometry::congruence_mapping",
+    "maaserTrianglesGeometry::similarity_proportions",
+    "maaserTrianglesGeometry::area_height",
+    "maaserTrianglesGeometry::coordinate_triangles",
+    "maaserTrianglesGeometry::parallels_midpoints_area",
+    "maaserRectangle::rect_area_perimeter",
+    "maaserRectangle::rect_dimensions_from_constraints",
+    "maaserRectangle::rect_diagonals_pythagoras",
+    "maaserRectangle::rect_partitions_shading",
+    "maaserRectangle::rect_angles_quadrilaterals",
+    "maaserRectangle::rect_composites_counting",
+    "maaserSquareRhombus::axis_sq_area_side",
+    "maaserSquareRhombus::axis_sq_perimeter_inverse",
+    "maaserSquareRhombus::axis_sq_area_diagonal",
+    "maaserSquareRhombus::axis_sq_diagonal_props_angles",
+    "maaserSquareRhombus::axis_sq_vs_rhombus",
+    "maaserSquareRhombus::axis_equal_diagonal_risk",
+    "maaserSquareRhombus::axis_composite_squares_perimeter_area",
+    "maaserSquareRhombus::axis_shading_and_triangle_rules",
+    "maaserSquareRhombus::axis_units_tiling",
+    "maaserSquareRhombus::axis_rhombus_core",
+    "maaserSquareRhombus::axis_parallelogram_core",
+    "maaserSquareRhombus::axis_trapezoid_core",
+    "maaserSquareRhombus::axis_kite_core",
+    "maaserSquareRhombus::axis_shaded_areas_core",
+    "maaserCircleGeometry::axis_circle_pi_choice",
+    "maaserCircleGeometry::axis_circle_area_perimeter_conversion",
+    "maaserCircleGeometry::axis_circle_sector_angles",
+    "maaserCircleGeometry::axis_circle_inside_shapes",
+    "maaserCircleGeometry::axis_circle_tangent_angles",
+    "maaserCircleGeometry::axis_circle_composite_shading",
+    "maaserCircleGeometry::axis_circle_tangent_patterns",
+    "maaserCircleGeometry::axis_circle_shortcuts",
+    "maaserParallelTransversal::axis_alt_exterior_equal",
+    "maaserParallelTransversal::axis_alt_interior_equal",
+    "maaserParallelTransversal::axis_corresponding_equal",
+    "maaserParallelTransversal::axis_same_side_interior_180",
+    "maaserParallelTransversal::axis_support_straight_vertical",
+    "maaserParallelTransversal::axis_prove_parallel_reverse",
+    "maaserParallelTransversal::axis_parallel_with_triangle",
+    "maaserParallelTransversal::axis_parallel_with_quadrilateral",
+    "maaserParallelTransversal::axis_m_rule",
+    "maaserParallelTransversal::axis_around_point_360",
+    "maaserParallelTransversal::axis_comparison_strict",
+    "three_dim_solids_v1::RP_VOL",
+    "three_dim_solids_v1::RP_LSA",
+    "three_dim_solids_v1::RP_TSA",
+    "three_dim_solids_v1::UNIT_M3_L",
+    "three_dim_solids_v1::CUBE_VOL_SA",
+    "three_dim_solids_v1::CUBE_FACE_DIAG",
+    "three_dim_solids_v1::CUBE_COMPOSE",
+    "three_dim_solids_v1::CYL_VOL_BASEAREA",
+    "three_dim_solids_v1::CYL_R_FROM_CIRC",
+    "three_dim_solids_v1::COMPARE_SUFF",
+    "three_dim_solids_v1::TRAPS_LANGUAGE",
+    "three_dim_solids_v1::PYR_VERTICES"
+  ],
+  "rows": [
+    {
+      "key": "eng:foundation:quant:maaser_core::axis:sop",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_core::axis:repeated_add",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_core::axis:harmonious",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_core::axis:factor",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_core::axis:sequence_sum",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_core::axis:parity_sums",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_core::axis:big_mul_div",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_core::axis:comprehensive",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:counting_time_applied::axis:interval_count",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:counting_time_applied::axis:parity_count",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:counting_time_applied::axis:queue_rank",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:counting_time_applied::axis:pairings",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:counting_time_applied::axis:cuts_clips",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:counting_time_applied::axis:markers_spacing",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:counting_time_applied::axis:shapes_count_text",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:counting_time_applied::axis:work_rate",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:counting_time_applied::axis:clock_angles",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:counting_time_applied::axis:time_timeline",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:counting_time_applied::axis:finance_mix",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "foundation_probability_stats_count::a_sample_space",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "foundation_probability_stats_count::a_prob_basics",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "foundation_probability_stats_count::a_prob_complements_unknown",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "foundation_probability_stats_count::a_prob_compound",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "foundation_probability_stats_count::a_prob_without_replacement",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "foundation_probability_stats_count::a_counting_principle",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "foundation_probability_stats_count::a_statistics",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "foundation_probability_stats_count::a_perm_comb",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "foundation_probability_stats_count::a_hybrid",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_strategy_playbook::trial_filter_equation",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_strategy_playbook::equality_gate_trials",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_strategy_playbook::smart_constraints",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_strategy_playbook::visual_mapping_deltas",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_strategy_playbook::substitution_comparisons",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "eng:foundation:quant:maaser_strategy_playbook::strategy_selector",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCyclesPatterns::decision_gate",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCyclesPatterns::weekly_cycle_7",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCyclesPatterns::hourly_cycle_24",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCyclesPatterns::periodic_indexing",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCyclesPatterns::units_digit_powers",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCyclesPatterns::pattern_filter_next_term",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCyclesPatterns::arithmetic_sequence",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCyclesPatterns::fraction_patterns",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCyclesPatterns::shape_patterns_text",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserQuickOpsPlaybook::axis_decision_gate",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserQuickOpsPlaybook::axis_shortcuts",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserQuickOpsPlaybook::axis_division_workflows",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserQuickOpsPlaybook::axis_decompose_7_11",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserQuickOpsPlaybook::axis_canceling_fractions",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserQuickOpsPlaybook::axis_harmonization",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserQuickOpsPlaybook::axis_divisibility",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserQuickOpsPlaybook::axis_primes_factorization",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserQuickOpsPlaybook::axis_remainders_contracts",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserQuickOpsPlaybook::axis_counting_units",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserQuickOpsPlaybook::axis_conversions",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::decisionGate",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::linearBalance",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::solutionCountIdentity",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::fractionsEquations",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::placeValueAddition",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::systemsElimination",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::compareReasoning",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::inequalities",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::sightCancel",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::algebraIdentities",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::slopeLines",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::proportions",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::lcmMeetings",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::gcdTiling",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserEquationsAlgebra::examMix",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserDecimalsOps::dec_align_zeros",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserDecimalsOps::dec_carry_borrow",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserDecimalsOps::dec_mixed_ops_focus",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserDecimalsOps::dec_int_minus_decimal",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserDecimalsOps::dec_multiply_places",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserDecimalsOps::dec_powers_places",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserDecimalsOps::dec_compare_weight",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserDecimalsOps::dec_compare_negatives",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserDecimalsOps::dec_divide_weight",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserDecimalsOps::dec_powers10_shift_units",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserDecimalsOps::dec_round_options_word",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserFractionsPlaybook::ax_addSub_unify",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserFractionsPlaybook::ax_signs_mixed",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserFractionsPlaybook::ax_simplify_early",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserFractionsPlaybook::ax_mul_fractions",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserFractionsPlaybook::ax_div_reciprocal",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserFractionsPlaybook::ax_compound_ops",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserFractionsPlaybook::ax_compare_fractions",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserFractionsPlaybook::ax_between0and1_rules",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserFractionsPlaybook::ax_fraction_equations",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserFractionsPlaybook::ax_word_problems_remainder",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRootsRadicals::decisionGateway",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRootsRadicals::rootMeaningIndex",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRootsRadicals::famousRoots",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRootsRadicals::approximationRange",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRootsRadicals::simplifyRoots",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRootsRadicals::addSubtractRoots",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRootsRadicals::multiplyDivideRoots",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRootsRadicals::rationalizeConjugate",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRootsRadicals::decimalRoots",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRootsRadicals::radicalEquationsNthRoot",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::speedBank",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::decisionGate",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::zeroExponent",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::equalBase",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::equalExponentOddEven",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::sameExponentDifferentBase",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::reverseEngineering",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::powerOfPower",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::sameBaseMulDiv",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::factorizationGate",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::signManagement",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::negativeExponentFlip",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserExponents::bigExponentBenchmark",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSpeedMotion::unitsGovernance",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSpeedMotion::sdtCore",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSpeedMotion::timeOfDay",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSpeedMotion::relativeMotion",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSpeedMotion::catchUp",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSpeedMotion::averageSpeed",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSpeedMotion::wheelRotations",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSpeedMotion::opsComparisons",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRatiosPercents::ratio_format_simplify",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRatiosPercents::convert_speed_bank",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRatiosPercents::percent_core_formula",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRatiosPercents::percent_of_value_forward",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRatiosPercents::whole_from_part_reverse",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRatiosPercents::percent_equations_compare",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRatiosPercents::percent_change_discounts",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRatiosPercents::units_and_tiny_percents",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRatiosPercents::visuals_shading_partition",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRatiosPercents::estimation_shortcuts",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserPercentCommerce::pct_change",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserPercentCommerce::pct_forward",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserPercentCommerce::pct_reverse",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserPercentCommerce::profit_loss",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserPercentCommerce::bundles_weights",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserPercentCommerce::compound",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserPercentCommerce::compare_traps",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserProportionsRatios::decision_tree",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserProportionsRatios::direct_cross",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserProportionsRatios::direct_scale",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserProportionsRatios::inverse_direct",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserProportionsRatios::units_governance",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserProportionsRatios::fractions_decimals_percent",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserProportionsRatios::max_whole_floor",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserProportionsRatios::compound_three",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserProportionsRatios::ratio_parts",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserProportionsRatios::capacity_substitution",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserArithmeticMean::mean_from_sum_count",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserArithmeticMean::sum_from_mean_count",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserArithmeticMean::mean_with_unknown_one_var",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserArithmeticMean::mean_with_expressions_trap_n_is_value",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserArithmeticMean::mean_with_two_equations",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserArithmeticMean::consecutive_and_arithmetic_sequence_shortcuts",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserArithmeticMean::mean_update_fixed_count_delta_rule",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserArithmeticMean::add_remove_element_change_count",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserArithmeticMean::combined_groups_weighted_mean",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::tri_angles_classify",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::tri_sides_classify",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::coords_midpoint",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::coords_distance",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::arc_length_vs_measure",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::arc_length_compute",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::central_vs_inscribed",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::comp_supp_algebra",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::angle_bisector",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::midsegment",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::parallel_proportionality",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::exterior_angles",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::cyclic_quadrilateral",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserGeometryDiagrams::polygons_regular_rules",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::tri_inequality_gate",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::pythagoras_core",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::pythagoras_triples",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::angle_side_decisions",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::special_45_45_90",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::special_30_60_90",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::radicals_pythagoras",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::congruence_mapping",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::similarity_proportions",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::area_height",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::coordinate_triangles",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserTrianglesGeometry::parallels_midpoints_area",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRectangle::rect_area_perimeter",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRectangle::rect_dimensions_from_constraints",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRectangle::rect_diagonals_pythagoras",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRectangle::rect_partitions_shading",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRectangle::rect_angles_quadrilaterals",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserRectangle::rect_composites_counting",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_sq_area_side",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_sq_perimeter_inverse",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_sq_area_diagonal",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_sq_diagonal_props_angles",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_sq_vs_rhombus",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_equal_diagonal_risk",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_composite_squares_perimeter_area",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_shading_and_triangle_rules",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_units_tiling",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_rhombus_core",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_parallelogram_core",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_trapezoid_core",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_kite_core",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserSquareRhombus::axis_shaded_areas_core",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCircleGeometry::axis_circle_pi_choice",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCircleGeometry::axis_circle_area_perimeter_conversion",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCircleGeometry::axis_circle_sector_angles",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCircleGeometry::axis_circle_inside_shapes",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCircleGeometry::axis_circle_tangent_angles",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCircleGeometry::axis_circle_composite_shading",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCircleGeometry::axis_circle_tangent_patterns",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserCircleGeometry::axis_circle_shortcuts",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserParallelTransversal::axis_alt_exterior_equal",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserParallelTransversal::axis_alt_interior_equal",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserParallelTransversal::axis_corresponding_equal",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserParallelTransversal::axis_same_side_interior_180",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserParallelTransversal::axis_support_straight_vertical",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserParallelTransversal::axis_prove_parallel_reverse",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserParallelTransversal::axis_parallel_with_triangle",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserParallelTransversal::axis_parallel_with_quadrilateral",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserParallelTransversal::axis_m_rule",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserParallelTransversal::axis_around_point_360",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "maaserParallelTransversal::axis_comparison_strict",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::RP_VOL",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::RP_LSA",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::RP_TSA",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::UNIT_M3_L",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::CUBE_VOL_SA",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::CUBE_FACE_DIAG",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::CUBE_COMPOSE",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::CYL_VOL_BASEAREA",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::CYL_R_FROM_CIRC",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::COMPARE_SUFF",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::TRAPS_LANGUAGE",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    },
+    {
+      "key": "three_dim_solids_v1::PYR_VERTICES",
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "ready": true
+    }
+  ]
+}

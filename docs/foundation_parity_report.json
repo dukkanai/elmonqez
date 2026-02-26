@@ -1,0 +1,207 @@
+{
+  "schema_version": "flutter-foundation-parity-report-v1",
+  "manifest_totals": {
+    "engines": 23,
+    "axes": 234
+  },
+  "flutter_totals": {
+    "engines": 23,
+    "axes": 234
+  },
+  "display_order_unique": true,
+  "display_order_count": 23,
+  "display_order_unique_count": 23,
+  "missing_engines_in_flutter": [],
+  "extra_engines_in_flutter": [],
+  "overlap_engines_count": 23,
+  "per_engine": [
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "manifest_axes": 11,
+      "flutter_axes": 11,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_core",
+      "manifest_axes": 8,
+      "flutter_axes": 8,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_strategy_playbook",
+      "manifest_axes": 6,
+      "flutter_axes": 6,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "foundation_probability_stats_count",
+      "manifest_axes": 9,
+      "flutter_axes": 9,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserArithmeticMean",
+      "manifest_axes": 9,
+      "flutter_axes": 9,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserCircleGeometry",
+      "manifest_axes": 8,
+      "flutter_axes": 8,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserCyclesPatterns",
+      "manifest_axes": 9,
+      "flutter_axes": 9,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "manifest_axes": 11,
+      "flutter_axes": 11,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "manifest_axes": 15,
+      "flutter_axes": 15,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserExponents",
+      "manifest_axes": 13,
+      "flutter_axes": 13,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "manifest_axes": 10,
+      "flutter_axes": 10,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "manifest_axes": 14,
+      "flutter_axes": 14,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "manifest_axes": 11,
+      "flutter_axes": 11,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserPercentCommerce",
+      "manifest_axes": 7,
+      "flutter_axes": 7,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "manifest_axes": 10,
+      "flutter_axes": 10,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "manifest_axes": 11,
+      "flutter_axes": 11,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "manifest_axes": 10,
+      "flutter_axes": 10,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserRectangle",
+      "manifest_axes": 6,
+      "flutter_axes": 6,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "manifest_axes": 10,
+      "flutter_axes": 10,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserSpeedMotion",
+      "manifest_axes": 8,
+      "flutter_axes": 8,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "manifest_axes": 14,
+      "flutter_axes": 14,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "manifest_axes": 12,
+      "flutter_axes": 12,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "manifest_axes": 12,
+      "flutter_axes": 12,
+      "missing_axes_in_flutter": [],
+      "extra_axes_in_flutter": [],
+      "sample_contract_violations": []
+    }
+  ],
+  "summary": {
+    "ready_for_strict_parity": true
+  },
+  "generated_at_utc": "2026-02-24T11:54:21.236233Z"
+}

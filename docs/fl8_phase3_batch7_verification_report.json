@@ -1,0 +1,65 @@
+{
+  "schema_version": "fl8-phase3-batch7-verification-v1",
+  "generated_at_utc": "2026-02-25T13:59:50.650Z",
+  "success": true,
+  "gates": [
+    {
+      "gate": "B7-PriorityCoverage",
+      "pass": true,
+      "details": {
+        "files": [
+          {
+            "file": "docs/fl8_guides_overrides/maaserCircleGeometryGuides.ts",
+            "parsed_axes": 8,
+            "expected_axes": 8
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserParallelTransversalGuides.ts",
+            "parsed_axes": 11,
+            "expected_axes": 11
+          },
+          {
+            "file": "docs/fl8_guides_overrides/three_dim_solids_v1Guides.ts",
+            "parsed_axes": 12,
+            "expected_axes": 12
+          }
+        ],
+        "total_axes": 31
+      }
+    },
+    {
+      "gate": "B7-GuideStructure",
+      "pass": true,
+      "details": {
+        "checked_rows": 31
+      }
+    },
+    {
+      "gate": "B7-ArabicScriptAndDigits",
+      "pass": true,
+      "details": {
+        "checked_rows": 31
+      }
+    },
+    {
+      "gate": "B7-FractionSlash",
+      "pass": true,
+      "details": {
+        "checked_rows": 31
+      }
+    },
+    {
+      "gate": "B7-SplitWordScan",
+      "pass": true,
+      "details": {
+        "checked_rows": 31
+      }
+    }
+  ],
+  "scanned_scope": "docs/fl8_guides_overrides/* (priority engines 21..23)",
+  "priority_files": [
+    "docs/fl8_guides_overrides/maaserCircleGeometryGuides.ts",
+    "docs/fl8_guides_overrides/maaserParallelTransversalGuides.ts",
+    "docs/fl8_guides_overrides/three_dim_solids_v1Guides.ts"
+  ]
+}

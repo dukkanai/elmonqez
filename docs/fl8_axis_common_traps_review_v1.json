@@ -1,0 +1,1882 @@
+{
+  "generated_at_utc": "2026-02-25T13:58:49.458Z",
+  "schema_version": "fl8-axis-common-traps-review-v1",
+  "totals": {
+    "engines": 23,
+    "axes": 234
+  },
+  "rows": [
+    {
+      "engine_id": "eng:foundation:quant:maaser_core",
+      "engine_title_ar": "عمليات أولية 1",
+      "axis_id": "axis:sop",
+      "axis_title_ar": "ترتيب العمليات الحسابية (SOP)",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_core",
+      "engine_title_ar": "عمليات أولية 1",
+      "axis_id": "axis:repeated_add",
+      "axis_title_ar": "جمع متكرر ← ضرب",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_core",
+      "engine_title_ar": "عمليات أولية 1",
+      "axis_id": "axis:harmonious",
+      "axis_title_ar": "الجمع المتناغم",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_core",
+      "engine_title_ar": "عمليات أولية 1",
+      "axis_id": "axis:factor",
+      "axis_title_ar": "الجمع بالعامل المشترك",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_core",
+      "engine_title_ar": "عمليات أولية 1",
+      "axis_id": "axis:sequence_sum",
+      "axis_title_ar": "جمع المتتاليات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_core",
+      "engine_title_ar": "عمليات أولية 1",
+      "axis_id": "axis:parity_sums",
+      "axis_title_ar": "جمع الزوجي والفردي",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_core",
+      "engine_title_ar": "عمليات أولية 1",
+      "axis_id": "axis:big_mul_div",
+      "axis_title_ar": "استراتيجيات الضرب والقسمة الكبيرة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_core",
+      "engine_title_ar": "عمليات أولية 1",
+      "axis_id": "axis:comprehensive",
+      "axis_title_ar": "التدريبات الشاملة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "engine_title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "axis_id": "axis:interval_count",
+      "axis_title_ar": "العدّ بين/من..إلى",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "engine_title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "axis_id": "axis:parity_count",
+      "axis_title_ar": "عدّ الزوجي والفردي",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "engine_title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "axis_id": "axis:queue_rank",
+      "axis_title_ar": "ترتيب الطابور",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "engine_title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "axis_id": "axis:pairings",
+      "axis_title_ar": "التجميعات والمصافحات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "engine_title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "axis_id": "axis:cuts_clips",
+      "axis_title_ar": "القصّ والمشابك",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "engine_title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "axis_id": "axis:markers_spacing",
+      "axis_title_ar": "الأعمدة والمسافات",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "engine_title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "axis_id": "axis:shapes_count_text",
+      "axis_title_ar": "عد الأشكال نصيًا",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "engine_title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "axis_id": "axis:work_rate",
+      "axis_title_ar": "معدل العمل",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "engine_title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "axis_id": "axis:clock_angles",
+      "axis_title_ar": "زوايا الساعة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "engine_title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "axis_id": "axis:time_timeline",
+      "axis_title_ar": "الخط الزمني",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "engine_title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "axis_id": "axis:finance_mix",
+      "axis_title_ar": "الماليات المختلطة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "foundation_probability_stats_count",
+      "engine_title_ar": "الاحتمال والعد والإحصاء",
+      "axis_id": "a_sample_space",
+      "axis_title_ar": "فضاء العينة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "foundation_probability_stats_count",
+      "engine_title_ar": "الاحتمال والعد والإحصاء",
+      "axis_id": "a_prob_basics",
+      "axis_title_ar": "أساسيات الاحتمال",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "foundation_probability_stats_count",
+      "engine_title_ar": "الاحتمال والعد والإحصاء",
+      "axis_id": "a_prob_complements_unknown",
+      "axis_title_ar": "المجهول في الاحتمال",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "foundation_probability_stats_count",
+      "engine_title_ar": "الاحتمال والعد والإحصاء",
+      "axis_id": "a_prob_compound",
+      "axis_title_ar": "الاحتمال المركب",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "foundation_probability_stats_count",
+      "engine_title_ar": "الاحتمال والعد والإحصاء",
+      "axis_id": "a_prob_without_replacement",
+      "axis_title_ar": "احتمال دون إرجاع",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "foundation_probability_stats_count",
+      "engine_title_ar": "الاحتمال والعد والإحصاء",
+      "axis_id": "a_counting_principle",
+      "axis_title_ar": "مبدأ العد",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "foundation_probability_stats_count",
+      "engine_title_ar": "الاحتمال والعد والإحصاء",
+      "axis_id": "a_statistics",
+      "axis_title_ar": "الإحصاء الوصفي",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "foundation_probability_stats_count",
+      "engine_title_ar": "الاحتمال والعد والإحصاء",
+      "axis_id": "a_perm_comb",
+      "axis_title_ar": "التباديل والتوافيق",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "foundation_probability_stats_count",
+      "engine_title_ar": "الاحتمال والعد والإحصاء",
+      "axis_id": "a_hybrid",
+      "axis_title_ar": "تدريبات دمج",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_strategy_playbook",
+      "engine_title_ar": "تأسيس المعاصر — استراتيجيات الحسم السريع",
+      "axis_id": "trial_filter_equation",
+      "axis_title_ar": "تجربة الخيارات وبناء المعادلة",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_strategy_playbook",
+      "engine_title_ar": "تأسيس المعاصر — استراتيجيات الحسم السريع",
+      "axis_id": "equality_gate_trials",
+      "axis_title_ar": "بوابة المساواة داخل المعادلات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_strategy_playbook",
+      "engine_title_ar": "تأسيس المعاصر — استراتيجيات الحسم السريع",
+      "axis_id": "smart_constraints",
+      "axis_title_ar": "القيود الذكية: قسمة وأولية وإيجابية",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_strategy_playbook",
+      "engine_title_ar": "تأسيس المعاصر — استراتيجيات الحسم السريع",
+      "axis_id": "visual_mapping_deltas",
+      "axis_title_ar": "الحل بالرسم وفرق الفروق",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_strategy_playbook",
+      "engine_title_ar": "تأسيس المعاصر — استراتيجيات الحسم السريع",
+      "axis_id": "substitution_comparisons",
+      "axis_title_ar": "الاستبدال بأرقام: المقارنات والحواف",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_strategy_playbook",
+      "engine_title_ar": "تأسيس المعاصر — استراتيجيات الحسم السريع",
+      "axis_id": "strategy_selector",
+      "axis_title_ar": "بوابة القرار: اختر الاستراتيجية الأنسب",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCyclesPatterns",
+      "engine_title_ar": "الدورية والأنماط",
+      "axis_id": "decision_gate",
+      "axis_title_ar": "بوابة القرار",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCyclesPatterns",
+      "engine_title_ar": "الدورية والأنماط",
+      "axis_id": "weekly_cycle_7",
+      "axis_title_ar": "دوري الأيام",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCyclesPatterns",
+      "engine_title_ar": "الدورية والأنماط",
+      "axis_id": "hourly_cycle_24",
+      "axis_title_ar": "دوري الساعات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCyclesPatterns",
+      "engine_title_ar": "الدورية والأنماط",
+      "axis_id": "periodic_indexing",
+      "axis_title_ar": "الخانة في نمط دوري",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCyclesPatterns",
+      "engine_title_ar": "الدورية والأنماط",
+      "axis_id": "units_digit_powers",
+      "axis_title_ar": "آحاد القوى",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCyclesPatterns",
+      "engine_title_ar": "الدورية والأنماط",
+      "axis_id": "pattern_filter_next_term",
+      "axis_title_ar": "فلتر الأنماط",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCyclesPatterns",
+      "engine_title_ar": "الدورية والأنماط",
+      "axis_id": "arithmetic_sequence",
+      "axis_title_ar": "المتتابعة الحسابية",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCyclesPatterns",
+      "engine_title_ar": "الدورية والأنماط",
+      "axis_id": "fraction_patterns",
+      "axis_title_ar": "الكسور داخل الأنماط",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCyclesPatterns",
+      "engine_title_ar": "الدورية والأنماط",
+      "axis_id": "shape_patterns_text",
+      "axis_title_ar": "أنماط الأشكال نصيا",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "engine_title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "axis_id": "axis_decision_gate",
+      "axis_title_ar": "بوابة القرار",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "engine_title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "axis_id": "axis_shortcuts",
+      "axis_title_ar": "اختصارات الضرب والقسمة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "engine_title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "axis_id": "axis_division_workflows",
+      "axis_title_ar": "مسارات القسمة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "engine_title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "axis_id": "axis_decompose_7_11",
+      "axis_title_ar": "تجزئة السبعة والأحد عشر",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "engine_title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "axis_id": "axis_canceling_fractions",
+      "axis_title_ar": "اختصار الكسور",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "engine_title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "axis_id": "axis_harmonization",
+      "axis_title_ar": "التقريب والمتناغمات",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "engine_title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "axis_id": "axis_divisibility",
+      "axis_title_ar": "قواعد القابلية",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "engine_title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "axis_id": "axis_primes_factorization",
+      "axis_title_ar": "الأوليات والتحليل",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "engine_title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "axis_id": "axis_remainders_contracts",
+      "axis_title_ar": "البواقي والعكس",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "engine_title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "axis_id": "axis_counting_units",
+      "axis_title_ar": "كم داخل كم",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "engine_title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "axis_id": "axis_conversions",
+      "axis_title_ar": "التحويلات والمقارنات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "decisionGate",
+      "axis_title_ar": "بوابة القرار: اختر المسار الأسرع",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "linearBalance",
+      "axis_title_ar": "ميزان المعادلة وعزل س",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "solutionCountIdentity",
+      "axis_title_ar": "حل واحد ولا حل وحلول لا نهائية",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "fractionsEquations",
+      "axis_title_ar": "الكسور داخل المعادلات",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "placeValueAddition",
+      "axis_title_ar": "ترتيب الخانات والجمع الكبير",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "systemsElimination",
+      "axis_title_ar": "الأنظمة بالحذف",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "compareReasoning",
+      "axis_title_ar": "المقارنة والتبرير",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "inequalities",
+      "axis_title_ar": "المتباينات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "sightCancel",
+      "axis_title_ar": "الحذف بالنظر",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "algebraIdentities",
+      "axis_title_ar": "هويات جبرية",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "slopeLines",
+      "axis_title_ar": "الميل",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "proportions",
+      "axis_title_ar": "التناسب",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "lcmMeetings",
+      "axis_title_ar": "المضاعف المشترك الأصغر",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "gcdTiling",
+      "axis_title_ar": "القاسم المشترك الأكبر",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "engine_title_ar": "المعادلات والجبر السريع",
+      "axis_id": "examMix",
+      "axis_title_ar": "مراجعة مختلطة",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "engine_title_ar": "الأعداد العشرية",
+      "axis_id": "dec_align_zeros",
+      "axis_title_ar": "محاذاة الفاصلة والأصفار",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "engine_title_ar": "الأعداد العشرية",
+      "axis_id": "dec_carry_borrow",
+      "axis_title_ar": "الحمل والاستلاف",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "engine_title_ar": "الأعداد العشرية",
+      "axis_id": "dec_mixed_ops_focus",
+      "axis_title_ar": "الترتيب في العمليات المختلطة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "engine_title_ar": "الأعداد العشرية",
+      "axis_id": "dec_int_minus_decimal",
+      "axis_title_ar": "طرح عشري من صحيح",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "engine_title_ar": "الأعداد العشرية",
+      "axis_id": "dec_multiply_places",
+      "axis_title_ar": "ضرب الأعداد العشرية",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "engine_title_ar": "الأعداد العشرية",
+      "axis_id": "dec_powers_places",
+      "axis_title_ar": "قوى العشري",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "engine_title_ar": "الأعداد العشرية",
+      "axis_id": "dec_compare_weight",
+      "axis_title_ar": "مقارنة الأعداد العشرية",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "engine_title_ar": "الأعداد العشرية",
+      "axis_id": "dec_compare_negatives",
+      "axis_title_ar": "مقارنة السوالب العشرية",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "engine_title_ar": "الأعداد العشرية",
+      "axis_id": "dec_divide_weight",
+      "axis_title_ar": "قسمة العشري بعد الوزن",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "engine_title_ar": "الأعداد العشرية",
+      "axis_id": "dec_powers10_shift_units",
+      "axis_title_ar": "قوى العشرة والتحويلات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "engine_title_ar": "الأعداد العشرية",
+      "axis_id": "dec_round_options_word",
+      "axis_title_ar": "التقريب وتجربة الخيارات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "engine_title_ar": "الكسور",
+      "axis_id": "ax_addSub_unify",
+      "axis_title_ar": "جمع وطرح الكسور",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "engine_title_ar": "الكسور",
+      "axis_id": "ax_signs_mixed",
+      "axis_title_ar": "الإشارات والأعداد الكسرية",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "engine_title_ar": "الكسور",
+      "axis_id": "ax_simplify_early",
+      "axis_title_ar": "الاختصار المبكر",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "engine_title_ar": "الكسور",
+      "axis_id": "ax_mul_fractions",
+      "axis_title_ar": "ضرب الكسور",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "engine_title_ar": "الكسور",
+      "axis_id": "ax_div_reciprocal",
+      "axis_title_ar": "القسمة بالقلب",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "engine_title_ar": "الكسور",
+      "axis_id": "ax_compound_ops",
+      "axis_title_ar": "العمليات المركبة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "engine_title_ar": "الكسور",
+      "axis_id": "ax_compare_fractions",
+      "axis_title_ar": "مقارنة الكسور",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "engine_title_ar": "الكسور",
+      "axis_id": "ax_between0and1_rules",
+      "axis_title_ar": "قواعد الصفر إلى الواحد",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "engine_title_ar": "الكسور",
+      "axis_id": "ax_fraction_equations",
+      "axis_title_ar": "معادلات الكسور",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "engine_title_ar": "الكسور",
+      "axis_id": "ax_word_problems_remainder",
+      "axis_title_ar": "المسائل اللفظية",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "engine_title_ar": "الجذور",
+      "axis_id": "decisionGateway",
+      "axis_title_ar": "بوابة القرار",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "engine_title_ar": "الجذور",
+      "axis_id": "rootMeaningIndex",
+      "axis_title_ar": "معنى الجذر والدليل",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "engine_title_ar": "الجذور",
+      "axis_id": "famousRoots",
+      "axis_title_ar": "جذور مشهورة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "engine_title_ar": "الجذور",
+      "axis_id": "approximationRange",
+      "axis_title_ar": "التقريب والرينج",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "engine_title_ar": "الجذور",
+      "axis_id": "simplifyRoots",
+      "axis_title_ar": "تبسيط الجذور",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "engine_title_ar": "الجذور",
+      "axis_id": "addSubtractRoots",
+      "axis_title_ar": "جمع وطرح الجذور",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "engine_title_ar": "الجذور",
+      "axis_id": "multiplyDivideRoots",
+      "axis_title_ar": "ضرب وقسمة الجذور",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "engine_title_ar": "الجذور",
+      "axis_id": "rationalizeConjugate",
+      "axis_title_ar": "انطاق المقام",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "engine_title_ar": "الجذور",
+      "axis_id": "decimalRoots",
+      "axis_title_ar": "جذور عشرية",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "engine_title_ar": "الجذور",
+      "axis_id": "radicalEquationsNthRoot",
+      "axis_title_ar": "معادلات جذورية",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "speedBank",
+      "axis_title_ar": "بنك السرعة",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "decisionGate",
+      "axis_title_ar": "بوابة القرار",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "zeroExponent",
+      "axis_title_ar": "الأس صفر",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "equalBase",
+      "axis_title_ar": "أساس متساو",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "equalExponentOddEven",
+      "axis_title_ar": "أس متساو فردي زوجي",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "sameExponentDifferentBase",
+      "axis_title_ar": "نفس الأس وأسسان مختلفان",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "reverseEngineering",
+      "axis_title_ar": "هندسة عكسية",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "powerOfPower",
+      "axis_title_ar": "أس الأس",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "sameBaseMulDiv",
+      "axis_title_ar": "ضرب وقسمة نفس الأساس",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "factorizationGate",
+      "axis_title_ar": "بوابة العامل المشترك",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "signManagement",
+      "axis_title_ar": "إدارة الإشارة",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "negativeExponentFlip",
+      "axis_title_ar": "الأس السالب",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserExponents",
+      "engine_title_ar": "الأسس",
+      "axis_id": "bigExponentBenchmark",
+      "axis_title_ar": "مقارنة أسس كبيرة",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSpeedMotion",
+      "engine_title_ar": "السرعة والحركة",
+      "axis_id": "unitsGovernance",
+      "axis_title_ar": "حوكمة الوحدات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSpeedMotion",
+      "engine_title_ar": "السرعة والحركة",
+      "axis_id": "sdtCore",
+      "axis_title_ar": "قلب ف ع ز",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSpeedMotion",
+      "engine_title_ar": "السرعة والحركة",
+      "axis_id": "timeOfDay",
+      "axis_title_ar": "وقت اليوم",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSpeedMotion",
+      "engine_title_ar": "السرعة والحركة",
+      "axis_id": "relativeMotion",
+      "axis_title_ar": "حركة نسبية",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSpeedMotion",
+      "engine_title_ar": "السرعة والحركة",
+      "axis_id": "catchUp",
+      "axis_title_ar": "زمن اللحاق",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSpeedMotion",
+      "engine_title_ar": "السرعة والحركة",
+      "axis_id": "averageSpeed",
+      "axis_title_ar": "السرعة المتوسطة",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSpeedMotion",
+      "engine_title_ar": "السرعة والحركة",
+      "axis_id": "wheelRotations",
+      "axis_title_ar": "لفات العجلة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSpeedMotion",
+      "engine_title_ar": "السرعة والحركة",
+      "axis_id": "opsComparisons",
+      "axis_title_ar": "عمليات ومقارنات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "engine_title_ar": "النسب والنسب المئوية",
+      "axis_id": "ratio_format_simplify",
+      "axis_title_ar": "صياغة وتبسيط النسبة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "engine_title_ar": "النسب والنسب المئوية",
+      "axis_id": "convert_speed_bank",
+      "axis_title_ar": "بنك التحويل السريع",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "engine_title_ar": "النسب والنسب المئوية",
+      "axis_id": "percent_core_formula",
+      "axis_title_ar": "قلب قانون النسبة المئوية",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "engine_title_ar": "النسب والنسب المئوية",
+      "axis_id": "percent_of_value_forward",
+      "axis_title_ar": "حساب النسبة من قيمة",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "engine_title_ar": "النسب والنسب المئوية",
+      "axis_id": "whole_from_part_reverse",
+      "axis_title_ar": "إرجاع الكل من الجزء",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "engine_title_ar": "النسب والنسب المئوية",
+      "axis_id": "percent_equations_compare",
+      "axis_title_ar": "معادلات ومقارنات النسبة المئوية",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "engine_title_ar": "النسب والنسب المئوية",
+      "axis_id": "percent_change_discounts",
+      "axis_title_ar": "الزيادة والخصم",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "engine_title_ar": "النسب والنسب المئوية",
+      "axis_id": "units_and_tiny_percents",
+      "axis_title_ar": "الوحدات والنسب الصغيرة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "engine_title_ar": "النسب والنسب المئوية",
+      "axis_id": "visuals_shading_partition",
+      "axis_title_ar": "رسومات وتظليل",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "engine_title_ar": "النسب والنسب المئوية",
+      "axis_id": "estimation_shortcuts",
+      "axis_title_ar": "اختصارات التقدير",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserPercentCommerce",
+      "engine_title_ar": "النسبة المئوية التجارية",
+      "axis_id": "pct_change",
+      "axis_title_ar": "نسبة التغير",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserPercentCommerce",
+      "engine_title_ar": "النسبة المئوية التجارية",
+      "axis_id": "pct_forward",
+      "axis_title_ar": "الحساب المباشر",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserPercentCommerce",
+      "engine_title_ar": "النسبة المئوية التجارية",
+      "axis_id": "pct_reverse",
+      "axis_title_ar": "الحساب العكسي",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserPercentCommerce",
+      "engine_title_ar": "النسبة المئوية التجارية",
+      "axis_id": "profit_loss",
+      "axis_title_ar": "الربح والخسارة",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserPercentCommerce",
+      "engine_title_ar": "النسبة المئوية التجارية",
+      "axis_id": "bundles_weights",
+      "axis_title_ar": "التجميع والأوزان",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserPercentCommerce",
+      "engine_title_ar": "النسبة المئوية التجارية",
+      "axis_id": "compound",
+      "axis_title_ar": "التركيب المتتابع",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserPercentCommerce",
+      "engine_title_ar": "النسبة المئوية التجارية",
+      "axis_id": "compare_traps",
+      "axis_title_ar": "المقارنات والفخاخ",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "engine_title_ar": "التناسب",
+      "axis_id": "decision_tree",
+      "axis_title_ar": "لوحة القرار",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "engine_title_ar": "التناسب",
+      "axis_id": "direct_cross",
+      "axis_title_ar": "طردي بالضرب التبادلي",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "engine_title_ar": "التناسب",
+      "axis_id": "direct_scale",
+      "axis_title_ar": "طردي بالتكبير",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "engine_title_ar": "التناسب",
+      "axis_id": "inverse_direct",
+      "axis_title_ar": "عكسي مباشر",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "engine_title_ar": "التناسب",
+      "axis_id": "units_governance",
+      "axis_title_ar": "حوكمة الوحدات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "engine_title_ar": "التناسب",
+      "axis_id": "fractions_decimals_percent",
+      "axis_title_ar": "كسور وعشري ونسبة مئوية",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "engine_title_ar": "التناسب",
+      "axis_id": "max_whole_floor",
+      "axis_title_ar": "أكبر عدد مكتمل",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "engine_title_ar": "التناسب",
+      "axis_id": "compound_three",
+      "axis_title_ar": "تناسب مركب",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "engine_title_ar": "التناسب",
+      "axis_id": "ratio_parts",
+      "axis_title_ar": "أجزاء النسب",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "engine_title_ar": "التناسب",
+      "axis_id": "capacity_substitution",
+      "axis_title_ar": "سعة المصعد",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "tri_angles_classify",
+      "axis_title_ar": "تصنيف المثلث بالزوايا",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "tri_sides_classify",
+      "axis_title_ar": "تصنيف المثلث بالأضلاع",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "coords_midpoint",
+      "axis_title_ar": "منتصف نقطتين",
+      "common_trap_ar": "فخ شائع: نقل الحدود بإشارة خاطئة أو نسيان التحقق بالتعويض بعد الحل.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "coords_distance",
+      "axis_title_ar": "المسافة بين نقطتين",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "arc_length_vs_measure",
+      "axis_title_ar": "قياس القوس وطوله",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "arc_length_compute",
+      "axis_title_ar": "حساب طول القوس",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "central_vs_inscribed",
+      "axis_title_ar": "مركزية ومحيطية",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "comp_supp_algebra",
+      "axis_title_ar": "متتامة ومتكاملة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "angle_bisector",
+      "axis_title_ar": "نظرية منصف الزاوية",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "midsegment",
+      "axis_title_ar": "القطعة المتوسطة",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "parallel_proportionality",
+      "axis_title_ar": "التوازي والتناسب",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "exterior_angles",
+      "axis_title_ar": "الزوايا الخارجية",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "cyclic_quadrilateral",
+      "axis_title_ar": "الرباعي الدائري",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "engine_title_ar": "الزوايا",
+      "axis_id": "polygons_regular_rules",
+      "axis_title_ar": "قواعد المضلعات المنتظمة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserArithmeticMean",
+      "engine_title_ar": "الوسط الحسابي",
+      "axis_id": "mean_from_sum_count",
+      "axis_title_ar": "المتوسط من مجموع وعدد",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserArithmeticMean",
+      "engine_title_ar": "الوسط الحسابي",
+      "axis_id": "sum_from_mean_count",
+      "axis_title_ar": "المجموع من متوسط وعدد",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserArithmeticMean",
+      "engine_title_ar": "الوسط الحسابي",
+      "axis_id": "mean_with_unknown_one_var",
+      "axis_title_ar": "مجهول في مجموعة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserArithmeticMean",
+      "engine_title_ar": "الوسط الحسابي",
+      "axis_id": "mean_with_expressions_trap_n_is_value",
+      "axis_title_ar": "تعبيرات وفخ ن",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserArithmeticMean",
+      "engine_title_ar": "الوسط الحسابي",
+      "axis_id": "mean_with_two_equations",
+      "axis_title_ar": "معادلتان للوسط",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserArithmeticMean",
+      "engine_title_ar": "الوسط الحسابي",
+      "axis_id": "consecutive_and_arithmetic_sequence_shortcuts",
+      "axis_title_ar": "اختصارات المتتاليات",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserArithmeticMean",
+      "engine_title_ar": "الوسط الحسابي",
+      "axis_id": "mean_update_fixed_count_delta_rule",
+      "axis_title_ar": "تغير قيمة مع ثبات العدد",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserArithmeticMean",
+      "engine_title_ar": "الوسط الحسابي",
+      "axis_id": "add_remove_element_change_count",
+      "axis_title_ar": "إضافة وحذف عنصر",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserArithmeticMean",
+      "engine_title_ar": "الوسط الحسابي",
+      "axis_id": "combined_groups_weighted_mean",
+      "axis_title_ar": "دمج متوسطات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "tri_inequality_gate",
+      "axis_title_ar": "متباينة المثلث",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "pythagoras_core",
+      "axis_title_ar": "فيثاغورس الأساسي",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "pythagoras_triples",
+      "axis_title_ar": "ثلاثيات فيثاغورس",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "angle_side_decisions",
+      "axis_title_ar": "الزاوية والضلع",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "special_45_45_90",
+      "axis_title_ar": "مثلث ٤٥ ٤٥ ٩٠",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "special_30_60_90",
+      "axis_title_ar": "مثلث ٣٠ ٦٠ ٩٠",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "radicals_pythagoras",
+      "axis_title_ar": "جذور مع فيثاغورس",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "congruence_mapping",
+      "axis_title_ar": "تطابق المثلثات",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "similarity_proportions",
+      "axis_title_ar": "تشابه ونسب",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "area_height",
+      "axis_title_ar": "المساحة والارتفاع",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "coordinate_triangles",
+      "axis_title_ar": "مثلثات إحداثية",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "engine_title_ar": "المثلثات",
+      "axis_id": "parallels_midpoints_area",
+      "axis_title_ar": "متوازيان ومنتصفات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRectangle",
+      "engine_title_ar": "المستطيل",
+      "axis_id": "rect_area_perimeter",
+      "axis_title_ar": "مساحة ومحيط المستطيل",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRectangle",
+      "engine_title_ar": "المستطيل",
+      "axis_id": "rect_dimensions_from_constraints",
+      "axis_title_ar": "استنتاج الأبعاد",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRectangle",
+      "engine_title_ar": "المستطيل",
+      "axis_id": "rect_diagonals_pythagoras",
+      "axis_title_ar": "الأقطار وفيثاغورس",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRectangle",
+      "engine_title_ar": "المستطيل",
+      "axis_id": "rect_partitions_shading",
+      "axis_title_ar": "التقسيم والتظليل",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRectangle",
+      "engine_title_ar": "المستطيل",
+      "axis_id": "rect_angles_quadrilaterals",
+      "axis_title_ar": "زوايا ورباعيات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserRectangle",
+      "engine_title_ar": "المستطيل",
+      "axis_id": "rect_composites_counting",
+      "axis_title_ar": "أشكال مركبة وعد",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_sq_area_side",
+      "axis_title_ar": "مساحة المربع بالضلع",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_sq_perimeter_inverse",
+      "axis_title_ar": "محيط المربع والعكس",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_sq_area_diagonal",
+      "axis_title_ar": "مساحة المربع بالقطر",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_sq_diagonal_props_angles",
+      "axis_title_ar": "خصائص القطرين والزوايا",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_sq_vs_rhombus",
+      "axis_title_ar": "تمييز المربع عن المعين",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_equal_diagonal_risk",
+      "axis_title_ar": "مقارنات خطرة عند تساوي القطر",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_composite_squares_perimeter_area",
+      "axis_title_ar": "أشكال مركبة من مربعات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_shading_and_triangle_rules",
+      "axis_title_ar": "مظلل وقاعدة المثلث",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_units_tiling",
+      "axis_title_ar": "وحدات وتبليط",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_rhombus_core",
+      "axis_title_ar": "المعين — مساحة، محيط، أقطار، وزوايا",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_parallelogram_core",
+      "axis_title_ar": "متوازي الأضلاع — مساحة بالارتفاع + محيط + زوايا",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_trapezoid_core",
+      "axis_title_ar": "شبه المنحرف — مساحة القاعدتين والارتفاع + مقارنات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_kite_core",
+      "axis_title_ar": "الطائرة الورقية — خصائص + زوايا + مقاطع",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "engine_title_ar": "المربع والمعين",
+      "axis_id": "axis_shaded_areas_core",
+      "axis_title_ar": "المساحات المظللة — منتصفات + نسب + طرح وجمع",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCircleGeometry",
+      "engine_title_ar": "الدائرة وما بداخلها",
+      "axis_id": "axis_circle_pi_choice",
+      "axis_title_ar": "اختيار ط والتعويض",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCircleGeometry",
+      "engine_title_ar": "الدائرة وما بداخلها",
+      "axis_id": "axis_circle_area_perimeter_conversion",
+      "axis_title_ar": "مساحة ومحيط الدائرة والتحويل بين نق وقطر ومساحة ومحيط",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCircleGeometry",
+      "engine_title_ar": "الدائرة وما بداخلها",
+      "axis_id": "axis_circle_sector_angles",
+      "axis_title_ar": "القطاعات والزوايا: نصف وربع وسدس وثمن",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCircleGeometry",
+      "engine_title_ar": "الدائرة وما بداخلها",
+      "axis_id": "axis_circle_inside_shapes",
+      "axis_title_ar": "أشكال داخل دائرة: مثلث نصف دائرة ومربع ومستطيل وسداسي",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCircleGeometry",
+      "engine_title_ar": "الدائرة وما بداخلها",
+      "axis_id": "axis_circle_tangent_angles",
+      "axis_title_ar": "المماس + علاقات الزوايا المساعدة",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCircleGeometry",
+      "engine_title_ar": "الدائرة وما بداخلها",
+      "axis_id": "axis_circle_composite_shading",
+      "axis_title_ar": "مساحات مركبة وتظليل (الفرق بين شكلين)",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCircleGeometry",
+      "engine_title_ar": "الدائرة وما بداخلها",
+      "axis_id": "axis_circle_tangent_patterns",
+      "axis_title_ar": "أنماط الدوائر المتماسة + قاعدة الوردة",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserCircleGeometry",
+      "engine_title_ar": "الدائرة وما بداخلها",
+      "axis_id": "axis_circle_shortcuts",
+      "axis_title_ar": "اختصارات الدوائر المشهورة (مساحة ومحيط)",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "engine_title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "axis_id": "axis_alt_exterior_equal",
+      "axis_title_ar": "المتبادلة خارجيا (تطابق)",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "engine_title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "axis_id": "axis_alt_interior_equal",
+      "axis_title_ar": "المتبادلة داخليا (تطابق)",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "engine_title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "axis_id": "axis_corresponding_equal",
+      "axis_title_ar": "المتناظرة (تطابق)",
+      "common_trap_ar": "فخ شائع: الخلط بين قيمة النسبة والقيمة بعد النسبة، والصحيح تحديد المطلوب قبل التعويض.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "engine_title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "axis_id": "axis_same_side_interior_180",
+      "axis_title_ar": "المتحالفة داخلية في جهة واحدة (مجموع ١٨٠)",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "engine_title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "axis_id": "axis_support_straight_vertical",
+      "axis_title_ar": "أساسيات داعمة (مستقيمة ١٨٠ ومتقابلة بالرأس)",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "engine_title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "axis_id": "axis_prove_parallel_reverse",
+      "axis_title_ar": "إثبات التوازي من الزوايا",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "engine_title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "axis_id": "axis_parallel_with_triangle",
+      "axis_title_ar": "دمج التوازي مع المثلث",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "engine_title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "axis_id": "axis_parallel_with_quadrilateral",
+      "axis_title_ar": "دمج الرباعي وشبه المنحرف",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "engine_title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "axis_id": "axis_m_rule",
+      "axis_title_ar": "قاعدة حرف إم",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "engine_title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "axis_id": "axis_around_point_360",
+      "axis_title_ar": "زوايا حول نقطة (٣٦٠)",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "engine_title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "axis_id": "axis_comparison_strict",
+      "axis_title_ar": "المقارنة مع تشخيص صارم",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "RP_VOL",
+      "axis_title_ar": "حجم متوازي المستطيلات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "RP_LSA",
+      "axis_title_ar": "المساحة الجانبية لمتوازي المستطيلات",
+      "common_trap_ar": "فخ شائع: الاعتماد على شكل الرسم فقط، والصحيح الاعتماد على القاعدة الهندسية والمعطيات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "RP_TSA",
+      "axis_title_ar": "المساحة الكلية لمتوازي المستطيلات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "UNIT_M3_L",
+      "axis_title_ar": "التحويل بين المتر المكعب واللتر",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "CUBE_VOL_SA",
+      "axis_title_ar": "قوانين المكعب حجم ومساحة سطح",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "CUBE_FACE_DIAG",
+      "axis_title_ar": "قطر وجه المكعب",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "CUBE_COMPOSE",
+      "axis_title_ar": "تركيب المكعب فرق أحجام وثلث خزان",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "CYL_VOL_BASEAREA",
+      "axis_title_ar": "حجم الأسطوانة من مساحة القاعدة",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "CYL_R_FROM_CIRC",
+      "axis_title_ar": "إيجاد نصف القطر من محيط القاعدة",
+      "common_trap_ar": "فخ شائع: إجراء العملية قبل توحيد المقام أو قبل الاختصار، والصحيح ترتيب الخطوات.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "COMPARE_SUFF",
+      "axis_title_ar": "قارن بين قيمتين متى تكفي المعطيات",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "TRAPS_LANGUAGE",
+      "axis_title_ar": "فخاخ اللغة كم مرة زاد",
+      "common_trap_ar": "فخ شائع: بدء الحل قبل توحيد الوحدات، والصحيح توحيدها أولًا ثم الحساب.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "engine_title_ar": "الأشكال ثلاثية الأبعاد",
+      "axis_id": "PYR_VERTICES",
+      "axis_title_ar": "الهرم الرباعي عدد الرؤوس",
+      "common_trap_ar": "فخ شائع: تطبيق قاعدة الأسس أو الجذور في غير موضعها، والصحيح التحقق من الشروط أولًا.",
+      "review_note_ar": "تمت مراجعة صياغة المحور (قاعدة/تطبيق/تحقق) وتثبيت فخ شائع بصياغة مبسطة للمبتدئ."
+    }
+  ]
+}

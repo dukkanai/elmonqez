@@ -1,0 +1,71 @@
+{
+  "schema_version": "fl8-phase3-batch5-verification-v1",
+  "generated_at_utc": "2026-02-25T13:59:50.420Z",
+  "success": true,
+  "gates": [
+    {
+      "gate": "B5-PriorityCoverage",
+      "pass": true,
+      "details": {
+        "files": [
+          {
+            "file": "docs/fl8_guides_overrides/maaserRatiosPercentsGuides.ts",
+            "parsed_axes": 10,
+            "expected_axes": 10
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserPercentCommerceGuides.ts",
+            "parsed_axes": 7,
+            "expected_axes": 7
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserProportionsRatiosGuides.ts",
+            "parsed_axes": 10,
+            "expected_axes": 10
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserGeometryDiagramsGuides.ts",
+            "parsed_axes": 14,
+            "expected_axes": 14
+          }
+        ],
+        "total_axes": 41
+      }
+    },
+    {
+      "gate": "B5-GuideStructure",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    },
+    {
+      "gate": "B5-ArabicScriptAndDigits",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    },
+    {
+      "gate": "B5-FractionSlash",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    },
+    {
+      "gate": "B5-SplitWordScan",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    }
+  ],
+  "scanned_scope": "docs/fl8_guides_overrides/* (priority engines 13..16)",
+  "priority_files": [
+    "docs/fl8_guides_overrides/maaserRatiosPercentsGuides.ts",
+    "docs/fl8_guides_overrides/maaserPercentCommerceGuides.ts",
+    "docs/fl8_guides_overrides/maaserProportionsRatiosGuides.ts",
+    "docs/fl8_guides_overrides/maaserGeometryDiagramsGuides.ts"
+  ]
+}

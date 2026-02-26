@@ -1,0 +1,71 @@
+{
+  "schema_version": "fl8-phase3-batch2-verification-v1",
+  "generated_at_utc": "2026-02-25T13:59:50.070Z",
+  "success": true,
+  "gates": [
+    {
+      "gate": "B2-PriorityCoverage",
+      "pass": true,
+      "details": {
+        "files": [
+          {
+            "file": "docs/fl8_guides_overrides/eng_foundation_quant_maaser_coreGuides.ts",
+            "parsed_axes": 8,
+            "expected_axes": 8
+          },
+          {
+            "file": "docs/fl8_guides_overrides/eng_foundation_quant_counting_time_appliedGuides.ts",
+            "parsed_axes": 11,
+            "expected_axes": 11
+          },
+          {
+            "file": "docs/fl8_guides_overrides/foundation_probability_stats_countGuides.ts",
+            "parsed_axes": 9,
+            "expected_axes": 9
+          },
+          {
+            "file": "docs/fl8_guides_overrides/eng_foundation_quant_maaser_strategy_playbookGuides.ts",
+            "parsed_axes": 6,
+            "expected_axes": 6
+          }
+        ],
+        "total_axes": 34
+      }
+    },
+    {
+      "gate": "B2-GuideStructure",
+      "pass": true,
+      "details": {
+        "checked_rows": 34
+      }
+    },
+    {
+      "gate": "B2-ArabicScriptAndDigits",
+      "pass": true,
+      "details": {
+        "checked_rows": 34
+      }
+    },
+    {
+      "gate": "B2-FractionSlash",
+      "pass": true,
+      "details": {
+        "checked_rows": 34
+      }
+    },
+    {
+      "gate": "B2-SplitWordScan",
+      "pass": true,
+      "details": {
+        "checked_rows": 34
+      }
+    }
+  ],
+  "scanned_scope": "docs/fl8_guides_overrides/* (priority engines 1..4)",
+  "priority_files": [
+    "docs/fl8_guides_overrides/eng_foundation_quant_maaser_coreGuides.ts",
+    "docs/fl8_guides_overrides/eng_foundation_quant_counting_time_appliedGuides.ts",
+    "docs/fl8_guides_overrides/foundation_probability_stats_countGuides.ts",
+    "docs/fl8_guides_overrides/eng_foundation_quant_maaser_strategy_playbookGuides.ts"
+  ]
+}

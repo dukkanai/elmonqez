@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-02-25T13:59:51.001Z",
+  "schema_version": "fl8-content-issue-log-v1",
+  "totals": {
+    "issues": 0,
+    "axes_with_issues": 0
+  },
+  "by_severity": {},
+  "by_type": {},
+  "by_check": {},
+  "rows": []
+}

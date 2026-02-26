@@ -1,0 +1,56 @@
+{
+  "schema_version": "fl8-phase2-verification-v1",
+  "generated_at_utc": "2026-02-25T13:02:43.331Z",
+  "success": true,
+  "gates": [
+    {
+      "gate": "P2-Coverage-IssueChecks",
+      "pass": true,
+      "details": {
+        "observed_checks_count": 0,
+        "mandatory_checks_count": 6
+      }
+    },
+    {
+      "gate": "P2-Glossary-Completeness",
+      "pass": true,
+      "details": {
+        "entries_count": 37
+      }
+    },
+    {
+      "gate": "P2-StyleGuide-Structure",
+      "pass": true,
+      "details": {
+        "sections": 5
+      }
+    },
+    {
+      "gate": "P2-SplitWord-Coverage",
+      "pass": true,
+      "details": {
+        "prohibited_tokens_count": 8
+      }
+    },
+    {
+      "gate": "P2-Numeric-Notation",
+      "pass": true,
+      "details": {
+        "numeric_keys": [
+          "digits",
+          "decimal_separator",
+          "percent_sign",
+          "multiply_sign",
+          "divide_sign",
+          "fraction_slash"
+        ]
+      }
+    }
+  ],
+  "inputs": {
+    "issue_log": "docs/fl8_content_issue_log.json",
+    "rule_pack": "docs/fl8_phase2_rulepack.json",
+    "style_guide": "docs/fl8_arabic_style_guide_v1.md",
+    "glossary": "docs/fl8_glossary_v1.json"
+  }
+}

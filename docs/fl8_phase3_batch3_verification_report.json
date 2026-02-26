@@ -1,0 +1,71 @@
+{
+  "schema_version": "fl8-phase3-batch3-verification-v1",
+  "generated_at_utc": "2026-02-25T13:59:50.192Z",
+  "success": true,
+  "gates": [
+    {
+      "gate": "B3-PriorityCoverage",
+      "pass": true,
+      "details": {
+        "files": [
+          {
+            "file": "docs/fl8_guides_overrides/maaserCyclesPatternsGuides.ts",
+            "parsed_axes": 9,
+            "expected_axes": 9
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserQuickOpsPlaybookGuides.ts",
+            "parsed_axes": 11,
+            "expected_axes": 11
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserEquationsAlgebraGuides.ts",
+            "parsed_axes": 15,
+            "expected_axes": 15
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserDecimalsOpsGuides.ts",
+            "parsed_axes": 11,
+            "expected_axes": 11
+          }
+        ],
+        "total_axes": 46
+      }
+    },
+    {
+      "gate": "B3-GuideStructure",
+      "pass": true,
+      "details": {
+        "checked_rows": 46
+      }
+    },
+    {
+      "gate": "B3-ArabicScriptAndDigits",
+      "pass": true,
+      "details": {
+        "checked_rows": 46
+      }
+    },
+    {
+      "gate": "B3-FractionSlash",
+      "pass": true,
+      "details": {
+        "checked_rows": 46
+      }
+    },
+    {
+      "gate": "B3-SplitWordScan",
+      "pass": true,
+      "details": {
+        "checked_rows": 46
+      }
+    }
+  ],
+  "scanned_scope": "docs/fl8_guides_overrides/* (priority engines 5..8)",
+  "priority_files": [
+    "docs/fl8_guides_overrides/maaserCyclesPatternsGuides.ts",
+    "docs/fl8_guides_overrides/maaserQuickOpsPlaybookGuides.ts",
+    "docs/fl8_guides_overrides/maaserEquationsAlgebraGuides.ts",
+    "docs/fl8_guides_overrides/maaserDecimalsOpsGuides.ts"
+  ]
+}

@@ -1,0 +1,1750 @@
+{
+  "schema_version": "flutter-foundation-manifest-v1",
+  "generated_at_utc": "2026-02-25T13:47:04Z",
+  "source_reference": {
+    "type": "snapshot_hash",
+    "note": "Flutter-local snapshot hash with internal sources only.",
+    "source_digest_sha256": "5331da931cfce00d48f75163ba73d0744c1c3ae06995a8e9119d69d3bc9b9ba5",
+    "registry_path": "apps/flutter_app/docs/foundation_manifest.json",
+    "files_hashed": [
+      "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_counting_time_appliedGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_maaser_coreGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_maaser_strategy_playbookGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/foundation_probability_stats_countGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserArithmeticMeanGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserCircleGeometryGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserCyclesPatternsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserDecimalsOpsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserEquationsAlgebraGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserExponentsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserFractionsPlaybookGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserGeometryDiagramsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserParallelTransversalGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserPercentCommerceGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserProportionsRatiosGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserQuickOpsPlaybookGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserRatiosPercentsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserRectangleGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserRootsRadicalsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserSpeedMotionGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserSquareRhombusGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserTrianglesGeometryGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/three_dim_solids_v1Guides.ts",
+      "apps/flutter_app/docs/foundation_manifest.json"
+    ]
+  },
+  "totals": {
+    "engines": 23,
+    "axes": 234
+  },
+  "engines": [
+    {
+      "engine_id": "eng:foundation:quant:maaser_core",
+      "title_ar": "عمليات أولية 1",
+      "description_ar": "تأسيس كمي يدرّبك على ترتيب العمليات، واستراتيجيات الجمع الذكي، ومهارات المتتاليات والزوجي/الفردي، وحيل الضرب والقسمة للأعداد الكبيرة — مع تشخيص أخطائك وتكييف التدريب حتى الإتقان بثبات يومين.",
+      "source_order": 1,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_maaser_coreGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_maaser_coreGuides.ts",
+      "axes": [
+        {
+          "axis_id": "axis:sop",
+          "title_ar": "ترتيب العمليات الحسابية (SOP)",
+          "description_ar": "الأقواس ثم الأسس ثم الضرب/القسمة ثم الجمع/الطرح.",
+          "source_order": 1
+        },
+        {
+          "axis_id": "axis:repeated_add",
+          "title_ar": "جمع متكرر ← ضرب",
+          "description_ar": "تحويل الجمع المتكرر إلى ضرب مع الكسور المبسطة.",
+          "source_order": 2
+        },
+        {
+          "axis_id": "axis:harmonious",
+          "title_ar": "الجمع المتناغم",
+          "description_ar": "تكوين أزواج تعطي 100/1000 أو 1 في الكسور العشرية.",
+          "source_order": 3
+        },
+        {
+          "axis_id": "axis:factor",
+          "title_ar": "الجمع بالعامل المشترك",
+          "description_ar": "استخراج العامل المشترك قبل الجمع.",
+          "source_order": 4
+        },
+        {
+          "axis_id": "axis:sequence_sum",
+          "title_ar": "جمع المتتاليات",
+          "description_ar": "استخدام صيغ 1..n و m..n والحالات الخاصة.",
+          "source_order": 5
+        },
+        {
+          "axis_id": "axis:parity_sums",
+          "title_ar": "جمع الزوجي والفردي",
+          "description_ar": "قوانين مجموعات الزوجي/الفردي والمقارنة السريعة.",
+          "source_order": 6
+        },
+        {
+          "axis_id": "axis:big_mul_div",
+          "title_ar": "استراتيجيات الضرب والقسمة الكبيرة",
+          "description_ar": "آحاد/عشرات/دلتا/تجميع الأقواس.",
+          "source_order": 7
+        },
+        {
+          "axis_id": "axis:comprehensive",
+          "title_ar": "التدريبات الشاملة",
+          "description_ar": "مزج ذكي بين المحاور بوزن أعلى للأضعف.",
+          "source_order": 8
+        }
+      ],
+      "axes_count": 8,
+      "display_order": 1
+    },
+    {
+      "engine_id": "eng:foundation:quant:counting_time_applied",
+      "title_ar": "العدّ الذكي والزمن (مسائل تطبيقية)",
+      "description_ar": "تأسيس كمي يرفع مهارة الطالب في: العدّ بين/من..إلى، عدّ الزوجي/الفردي، مسائل الطابور، التجميعات (مباريات/مصافحات/هدايا)، القطع والقصّ والزمن، الأعمدة والمسافات، عدّ المربعات/المستطيلات/المثلثات بصيغ نصية، زوايا الساعة وحركة العقارب، معدل العمل، نقطة التعادل (Break-even)، والزكاة — مع تشخيص أخطاء وتوصيات حتى الإتقان بثبات يومين.",
+      "source_order": 2,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_counting_time_appliedGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_counting_time_appliedGuides.ts",
+      "axes": [
+        {
+          "axis_id": "axis:interval_count",
+          "title_ar": "العدّ بين/من..إلى",
+          "description_ar": "العد داخل مدى الأعداد الصحيحة والكسور.",
+          "source_order": 1
+        },
+        {
+          "axis_id": "axis:parity_count",
+          "title_ar": "عدّ الزوجي والفردي",
+          "description_ar": "تحديد أول وآخر عدد مناسب ثم تطبيق الصيغة.",
+          "source_order": 2
+        },
+        {
+          "axis_id": "axis:queue_rank",
+          "title_ar": "ترتيب الطابور",
+          "description_ar": "العلاقات بين الأمام والخلف والعدد الكلي.",
+          "source_order": 3
+        },
+        {
+          "axis_id": "axis:pairings",
+          "title_ar": "التجميعات والمصافحات",
+          "description_ar": "موجه/غير موجه ونسخ عكسية.",
+          "source_order": 4
+        },
+        {
+          "axis_id": "axis:cuts_clips",
+          "title_ar": "القصّ والمشابك",
+          "description_ar": "عدد القطع والقصات والزمن النسبي.",
+          "source_order": 5
+        },
+        {
+          "axis_id": "axis:markers_spacing",
+          "title_ar": "الأعمدة والمسافات",
+          "description_ar": "التمييز بين عدد العلامات وعدد الفجوات.",
+          "source_order": 6
+        },
+        {
+          "axis_id": "axis:shapes_count_text",
+          "title_ar": "عد الأشكال نصيًا",
+          "description_ar": "مربعات/مستطيلات/مثلثات بدون صور.",
+          "source_order": 7
+        },
+        {
+          "axis_id": "axis:work_rate",
+          "title_ar": "معدل العمل",
+          "description_ar": "معدلات مشتركة مع التعبئة/التفريغ.",
+          "source_order": 8
+        },
+        {
+          "axis_id": "axis:clock_angles",
+          "title_ar": "زوايا الساعة",
+          "description_ar": "حركة العقارب وزاوية صغرى/كبرى.",
+          "source_order": 9
+        },
+        {
+          "axis_id": "axis:time_timeline",
+          "title_ar": "الخط الزمني",
+          "description_ar": "الزمن الصافي مع دورات 12 ساعة.",
+          "source_order": 10
+        },
+        {
+          "axis_id": "axis:finance_mix",
+          "title_ar": "الماليات المختلطة",
+          "description_ar": "Break-even، الزكاة، وتمارين مختلطة.",
+          "source_order": 11
+        }
+      ],
+      "axes_count": 11,
+      "display_order": 2
+    },
+    {
+      "engine_id": "foundation_probability_stats_count",
+      "title_ar": "الاحتمال والعد والإحصاء",
+      "description_ar": "محرك تأسيسي يغطي فضاء العينة والحدث وقانون الاحتمال ومبدأ العد والوسط والوسيط والمنوال والمدى والتباديل والتوافيق ومسائل الدمج.",
+      "source_order": 3,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/foundation_probability_stats_countGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/foundation_probability_stats_countGuides.ts",
+      "axes": [
+        {
+          "axis_id": "a_sample_space",
+          "title_ar": "فضاء العينة",
+          "description_ar": "حساب عدد النواتج الممكنة باستخدام مبدأ العد.",
+          "source_order": 1
+        },
+        {
+          "axis_id": "a_prob_basics",
+          "title_ar": "أساسيات الاحتمال",
+          "description_ar": "احتمال الحدث يساوي نواتج الحدث على نواتج الفضاء.",
+          "source_order": 2
+        },
+        {
+          "axis_id": "a_prob_complements_unknown",
+          "title_ar": "المجهول في الاحتمال",
+          "description_ar": "استخدام قاعدة مجموع الاحتمالات يساوي واحد.",
+          "source_order": 3
+        },
+        {
+          "axis_id": "a_prob_compound",
+          "title_ar": "الاحتمال المركب",
+          "description_ar": "تجارب مركبة مثل رمي قطعة نقد ونرد أكثر من مرة.",
+          "source_order": 4
+        },
+        {
+          "axis_id": "a_prob_without_replacement",
+          "title_ar": "احتمال دون إرجاع",
+          "description_ar": "تحديث المقام والبسط بعد كل سحب.",
+          "source_order": 5
+        },
+        {
+          "axis_id": "a_counting_principle",
+          "title_ar": "مبدأ العد",
+          "description_ar": "العد في الأبواب والأرقام والكلمات والرموز.",
+          "source_order": 6
+        },
+        {
+          "axis_id": "a_statistics",
+          "title_ar": "الإحصاء الوصفي",
+          "description_ar": "الوسط والوسيط والمنوال والمدى والمقارنة بينها.",
+          "source_order": 7
+        },
+        {
+          "axis_id": "a_perm_comb",
+          "title_ar": "التباديل والتوافيق",
+          "description_ar": "تمييز أهمية الترتيب في العد.",
+          "source_order": 8
+        },
+        {
+          "axis_id": "a_hybrid",
+          "title_ar": "تدريبات دمج",
+          "description_ar": "دمج الاحتمال والعد والإحصاء في نمط اختباري.",
+          "source_order": 9
+        }
+      ],
+      "axes_count": 9,
+      "display_order": 3
+    },
+    {
+      "engine_id": "eng:foundation:quant:maaser_strategy_playbook",
+      "title_ar": "تأسيس المعاصر — استراتيجيات الحسم السريع",
+      "description_ar": "محرك تأسيسي لتجربة الخيارات وبوابة المساواة والقيود الذكية والحل بالرسم والاستبدال بالأرقام وبوابة القرار لاختيار الاستراتيجية الأنسب.",
+      "source_order": 4,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_maaser_strategy_playbookGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_maaser_strategy_playbookGuides.ts",
+      "axes": [
+        {
+          "axis_id": "trial_filter_equation",
+          "title_ar": "تجربة الخيارات وبناء المعادلة",
+          "description_ar": "تحويل الوصف إلى معادلة ثم تصفية الخيارات سريعًا.",
+          "source_order": 1
+        },
+        {
+          "axis_id": "equality_gate_trials",
+          "title_ar": "بوابة المساواة داخل المعادلات",
+          "description_ar": "قفل التساوي بتجربة قيمة صحيحة بعد التبسيط.",
+          "source_order": 2
+        },
+        {
+          "axis_id": "smart_constraints",
+          "title_ar": "القيود الذكية: قسمة وأولية وإيجابية",
+          "description_ar": "استبعاد سريع لغير الممكن قبل الحساب.",
+          "source_order": 3
+        },
+        {
+          "axis_id": "visual_mapping_deltas",
+          "title_ar": "الحل بالرسم وفرق الفروق",
+          "description_ar": "بناء خريطة طبقات واستخراج فرق الفروق بدقة.",
+          "source_order": 4
+        },
+        {
+          "axis_id": "substitution_comparisons",
+          "title_ar": "الاستبدال بأرقام: المقارنات والحواف",
+          "description_ar": "اختبار قيم مناسبة ثم فحص الحافة قبل القرار.",
+          "source_order": 5
+        },
+        {
+          "axis_id": "strategy_selector",
+          "title_ar": "بوابة القرار: اختر الاستراتيجية الأنسب",
+          "description_ar": "اختيار الأداة الأسرع حسب نمط السؤال.",
+          "source_order": 6
+        }
+      ],
+      "axes_count": 6,
+      "display_order": 4
+    },
+    {
+      "engine_id": "maaserCyclesPatterns",
+      "title_ar": "الدورية والأنماط",
+      "description_ar": "محرك إتقان تشخيصي يدرّب على دوري الأيام سبعة ودوري الساعات أربع وعشرين، والخانة في النمط الدوري ومنها خانات الفاصلة، وآحاد القوى ودورية سالب واحد أس ن، وفلتر الأنماط العددية، والمتتابعة الحسابية، والكسور داخل الأنماط، وأنماط الأشكال بالتمثيل النصي",
+      "source_order": 5,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserCyclesPatternsGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserCyclesPatternsGuides.ts",
+      "axes": [
+        {
+          "axis_id": "decision_gate",
+          "title_ar": "بوابة القرار",
+          "description_ar": "تصنيف السؤال إلى الاستراتيجية الأنسب قبل الحساب",
+          "source_order": 1
+        },
+        {
+          "axis_id": "weekly_cycle_7",
+          "title_ar": "دوري الأيام",
+          "description_ar": "الحركة على دورة الأيام مع صيغ بعد وقبل وتبدأ وتنتهي",
+          "source_order": 2
+        },
+        {
+          "axis_id": "hourly_cycle_24",
+          "title_ar": "دوري الساعات",
+          "description_ar": "التحويل بين دورة اليوم ودورة الساعة دون خلط",
+          "source_order": 3
+        },
+        {
+          "axis_id": "periodic_indexing",
+          "title_ar": "الخانة في نمط دوري",
+          "description_ar": "تحديد الخانة المطلوبة في دورة نصية أو خانات عشرية",
+          "source_order": 4
+        },
+        {
+          "axis_id": "units_digit_powers",
+          "title_ar": "آحاد القوى",
+          "description_ar": "استخدام دورية الآحاد وحالة سالب واحد أس ن",
+          "source_order": 5
+        },
+        {
+          "axis_id": "pattern_filter_next_term",
+          "title_ar": "فلتر الأنماط",
+          "description_ar": "تمييز نوع النمط العددي واختيار الحد التالي",
+          "source_order": 6
+        },
+        {
+          "axis_id": "arithmetic_sequence",
+          "title_ar": "المتتابعة الحسابية",
+          "description_ar": "الحد النوني وتطبيقات الأعواد والإنتاج الأسبوعي",
+          "source_order": 7
+        },
+        {
+          "axis_id": "fraction_patterns",
+          "title_ar": "الكسور داخل الأنماط",
+          "description_ar": "نمط الكسور والتبسيط والتحويل بين صحيح وكسر",
+          "source_order": 8
+        },
+        {
+          "axis_id": "shape_patterns_text",
+          "title_ar": "أنماط الأشكال نصيا",
+          "description_ar": "استخراج قاعدة الشكل من تمثيل نصي بلا رسم",
+          "source_order": 9
+        }
+      ],
+      "axes_count": 9,
+      "display_order": 5
+    },
+    {
+      "engine_id": "maaserQuickOpsPlaybook",
+      "title_ar": "القسمة والتبسيط والبواقي والتحويلات",
+      "description_ar": "تدر ب على اختصارات الضرب والقسمة وتجزئة الأعداد والاختصار في الكسور والتقريب للأعداد المتناغمة وقواعد القابلية والأوليات والتحليل والبواقي وكم داخل كم والتحويلات مع بوابة قرار تختار بها الاستراتيجية الأسرع",
+      "source_order": 6,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserQuickOpsPlaybookGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserQuickOpsPlaybookGuides.ts",
+      "axes": [
+        {
+          "axis_id": "axis_decision_gate",
+          "title_ar": "بوابة القرار",
+          "description_ar": "اختيار أسرع استراتيجية قبل البدء بالحساب",
+          "source_order": 1
+        },
+        {
+          "axis_id": "axis_shortcuts",
+          "title_ar": "اختصارات الضرب والقسمة",
+          "description_ar": "تطبيق اختصارات ذهنية للأعداد المتناغمة",
+          "source_order": 2
+        },
+        {
+          "axis_id": "axis_division_workflows",
+          "title_ar": "مسارات القسمة",
+          "description_ar": "تمييز القسمة المطولة عن التجزئة الأنسب",
+          "source_order": 3
+        },
+        {
+          "axis_id": "axis_decompose_7_11",
+          "title_ar": "تجزئة السبعة والأحد عشر",
+          "description_ar": "استخدام تجزئة خاصة للحساب السريع",
+          "source_order": 4
+        },
+        {
+          "axis_id": "axis_canceling_fractions",
+          "title_ar": "اختصار الكسور",
+          "description_ar": "اختصار مشترك وتبسيط مباشر قبل الضرب",
+          "source_order": 5
+        },
+        {
+          "axis_id": "axis_harmonization",
+          "title_ar": "التقريب والمتناغمات",
+          "description_ar": "تقريب ذكي عند وجود كلمة تقريبا",
+          "source_order": 6
+        },
+        {
+          "axis_id": "axis_divisibility",
+          "title_ar": "قواعد القابلية",
+          "description_ar": "تصفية سريعة بالقواعد دون قسمة مطولة",
+          "source_order": 7
+        },
+        {
+          "axis_id": "axis_primes_factorization",
+          "title_ar": "الأوليات والتحليل",
+          "description_ar": "تمييز الأولي والتحليل لعوامل أولية",
+          "source_order": 8
+        },
+        {
+          "axis_id": "axis_remainders_contracts",
+          "title_ar": "البواقي والعكس",
+          "description_ar": "ربط الباقي بالمضاعف الأقرب وعكس العملية",
+          "source_order": 9
+        },
+        {
+          "axis_id": "axis_counting_units",
+          "title_ar": "كم داخل كم",
+          "description_ar": "عد وحدات ضمن وحدات مع كسر داخل كسر",
+          "source_order": 10
+        },
+        {
+          "axis_id": "axis_conversions",
+          "title_ar": "التحويلات والمقارنات",
+          "description_ar": "تحويل وحدات ومقارنة مباشرة دون إطالة",
+          "source_order": 11
+        }
+      ],
+      "axes_count": 11,
+      "display_order": 6
+    },
+    {
+      "engine_id": "maaserEquationsAlgebra",
+      "title_ar": "المعادلات والجبر السريع",
+      "description_ar": "ميزان المعادلة وعزل المجهول والكسور داخل المعادلات والأنظمة والمتباينات وقلب الإشارة والحذف بالنظر والتحقق وفرق مربعين والمربع الكامل والميل والتناسب والمضاعف والقاسم المشترك",
+      "source_order": 7,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserEquationsAlgebraGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserEquationsAlgebraGuides.ts",
+      "axes": [
+        {
+          "axis_id": "decisionGate",
+          "title_ar": "بوابة القرار: اختر المسار الأسرع",
+          "description_ar": "تصنيف السؤال قبل التنفيذ",
+          "source_order": 1
+        },
+        {
+          "axis_id": "linearBalance",
+          "title_ar": "ميزان المعادلة وعزل س",
+          "description_ar": "عزل المجهول خطوة خطوة",
+          "source_order": 2
+        },
+        {
+          "axis_id": "solutionCountIdentity",
+          "title_ar": "حل واحد ولا حل وحلول لا نهائية",
+          "description_ar": "تمييز حالة المعادلة",
+          "source_order": 3
+        },
+        {
+          "axis_id": "fractionsEquations",
+          "title_ar": "الكسور داخل المعادلات",
+          "description_ar": "مقامات ومقلوب وتوحيد",
+          "source_order": 4
+        },
+        {
+          "axis_id": "placeValueAddition",
+          "title_ar": "ترتيب الخانات والجمع الكبير",
+          "description_ar": "تقدير قيمة الخانة وقسمة على عشرة",
+          "source_order": 5
+        },
+        {
+          "axis_id": "systemsElimination",
+          "title_ar": "الأنظمة بالحذف",
+          "description_ar": "إلغاء حد ثم تعويض",
+          "source_order": 6
+        },
+        {
+          "axis_id": "compareReasoning",
+          "title_ar": "المقارنة والتبرير",
+          "description_ar": "مقارنة مع احتمال لا يمكن الحسم",
+          "source_order": 7
+        },
+        {
+          "axis_id": "inequalities",
+          "title_ar": "المتباينات",
+          "description_ar": "قلب الإشارة عند الضرب أو القسمة بالسالب",
+          "source_order": 8
+        },
+        {
+          "axis_id": "sightCancel",
+          "title_ar": "الحذف بالنظر",
+          "description_ar": "تبسيط سريع ثم تحقق",
+          "source_order": 9
+        },
+        {
+          "axis_id": "algebraIdentities",
+          "title_ar": "هويات جبرية",
+          "description_ar": "فرق مربعين ومربع كامل",
+          "source_order": 10
+        },
+        {
+          "axis_id": "slopeLines",
+          "title_ar": "الميل",
+          "description_ar": "ميل مستقيم من نقطتين أو معادلة",
+          "source_order": 11
+        },
+        {
+          "axis_id": "proportions",
+          "title_ar": "التناسب",
+          "description_ar": "ترتيب النسب والضرب التبادلي",
+          "source_order": 12
+        },
+        {
+          "axis_id": "lcmMeetings",
+          "title_ar": "المضاعف المشترك الأصغر",
+          "description_ar": "موعد الالتقاء المتكرر",
+          "source_order": 13
+        },
+        {
+          "axis_id": "gcdTiling",
+          "title_ar": "القاسم المشترك الأكبر",
+          "description_ar": "أكبر تقسيم متساو",
+          "source_order": 14
+        },
+        {
+          "axis_id": "examMix",
+          "title_ar": "مراجعة مختلطة",
+          "description_ar": "قياس قرار وتنفيذ",
+          "source_order": 15
+        }
+      ],
+      "axes_count": 15,
+      "display_order": 7
+    },
+    {
+      "engine_id": "maaserDecimalsOps",
+      "title_ar": "الأعداد العشرية",
+      "description_ar": "تدريب تشخيصي على الفاصلة تحت الفاصلة والأصفار والحمل والاستلاف وطرح العشري من صحيح وضرب العشري ومقارنة السوالب والقسمة بعد وزن الفواصل وقوى العشرة والتحويلات والتقريب وتجربة الخيارات والمسائل اللفظية",
+      "source_order": 8,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserDecimalsOpsGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserDecimalsOpsGuides.ts",
+      "axes": [
+        {
+          "axis_id": "dec_align_zeros",
+          "title_ar": "محاذاة الفاصلة والأصفار",
+          "description_ar": "الفاصلة تحت الفاصلة وتكميل الأصفار",
+          "source_order": 1
+        },
+        {
+          "axis_id": "dec_carry_borrow",
+          "title_ar": "الحمل والاستلاف",
+          "description_ar": "حمل الجمع واستلاف الطرح المتسلسل",
+          "source_order": 2
+        },
+        {
+          "axis_id": "dec_mixed_ops_focus",
+          "title_ar": "الترتيب في العمليات المختلطة",
+          "description_ar": "اجمع المتشابه ثم اطرح",
+          "source_order": 3
+        },
+        {
+          "axis_id": "dec_int_minus_decimal",
+          "title_ar": "طرح عشري من صحيح",
+          "description_ar": "حذف الفاصلة مؤقتا ثم الإرجاع",
+          "source_order": 4
+        },
+        {
+          "axis_id": "dec_multiply_places",
+          "title_ar": "ضرب الأعداد العشرية",
+          "description_ar": "جمع خانات الفاصلة في الناتج",
+          "source_order": 5
+        },
+        {
+          "axis_id": "dec_powers_places",
+          "title_ar": "قوى العشري",
+          "description_ar": "تكرار الضرب وتجميع خانات الفاصلة",
+          "source_order": 6
+        },
+        {
+          "axis_id": "dec_compare_weight",
+          "title_ar": "مقارنة الأعداد العشرية",
+          "description_ar": "وزن الخانات قبل المقارنة",
+          "source_order": 7
+        },
+        {
+          "axis_id": "dec_compare_negatives",
+          "title_ar": "مقارنة السوالب العشرية",
+          "description_ar": "الأقرب للصفر هو الأكبر بين السوالب",
+          "source_order": 8
+        },
+        {
+          "axis_id": "dec_divide_weight",
+          "title_ar": "قسمة العشري بعد الوزن",
+          "description_ar": "وزن الطرفين ثم حذف الفواصل",
+          "source_order": 9
+        },
+        {
+          "axis_id": "dec_powers10_shift_units",
+          "title_ar": "قوى العشرة والتحويلات",
+          "description_ar": "تحريك الفاصلة وتحويل الوحدات",
+          "source_order": 10
+        },
+        {
+          "axis_id": "dec_round_options_word",
+          "title_ar": "التقريب وتجربة الخيارات",
+          "description_ar": "تقريب واستبعاد وخطوات لفظية",
+          "source_order": 11
+        }
+      ],
+      "axes_count": 11,
+      "display_order": 8
+    },
+    {
+      "engine_id": "maaserFractionsPlaybook",
+      "title_ar": "الكسور",
+      "description_ar": "تدريب تشخيصي على توحيد المقامات، الأعداد الكسرية، الإشارات، الاختصار قبل الضرب، القسمة بالقلب، الأقواس، المقارنة، قواعد الصفر إلى الواحد، معادلات الكسور، والمسائل اللفظية مثل المتبقي والرسم",
+      "source_order": 9,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserFractionsPlaybookGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserFractionsPlaybookGuides.ts",
+      "axes": [
+        {
+          "axis_id": "ax_addSub_unify",
+          "title_ar": "جمع وطرح الكسور",
+          "description_ar": "توحيد المقام والاختصار",
+          "source_order": 1
+        },
+        {
+          "axis_id": "ax_signs_mixed",
+          "title_ar": "الإشارات والأعداد الكسرية",
+          "description_ar": "إشارة الناتج وتحويل الكسري",
+          "source_order": 2
+        },
+        {
+          "axis_id": "ax_simplify_early",
+          "title_ar": "الاختصار المبكر",
+          "description_ar": "تبسيط أولي وتجميع المتشابه",
+          "source_order": 3
+        },
+        {
+          "axis_id": "ax_mul_fractions",
+          "title_ar": "ضرب الكسور",
+          "description_ar": "اختصار تبادلي قبل الضرب",
+          "source_order": 4
+        },
+        {
+          "axis_id": "ax_div_reciprocal",
+          "title_ar": "القسمة بالقلب",
+          "description_ar": "اقلب الثاني ثم اضرب",
+          "source_order": 5
+        },
+        {
+          "axis_id": "ax_compound_ops",
+          "title_ar": "العمليات المركبة",
+          "description_ar": "الأقواس وواحد على كسر",
+          "source_order": 6
+        },
+        {
+          "axis_id": "ax_compare_fractions",
+          "title_ar": "مقارنة الكسور",
+          "description_ar": "مقارنة سريعة وإشارة",
+          "source_order": 7
+        },
+        {
+          "axis_id": "ax_between0and1_rules",
+          "title_ar": "قواعد الصفر إلى الواحد",
+          "description_ar": "القوى والمقلوب",
+          "source_order": 8
+        },
+        {
+          "axis_id": "ax_fraction_equations",
+          "title_ar": "معادلات الكسور",
+          "description_ar": "حل المعادلة وفخ واحد على س",
+          "source_order": 9
+        },
+        {
+          "axis_id": "ax_word_problems_remainder",
+          "title_ar": "المسائل اللفظية",
+          "description_ar": "المتبقي والرسم والسعة",
+          "source_order": 10
+        }
+      ],
+      "axes_count": 10,
+      "display_order": 9
+    },
+    {
+      "engine_id": "maaserRootsRadicals",
+      "title_ar": "الجذور",
+      "description_ar": "معنى الجذر والدليل تربيعي وتكعيبي ونوني، جذور مشهورة وتقريب الرينج، مقارنات سريعة، تبسيط الجذور والكسور الجذرية ومنع توزيع الجذر على الجمع، جمع وطرح وضرب وقسمة الجذور، انطاق المقام بالمرافق، جذور عشرية وعشرة أس سالب، ومعادلات جذورية مع التحويل النوني",
+      "source_order": 10,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserRootsRadicalsGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserRootsRadicalsGuides.ts",
+      "axes": [
+        {
+          "axis_id": "decisionGateway",
+          "title_ar": "بوابة القرار",
+          "description_ar": "اختيار أسرع استراتيجية",
+          "source_order": 1
+        },
+        {
+          "axis_id": "rootMeaningIndex",
+          "title_ar": "معنى الجذر والدليل",
+          "description_ar": "تربيعي وتكعيبي ونوني",
+          "source_order": 2
+        },
+        {
+          "axis_id": "famousRoots",
+          "title_ar": "جذور مشهورة",
+          "description_ar": "الجداول والرقم الأخير",
+          "source_order": 3
+        },
+        {
+          "axis_id": "approximationRange",
+          "title_ar": "التقريب والرينج",
+          "description_ar": "بين مربعين ومقارنات",
+          "source_order": 4
+        },
+        {
+          "axis_id": "simplifyRoots",
+          "title_ar": "تبسيط الجذور",
+          "description_ar": "تحليل واختصار صحيح",
+          "source_order": 5
+        },
+        {
+          "axis_id": "addSubtractRoots",
+          "title_ar": "جمع وطرح الجذور",
+          "description_ar": "متشابه وغير متشابه",
+          "source_order": 6
+        },
+        {
+          "axis_id": "multiplyDivideRoots",
+          "title_ar": "ضرب وقسمة الجذور",
+          "description_ar": "دمج صحيح مع التبسيط",
+          "source_order": 7
+        },
+        {
+          "axis_id": "rationalizeConjugate",
+          "title_ar": "انطاق المقام",
+          "description_ar": "المرافق وفرق المربعين",
+          "source_order": 8
+        },
+        {
+          "axis_id": "decimalRoots",
+          "title_ar": "جذور عشرية",
+          "description_ar": "فاصلة وعشرة أس سالب",
+          "source_order": 9
+        },
+        {
+          "axis_id": "radicalEquationsNthRoot",
+          "title_ar": "معادلات جذورية",
+          "description_ar": "عزل الجذر والتحقق والتحويل",
+          "source_order": 10
+        }
+      ],
+      "axes_count": 10,
+      "display_order": 10
+    },
+    {
+      "engine_id": "maaserExponents",
+      "title_ar": "الأسس",
+      "description_ar": "أسس اثنين وثلاثة والتربيعات بالتضعيف، قاعدة الأس صفر، بوابات الأساس المتساوي والأس المتساوي، نفس الأس مع أساسات مختلفة، أس الأس وفرق الأقواس، ضرب وقسمة الأساسات المتشابهة، العامل المشترك، إدارة الإشارة، الأس السالب بالقلب، والمقارنة بين الأسس الكبيرة",
+      "source_order": 11,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserExponentsGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserExponentsGuides.ts",
+      "axes": [
+        {
+          "axis_id": "speedBank",
+          "title_ar": "بنك السرعة",
+          "description_ar": "تضعيف وتربيعات سريعة",
+          "source_order": 1
+        },
+        {
+          "axis_id": "decisionGate",
+          "title_ar": "بوابة القرار",
+          "description_ar": "اختيار القاعدة المناسبة",
+          "source_order": 2
+        },
+        {
+          "axis_id": "zeroExponent",
+          "title_ar": "الأس صفر",
+          "description_ar": "أي أساس غير الصفر",
+          "source_order": 3
+        },
+        {
+          "axis_id": "equalBase",
+          "title_ar": "أساس متساو",
+          "description_ar": "تساوي الأساس يحدد الأس",
+          "source_order": 4
+        },
+        {
+          "axis_id": "equalExponentOddEven",
+          "title_ar": "أس متساو فردي زوجي",
+          "description_ar": "قيمة واحدة أو قيمتان",
+          "source_order": 5
+        },
+        {
+          "axis_id": "sameExponentDifferentBase",
+          "title_ar": "نفس الأس وأسسان مختلفان",
+          "description_ar": "متى يكون الأس صفرا",
+          "source_order": 6
+        },
+        {
+          "axis_id": "reverseEngineering",
+          "title_ar": "هندسة عكسية",
+          "description_ar": "المطلوب ليس المجهول",
+          "source_order": 7
+        },
+        {
+          "axis_id": "powerOfPower",
+          "title_ar": "أس الأس",
+          "description_ar": "ضرب الأسين وفرق القوس",
+          "source_order": 8
+        },
+        {
+          "axis_id": "sameBaseMulDiv",
+          "title_ar": "ضرب وقسمة نفس الأساس",
+          "description_ar": "جمع وطرح الأسس",
+          "source_order": 9
+        },
+        {
+          "axis_id": "factorizationGate",
+          "title_ar": "بوابة العامل المشترك",
+          "description_ar": "سحب القوة المشتركة",
+          "source_order": 10
+        },
+        {
+          "axis_id": "signManagement",
+          "title_ar": "إدارة الإشارة",
+          "description_ar": "خارج القوس وداخله",
+          "source_order": 11
+        },
+        {
+          "axis_id": "negativeExponentFlip",
+          "title_ar": "الأس السالب",
+          "description_ar": "القلب إلى مقلوب",
+          "source_order": 12
+        },
+        {
+          "axis_id": "bigExponentBenchmark",
+          "title_ar": "مقارنة أسس كبيرة",
+          "description_ar": "توحيد أساس وحذف مشترك",
+          "source_order": 13
+        }
+      ],
+      "axes_count": 13,
+      "display_order": 11
+    },
+    {
+      "engine_id": "maaserSpeedMotion",
+      "title_ar": "السرعة والحركة",
+      "description_ar": "توحيد الوحدات، وقوانين السرعة والمسافة والزمن، وحركة جسمين، وزمن اللحاق، والسرعة المتوسطة، ومسافة العجلة، مع تشخيص أخطاء التقريب والمقارنات.",
+      "source_order": 12,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserSpeedMotionGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserSpeedMotionGuides.ts",
+      "axes": [
+        {
+          "axis_id": "unitsGovernance",
+          "title_ar": "حوكمة الوحدات",
+          "description_ar": "تحويلات المسافة والزمن",
+          "source_order": 1
+        },
+        {
+          "axis_id": "sdtCore",
+          "title_ar": "قلب ف ع ز",
+          "description_ar": "سرعة ومسافة وزمن",
+          "source_order": 2
+        },
+        {
+          "axis_id": "timeOfDay",
+          "title_ar": "وقت اليوم",
+          "description_ar": "انطلاق ووصول وربع ساعة",
+          "source_order": 3
+        },
+        {
+          "axis_id": "relativeMotion",
+          "title_ar": "حركة نسبية",
+          "description_ar": "نفس الاتجاه أو عكسه",
+          "source_order": 4
+        },
+        {
+          "axis_id": "catchUp",
+          "title_ar": "زمن اللحاق",
+          "description_ar": "تأخير وانطلاقة ثانية",
+          "source_order": 5
+        },
+        {
+          "axis_id": "averageSpeed",
+          "title_ar": "السرعة المتوسطة",
+          "description_ar": "صيغة صحيحة بلا تقريب",
+          "source_order": 6
+        },
+        {
+          "axis_id": "wheelRotations",
+          "title_ar": "لفات العجلة",
+          "description_ar": "محيط وضرب عدد اللفات",
+          "source_order": 7
+        },
+        {
+          "axis_id": "opsComparisons",
+          "title_ar": "عمليات ومقارنات",
+          "description_ar": "ضرب تبادلي وبوابة التقريب",
+          "source_order": 8
+        }
+      ],
+      "axes_count": 8,
+      "display_order": 12
+    },
+    {
+      "engine_id": "maaserRatiosPercents",
+      "title_ar": "النسب والنسب المئوية",
+      "description_ar": "تحويل بين الكسر والعدد العشري والنسبة المئوية، تبسيط النسبة، حساب الجزء والكل، الزيادة والخصم، المقارنات، توحيد الوحدات، ومسائل الرسومات.",
+      "source_order": 13,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserRatiosPercentsGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserRatiosPercentsGuides.ts",
+      "axes": [
+        {
+          "axis_id": "ratio_format_simplify",
+          "title_ar": "صياغة وتبسيط النسبة",
+          "description_ar": "تحويل الصياغة وتبسيطها",
+          "source_order": 1
+        },
+        {
+          "axis_id": "convert_speed_bank",
+          "title_ar": "بنك التحويل السريع",
+          "description_ar": "بين الكسر والعشري والنسبة المئوية",
+          "source_order": 2
+        },
+        {
+          "axis_id": "percent_core_formula",
+          "title_ar": "قلب قانون النسبة المئوية",
+          "description_ar": "جزء على كل ثم ضرب",
+          "source_order": 3
+        },
+        {
+          "axis_id": "percent_of_value_forward",
+          "title_ar": "حساب النسبة من قيمة",
+          "description_ar": "انطلاق مباشر من ٪",
+          "source_order": 4
+        },
+        {
+          "axis_id": "whole_from_part_reverse",
+          "title_ar": "إرجاع الكل من الجزء",
+          "description_ar": "حل عكسي من الجزء",
+          "source_order": 5
+        },
+        {
+          "axis_id": "percent_equations_compare",
+          "title_ar": "معادلات ومقارنات النسبة المئوية",
+          "description_ar": "عزل مجهول ومقارنة قيم",
+          "source_order": 6
+        },
+        {
+          "axis_id": "percent_change_discounts",
+          "title_ar": "الزيادة والخصم",
+          "description_ar": "سعر بعد خصم وتغيرات متتابعة",
+          "source_order": 7
+        },
+        {
+          "axis_id": "units_and_tiny_percents",
+          "title_ar": "الوحدات والنسب الصغيرة",
+          "description_ar": "توحيد وحدة ونسب دقيقة",
+          "source_order": 8
+        },
+        {
+          "axis_id": "visuals_shading_partition",
+          "title_ar": "رسومات وتظليل",
+          "description_ar": "قراءة الأجزاء المتساوية",
+          "source_order": 9
+        },
+        {
+          "axis_id": "estimation_shortcuts",
+          "title_ar": "اختصارات التقدير",
+          "description_ar": "تقريب ذكي ومقارنات سريعة",
+          "source_order": 10
+        }
+      ],
+      "axes_count": 10,
+      "display_order": 13
+    },
+    {
+      "engine_id": "maaserPercentCommerce",
+      "title_ar": "النسبة المئوية التجارية",
+      "description_ar": "إتقان الزيادة والنقص والربح والخسارة والسعر الأصلي والخصومات المركبة مع فخاخ المقارنة",
+      "source_order": 14,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserPercentCommerceGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserPercentCommerceGuides.ts",
+      "axes": [
+        {
+          "axis_id": "pct_change",
+          "title_ar": "نسبة التغير",
+          "description_ar": "زيادة ونقص بين قيم",
+          "source_order": 1
+        },
+        {
+          "axis_id": "pct_forward",
+          "title_ar": "الحساب المباشر",
+          "description_ar": "من أصل ونسبة إلى نتيجة",
+          "source_order": 2
+        },
+        {
+          "axis_id": "pct_reverse",
+          "title_ar": "الحساب العكسي",
+          "description_ar": "من نسبة وقيمة إلى الأصل",
+          "source_order": 3
+        },
+        {
+          "axis_id": "profit_loss",
+          "title_ar": "الربح والخسارة",
+          "description_ar": "شراء وبيع مع مرجع مئة",
+          "source_order": 4
+        },
+        {
+          "axis_id": "bundles_weights",
+          "title_ar": "التجميع والأوزان",
+          "description_ar": "نسب مدفوعة موزونة",
+          "source_order": 5
+        },
+        {
+          "axis_id": "compound",
+          "title_ar": "التركيب المتتابع",
+          "description_ar": "مراحل زيادة ونقص",
+          "source_order": 6
+        },
+        {
+          "axis_id": "compare_traps",
+          "title_ar": "المقارنات والفخاخ",
+          "description_ar": "نهائي مقابل خصم",
+          "source_order": 7
+        }
+      ],
+      "axes_count": 7,
+      "display_order": 14
+    },
+    {
+      "engine_id": "maaserProportionsRatios",
+      "title_ar": "التناسب",
+      "description_ar": "طردي وعكسي ومركب وأجزاء النسب، مع توحيد الوحدات والكسور والعشري والنسب المئوية وقاعدة أكبر عدد مكتمل.",
+      "source_order": 15,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserProportionsRatiosGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserProportionsRatiosGuides.ts",
+      "axes": [
+        {
+          "axis_id": "decision_tree",
+          "title_ar": "لوحة القرار",
+          "description_ar": "طردي أم عكسي أم مركب",
+          "source_order": 1
+        },
+        {
+          "axis_id": "direct_cross",
+          "title_ar": "طردي بالضرب التبادلي",
+          "description_ar": "إيجاد مجهول ثنائي",
+          "source_order": 2
+        },
+        {
+          "axis_id": "direct_scale",
+          "title_ar": "طردي بالتكبير",
+          "description_ar": "عامل ك مباشر",
+          "source_order": 3
+        },
+        {
+          "axis_id": "inverse_direct",
+          "title_ar": "عكسي مباشر",
+          "description_ar": "أشخاص وأيام وساعات",
+          "source_order": 4
+        },
+        {
+          "axis_id": "units_governance",
+          "title_ar": "حوكمة الوحدات",
+          "description_ar": "توحيد وحدة وقراءة مطلوب",
+          "source_order": 5
+        },
+        {
+          "axis_id": "fractions_decimals_percent",
+          "title_ar": "كسور وعشري ونسبة مئوية",
+          "description_ar": "تمثيلات داخل التناسب",
+          "source_order": 6
+        },
+        {
+          "axis_id": "max_whole_floor",
+          "title_ar": "أكبر عدد مكتمل",
+          "description_ar": "منطق الجزء الصحيح",
+          "source_order": 7
+        },
+        {
+          "axis_id": "compound_three",
+          "title_ar": "تناسب مركب",
+          "description_ar": "ثلاث كميات مترابطة",
+          "source_order": 8
+        },
+        {
+          "axis_id": "ratio_parts",
+          "title_ar": "أجزاء النسب",
+          "description_ar": "مجموع أجزاء وفرق",
+          "source_order": 9
+        },
+        {
+          "axis_id": "capacity_substitution",
+          "title_ar": "سعة المصعد",
+          "description_ar": "استبدال رجال وأطفال",
+          "source_order": 10
+        }
+      ],
+      "axes_count": 10,
+      "display_order": 15
+    },
+    {
+      "engine_id": "maaserGeometryDiagrams",
+      "title_ar": "الزوايا",
+      "description_ar": "تصنيف المثلث، الإحداثيات، أقواس الدائرة، الزوايا، الرباعي الدائري، المضلعات",
+      "source_order": 16,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserGeometryDiagramsGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserGeometryDiagramsGuides.ts",
+      "axes": [
+        {
+          "axis_id": "tri_angles_classify",
+          "title_ar": "تصنيف المثلث بالزوايا",
+          "description_ar": "حاد أو قائم أو منفرج",
+          "source_order": 1
+        },
+        {
+          "axis_id": "tri_sides_classify",
+          "title_ar": "تصنيف المثلث بالأضلاع",
+          "description_ar": "بمقارنة المربعات",
+          "source_order": 2
+        },
+        {
+          "axis_id": "coords_midpoint",
+          "title_ar": "منتصف نقطتين",
+          "description_ar": "متوسط السين والصاد",
+          "source_order": 3
+        },
+        {
+          "axis_id": "coords_distance",
+          "title_ar": "المسافة بين نقطتين",
+          "description_ar": "فرق ثم تربيع ثم جذر",
+          "source_order": 4
+        },
+        {
+          "axis_id": "arc_length_vs_measure",
+          "title_ar": "قياس القوس وطوله",
+          "description_ar": "تمييز المطلوب",
+          "source_order": 5
+        },
+        {
+          "axis_id": "arc_length_compute",
+          "title_ar": "حساب طول القوس",
+          "description_ar": "نسبة من محيط",
+          "source_order": 6
+        },
+        {
+          "axis_id": "central_vs_inscribed",
+          "title_ar": "مركزية ومحيطية",
+          "description_ar": "نصف القوس أو مثله",
+          "source_order": 7
+        },
+        {
+          "axis_id": "comp_supp_algebra",
+          "title_ar": "متتامة ومتكاملة",
+          "description_ar": "معادلات زاوية",
+          "source_order": 8
+        },
+        {
+          "axis_id": "angle_bisector",
+          "title_ar": "نظرية منصف الزاوية",
+          "description_ar": "نسبة على الضلع المقابل",
+          "source_order": 9
+        },
+        {
+          "axis_id": "midsegment",
+          "title_ar": "القطعة المتوسطة",
+          "description_ar": "موازاة ونصف طول",
+          "source_order": 10
+        },
+        {
+          "axis_id": "parallel_proportionality",
+          "title_ar": "التوازي والتناسب",
+          "description_ar": "قطع مناظرة",
+          "source_order": 11
+        },
+        {
+          "axis_id": "exterior_angles",
+          "title_ar": "الزوايا الخارجية",
+          "description_ar": "نظرية المثلث ومجموع المضلع",
+          "source_order": 12
+        },
+        {
+          "axis_id": "cyclic_quadrilateral",
+          "title_ar": "الرباعي الدائري",
+          "description_ar": "تكامل المتقابلتين",
+          "source_order": 13
+        },
+        {
+          "axis_id": "polygons_regular_rules",
+          "title_ar": "قواعد المضلعات المنتظمة",
+          "description_ar": "مجاميع وزوايا وسداسي",
+          "source_order": 14
+        }
+      ],
+      "axes_count": 14,
+      "display_order": 16
+    },
+    {
+      "engine_id": "maaserArithmeticMean",
+      "title_ar": "الوسط الحسابي",
+      "description_ar": "تدريب على حساب المتوسط، عكسه، المجهول، المتتاليات، تغيير قيمة واحدة، الإضافة والحذف، ودمج متوسطات.",
+      "source_order": 16,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserArithmeticMeanGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserArithmeticMeanGuides.ts",
+      "axes": [
+        {
+          "axis_id": "mean_from_sum_count",
+          "title_ar": "المتوسط من مجموع وعدد",
+          "description_ar": "احسب المتوسط بسرعة",
+          "source_order": 1
+        },
+        {
+          "axis_id": "sum_from_mean_count",
+          "title_ar": "المجموع من متوسط وعدد",
+          "description_ar": "اعكس القانون",
+          "source_order": 2
+        },
+        {
+          "axis_id": "mean_with_unknown_one_var",
+          "title_ar": "مجهول في مجموعة",
+          "description_ar": "ابن معادلة ثم اعزل",
+          "source_order": 3
+        },
+        {
+          "axis_id": "mean_with_expressions_trap_n_is_value",
+          "title_ar": "تعبيرات وفخ ن",
+          "description_ar": "ن قيمة وليست عددا",
+          "source_order": 4
+        },
+        {
+          "axis_id": "mean_with_two_equations",
+          "title_ar": "معادلتان للوسط",
+          "description_ar": "حل بحذف أو تعويض",
+          "source_order": 5
+        },
+        {
+          "axis_id": "consecutive_and_arithmetic_sequence_shortcuts",
+          "title_ar": "اختصارات المتتاليات",
+          "description_ar": "أول وآخر أو وسط",
+          "source_order": 6
+        },
+        {
+          "axis_id": "mean_update_fixed_count_delta_rule",
+          "title_ar": "تغير قيمة مع ثبات العدد",
+          "description_ar": "فرق الوسطين",
+          "source_order": 7
+        },
+        {
+          "axis_id": "add_remove_element_change_count",
+          "title_ar": "إضافة وحذف عنصر",
+          "description_ar": "يتغير المجموع والعدد",
+          "source_order": 8
+        },
+        {
+          "axis_id": "combined_groups_weighted_mean",
+          "title_ar": "دمج متوسطات",
+          "description_ar": "متوسط مرجح للمجموعات",
+          "source_order": 9
+        }
+      ],
+      "axes_count": 9,
+      "display_order": 17
+    },
+    {
+      "engine_id": "maaserTrianglesGeometry",
+      "title_ar": "المثلثات",
+      "description_ar": "متباينة المثلث وفيثاغورس وزاوية مقابل ضلع، مثلثات خاصة، تطابق وتشابه، مساحة وارتفاع، متوازيان ومنتصفات، إحداثيات ومساحة",
+      "source_order": 17,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserTrianglesGeometryGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserTrianglesGeometryGuides.ts",
+      "axes": [
+        {
+          "axis_id": "tri_inequality_gate",
+          "title_ar": "متباينة المثلث",
+          "description_ar": "صلاحية المثلث وحدود الضلع",
+          "source_order": 1
+        },
+        {
+          "axis_id": "pythagoras_core",
+          "title_ar": "فيثاغورس الأساسي",
+          "description_ar": "تمييز الوتر وحساب ضلع",
+          "source_order": 2
+        },
+        {
+          "axis_id": "pythagoras_triples",
+          "title_ar": "ثلاثيات فيثاغورس",
+          "description_ar": "تمييز الثلاثيات ومضاعفاتها",
+          "source_order": 3
+        },
+        {
+          "axis_id": "angle_side_decisions",
+          "title_ar": "الزاوية والضلع",
+          "description_ar": "الأكبر يقابل الأكبر والكفاية",
+          "source_order": 4
+        },
+        {
+          "axis_id": "special_45_45_90",
+          "title_ar": "مثلث ٤٥ ٤٥ ٩٠",
+          "description_ar": "علاقات جذر اثنين",
+          "source_order": 5
+        },
+        {
+          "axis_id": "special_30_60_90",
+          "title_ar": "مثلث ٣٠ ٦٠ ٩٠",
+          "description_ar": "نسب خاصة وإنطاق مقام",
+          "source_order": 6
+        },
+        {
+          "axis_id": "radicals_pythagoras",
+          "title_ar": "جذور مع فيثاغورس",
+          "description_ar": "تربيع وتبسيط جذور",
+          "source_order": 7
+        },
+        {
+          "axis_id": "congruence_mapping",
+          "title_ar": "تطابق المثلثات",
+          "description_ar": "ترتيب الرؤوس والإشارات",
+          "source_order": 8
+        },
+        {
+          "axis_id": "similarity_proportions",
+          "title_ar": "تشابه ونسب",
+          "description_ar": "حالات التشابه والضرب التبادلي",
+          "source_order": 9
+        },
+        {
+          "axis_id": "area_height",
+          "title_ar": "المساحة والارتفاع",
+          "description_ar": "ارتفاع داخلي وخارجي",
+          "source_order": 10
+        },
+        {
+          "axis_id": "coordinate_triangles",
+          "title_ar": "مثلثات إحداثية",
+          "description_ar": "مساحة من إحداثيات",
+          "source_order": 11
+        },
+        {
+          "axis_id": "parallels_midpoints_area",
+          "title_ar": "متوازيان ومنتصفات",
+          "description_ar": "نسب المساحات والمنتصف",
+          "source_order": 12
+        }
+      ],
+      "axes_count": 12,
+      "display_order": 18
+    },
+    {
+      "engine_id": "maaserRectangle",
+      "title_ar": "المستطيل",
+      "description_ar": "المساحة والمحيط ونصف المحيط والأقطار والزوايا والتقسيم والتظليل والأشكال المركبة والسلك.",
+      "source_order": 18,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserRectangleGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserRectangleGuides.ts",
+      "axes": [
+        {
+          "axis_id": "rect_area_perimeter",
+          "title_ar": "مساحة ومحيط المستطيل",
+          "description_ar": "المساحة والمحيط ونصف المحيط والدورات",
+          "source_order": 1
+        },
+        {
+          "axis_id": "rect_dimensions_from_constraints",
+          "title_ar": "استنتاج الأبعاد",
+          "description_ar": "أبعاد من مساحة ومحيط وسلك",
+          "source_order": 2
+        },
+        {
+          "axis_id": "rect_diagonals_pythagoras",
+          "title_ar": "الأقطار وفيثاغورس",
+          "description_ar": "قطر المستطيل وثلاثيات",
+          "source_order": 3
+        },
+        {
+          "axis_id": "rect_partitions_shading",
+          "title_ar": "التقسيم والتظليل",
+          "description_ar": "أجزاء ونسب ومساحات مظللة",
+          "source_order": 4
+        },
+        {
+          "axis_id": "rect_angles_quadrilaterals",
+          "title_ar": "زوايا ورباعيات",
+          "description_ar": "مستقيمة وخارجية وزوايا داخل شكل",
+          "source_order": 5
+        },
+        {
+          "axis_id": "rect_composites_counting",
+          "title_ar": "أشكال مركبة وعد",
+          "description_ar": "مثلثات وتظليل ومدرج ومساحة مطروحة",
+          "source_order": 6
+        }
+      ],
+      "axes_count": 6,
+      "display_order": 19
+    },
+    {
+      "engine_id": "maaserSquareRhombus",
+      "title_ar": "المربع والمعين",
+      "description_ar": "تأسيس يرفع الدقة والسرعة عبر قوانين المربع وتمييزه عن المعين، مع تطبيقات مركبة ومقارنات خطرة ورسوم توضيحية.",
+      "source_order": 19,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserSquareRhombusGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserSquareRhombusGuides.ts",
+      "axes": [
+        {
+          "axis_id": "axis_sq_area_side",
+          "title_ar": "مساحة المربع بالضلع",
+          "description_ar": "حساب المساحة من الضلع",
+          "source_order": 1
+        },
+        {
+          "axis_id": "axis_sq_perimeter_inverse",
+          "title_ar": "محيط المربع والعكس",
+          "description_ar": "من المحيط إلى الضلع ثم المساحة",
+          "source_order": 2
+        },
+        {
+          "axis_id": "axis_sq_area_diagonal",
+          "title_ar": "مساحة المربع بالقطر",
+          "description_ar": "نصف القطر تربيع",
+          "source_order": 3
+        },
+        {
+          "axis_id": "axis_sq_diagonal_props_angles",
+          "title_ar": "خصائص القطرين والزوايا",
+          "description_ar": "تنصيف الزوايا والتعامد والمركز",
+          "source_order": 4
+        },
+        {
+          "axis_id": "axis_sq_vs_rhombus",
+          "title_ar": "تمييز المربع عن المعين",
+          "description_ar": "شروط كافية وغير كافية",
+          "source_order": 5
+        },
+        {
+          "axis_id": "axis_equal_diagonal_risk",
+          "title_ar": "مقارنات خطرة عند تساوي القطر",
+          "description_ar": "مربع مع مستطيل أو دائرة",
+          "source_order": 6
+        },
+        {
+          "axis_id": "axis_composite_squares_perimeter_area",
+          "title_ar": "أشكال مركبة من مربعات",
+          "description_ar": "المحيط الخارجي والمساحة",
+          "source_order": 7
+        },
+        {
+          "axis_id": "axis_shading_and_triangle_rules",
+          "title_ar": "مظلل وقاعدة المثلث",
+          "description_ar": "نصف المساحة وشروطه",
+          "source_order": 8
+        },
+        {
+          "axis_id": "axis_units_tiling",
+          "title_ar": "وحدات وتبليط",
+          "description_ar": "تحويل وحدات وعد بلاط",
+          "source_order": 9
+        },
+        {
+          "axis_id": "axis_rhombus_core",
+          "title_ar": "المعين — مساحة، محيط، أقطار، وزوايا",
+          "description_ar": "قواعد المعين الأساسية",
+          "source_order": 10
+        },
+        {
+          "axis_id": "axis_parallelogram_core",
+          "title_ar": "متوازي الأضلاع — مساحة بالارتفاع + محيط + زوايا",
+          "description_ar": "قاعدة الارتفاع والزوايا",
+          "source_order": 11
+        },
+        {
+          "axis_id": "axis_trapezoid_core",
+          "title_ar": "شبه المنحرف — مساحة القاعدتين والارتفاع + مقارنات",
+          "description_ar": "مجموع القاعدتين ونصفه",
+          "source_order": 12
+        },
+        {
+          "axis_id": "axis_kite_core",
+          "title_ar": "الطائرة الورقية — خصائص + زوايا + مقاطع",
+          "description_ar": "مجموع زوايا ومقاطع",
+          "source_order": 13
+        },
+        {
+          "axis_id": "axis_shaded_areas_core",
+          "title_ar": "المساحات المظللة — منتصفات + نسب + طرح وجمع",
+          "description_ar": "منتصفات وتجزيء مساحات",
+          "source_order": 14
+        }
+      ],
+      "axes_count": 14,
+      "display_order": 20
+    },
+    {
+      "engine_id": "maaserCircleGeometry",
+      "title_ar": "الدائرة وما بداخلها",
+      "description_ar": "محرك تأسيسي للدائرة يركز على الإتقان التشخيصي والرسوم التعليمية الحتمية.",
+      "source_order": 20,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserCircleGeometryGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserCircleGeometryGuides.ts",
+      "axes": [
+        {
+          "axis_id": "axis_circle_pi_choice",
+          "title_ar": "اختيار ط والتعويض",
+          "description_ar": "متى نبقي ط ومتى نعوض",
+          "source_order": 1
+        },
+        {
+          "axis_id": "axis_circle_area_perimeter_conversion",
+          "title_ar": "مساحة ومحيط الدائرة والتحويل بين نق وقطر ومساحة ومحيط",
+          "description_ar": "التحويل بين المعطيات الأساسية",
+          "source_order": 2
+        },
+        {
+          "axis_id": "axis_circle_sector_angles",
+          "title_ar": "القطاعات والزوايا: نصف وربع وسدس وثمن",
+          "description_ar": "نسب القطاعات من زوايا المركز",
+          "source_order": 3
+        },
+        {
+          "axis_id": "axis_circle_inside_shapes",
+          "title_ar": "أشكال داخل دائرة: مثلث نصف دائرة ومربع ومستطيل وسداسي",
+          "description_ar": "قواعد الأشكال المحاطة بالدائرة",
+          "source_order": 4
+        },
+        {
+          "axis_id": "axis_circle_tangent_angles",
+          "title_ar": "المماس + علاقات الزوايا المساعدة",
+          "description_ar": "عمودية المماس مع نصف القطر وعلاقات الزوايا",
+          "source_order": 5
+        },
+        {
+          "axis_id": "axis_circle_composite_shading",
+          "title_ar": "مساحات مركبة وتظليل (الفرق بين شكلين)",
+          "description_ar": "الطرح الصحيح في المساحات المركبة",
+          "source_order": 6
+        },
+        {
+          "axis_id": "axis_circle_tangent_patterns",
+          "title_ar": "أنماط الدوائر المتماسة + قاعدة الوردة",
+          "description_ar": "قواعد ثلاث وأربع دوائر والوردة",
+          "source_order": 7
+        },
+        {
+          "axis_id": "axis_circle_shortcuts",
+          "title_ar": "اختصارات الدوائر المشهورة (مساحة ومحيط)",
+          "description_ar": "أنماط سريعة مع منع الخلط",
+          "source_order": 8
+        }
+      ],
+      "axes_count": 8,
+      "display_order": 21
+    },
+    {
+      "engine_id": "maaserParallelTransversal",
+      "title_ar": "التوازي والقاطع وحرف إم والدمج والمقارنة",
+      "description_ar": "محرك تأسيسي حتمي لتثبيت قواعد التوازي وزواياه مع الدمج والمقارنة التشخيصية.",
+      "source_order": 21,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserParallelTransversalGuides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/maaserParallelTransversalGuides.ts",
+      "axes": [
+        {
+          "axis_id": "axis_alt_exterior_equal",
+          "title_ar": "المتبادلة خارجيا (تطابق)",
+          "description_ar": "زاويتان متبادلتان خارجيا على متوازيين",
+          "source_order": 1
+        },
+        {
+          "axis_id": "axis_alt_interior_equal",
+          "title_ar": "المتبادلة داخليا (تطابق)",
+          "description_ar": "زاويتان متبادلتان داخليا على متوازيين",
+          "source_order": 2
+        },
+        {
+          "axis_id": "axis_corresponding_equal",
+          "title_ar": "المتناظرة (تطابق)",
+          "description_ar": "الزوايا المتناظرة بين مستقيمين متوازيين",
+          "source_order": 3
+        },
+        {
+          "axis_id": "axis_same_side_interior_180",
+          "title_ar": "المتحالفة داخلية في جهة واحدة (مجموع ١٨٠)",
+          "description_ar": "زاويتان داخليتان على نفس الجهة",
+          "source_order": 4
+        },
+        {
+          "axis_id": "axis_support_straight_vertical",
+          "title_ar": "أساسيات داعمة (مستقيمة ١٨٠ ومتقابلة بالرأس)",
+          "description_ar": "قواعد أساسية داعمة للحل",
+          "source_order": 5
+        },
+        {
+          "axis_id": "axis_prove_parallel_reverse",
+          "title_ar": "إثبات التوازي من الزوايا",
+          "description_ar": "استدلال عكسي من العلاقات الزاوية",
+          "source_order": 6
+        },
+        {
+          "axis_id": "axis_parallel_with_triangle",
+          "title_ar": "دمج التوازي مع المثلث",
+          "description_ar": "نقل زاوية ثم مجموع مثلث أو خارجية",
+          "source_order": 7
+        },
+        {
+          "axis_id": "axis_parallel_with_quadrilateral",
+          "title_ar": "دمج الرباعي وشبه المنحرف",
+          "description_ar": "مجموع ٣٦٠ ثم استنتاج زاوية",
+          "source_order": 8
+        },
+        {
+          "axis_id": "axis_m_rule",
+          "title_ar": "قاعدة حرف إم",
+          "description_ar": "الخارجية تساوي مجموع الداخليتين",
+          "source_order": 9
+        },
+        {
+          "axis_id": "axis_around_point_360",
+          "title_ar": "زوايا حول نقطة (٣٦٠)",
+          "description_ar": "مجموع الزوايا الكاملة حول نقطة",
+          "source_order": 10
+        },
+        {
+          "axis_id": "axis_comparison_strict",
+          "title_ar": "المقارنة مع تشخيص صارم",
+          "description_ar": "أكبر أو أصغر أو متساو أو غير كاف",
+          "source_order": 11
+        }
+      ],
+      "axes_count": 11,
+      "display_order": 22
+    },
+    {
+      "engine_id": "three_dim_solids_v1",
+      "title_ar": "الأشكال ثلاثية الأبعاد",
+      "description_ar": "تأسيس بصري لحجوم ومساحات المجسمات مع تشخيص دقيق للأخطاء الشائعة.",
+      "source_order": 22,
+      "module_path": "apps/flutter_app/docs/fl8_guides_overrides/three_dim_solids_v1Guides.ts",
+      "axes_module_path": "apps/flutter_app/docs/fl8_guides_overrides/three_dim_solids_v1Guides.ts",
+      "axes": [
+        {
+          "axis_id": "RP_VOL",
+          "title_ar": "حجم متوازي المستطيلات",
+          "description_ar": "ضرب الطول والعرض والارتفاع",
+          "source_order": 1
+        },
+        {
+          "axis_id": "RP_LSA",
+          "title_ar": "المساحة الجانبية لمتوازي المستطيلات",
+          "description_ar": "محيط القاعدة في الارتفاع",
+          "source_order": 2
+        },
+        {
+          "axis_id": "RP_TSA",
+          "title_ar": "المساحة الكلية لمتوازي المستطيلات",
+          "description_ar": "مجموع مساحات الأوجه",
+          "source_order": 3
+        },
+        {
+          "axis_id": "UNIT_M3_L",
+          "title_ar": "التحويل بين المتر المكعب واللتر",
+          "description_ar": "تحويلات السعة والحجم",
+          "source_order": 4
+        },
+        {
+          "axis_id": "CUBE_VOL_SA",
+          "title_ar": "قوانين المكعب حجم ومساحة سطح",
+          "description_ar": "تمييز الحجم والسطح والجانبية",
+          "source_order": 5
+        },
+        {
+          "axis_id": "CUBE_FACE_DIAG",
+          "title_ar": "قطر وجه المكعب",
+          "description_ar": "العلاقة مع جذر اثنين",
+          "source_order": 6
+        },
+        {
+          "axis_id": "CUBE_COMPOSE",
+          "title_ar": "تركيب المكعب فرق أحجام وثلث خزان",
+          "description_ar": "مسائل مركبة في الأحجام",
+          "source_order": 7
+        },
+        {
+          "axis_id": "CYL_VOL_BASEAREA",
+          "title_ar": "حجم الأسطوانة من مساحة القاعدة",
+          "description_ar": "مساحة القاعدة في الارتفاع",
+          "source_order": 8
+        },
+        {
+          "axis_id": "CYL_R_FROM_CIRC",
+          "title_ar": "إيجاد نصف القطر من محيط القاعدة",
+          "description_ar": "من المحيط إلى نصف القطر",
+          "source_order": 9
+        },
+        {
+          "axis_id": "COMPARE_SUFF",
+          "title_ar": "قارن بين قيمتين متى تكفي المعطيات",
+          "description_ar": "كفاية المعطيات في المقارنة",
+          "source_order": 10
+        },
+        {
+          "axis_id": "TRAPS_LANGUAGE",
+          "title_ar": "فخاخ اللغة كم مرة زاد",
+          "description_ar": "تمييز الأضعاف عن الفرق",
+          "source_order": 11
+        },
+        {
+          "axis_id": "PYR_VERTICES",
+          "title_ar": "الهرم الرباعي عدد الرؤوس",
+          "description_ar": "عد الرؤوس بدقة",
+          "source_order": 12
+        }
+      ],
+      "axes_count": 12,
+      "display_order": 23
+    }
+  ],
+  "source_meta": {
+    "registry_path": "apps/flutter_app/docs/foundation_manifest.json",
+    "engine_files": [
+      "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_maaser_coreGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_counting_time_appliedGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/foundation_probability_stats_countGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/eng_foundation_quant_maaser_strategy_playbookGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserCyclesPatternsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserQuickOpsPlaybookGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserEquationsAlgebraGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserDecimalsOpsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserFractionsPlaybookGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserRootsRadicalsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserExponentsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserSpeedMotionGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserRatiosPercentsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserPercentCommerceGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserProportionsRatiosGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserGeometryDiagramsGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserArithmeticMeanGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserTrianglesGeometryGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserRectangleGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserSquareRhombusGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserCircleGeometryGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/maaserParallelTransversalGuides.ts",
+      "apps/flutter_app/docs/fl8_guides_overrides/three_dim_solids_v1Guides.ts"
+    ]
+  }
+}

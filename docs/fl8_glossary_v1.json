@@ -1,0 +1,201 @@
+{
+  "schema_version": "fl8-glossary-v1",
+  "language": "ar",
+  "status": "final_for_phase2",
+  "entries": [
+    {
+      "concept": "radius",
+      "preferred": "نصف القطر",
+      "forbidden": ["رادياس"]
+    },
+    {
+      "concept": "diameter",
+      "preferred": "القطر",
+      "forbidden": []
+    },
+    {
+      "concept": "circumference",
+      "preferred": "المحيط",
+      "forbidden": []
+    },
+    {
+      "concept": "area",
+      "preferred": "المساحة",
+      "forbidden": []
+    },
+    {
+      "concept": "volume",
+      "preferred": "الحجم",
+      "forbidden": []
+    },
+    {
+      "concept": "corresponding_angles",
+      "preferred": "الزاويتان المتناظرتان",
+      "forbidden": []
+    },
+    {
+      "concept": "alternate_interior_angles",
+      "preferred": "الزاويتان المتبادلتان داخليًا",
+      "forbidden": []
+    },
+    {
+      "concept": "alternate_exterior_angles",
+      "preferred": "الزاويتان المتبادلتان خارجيًا",
+      "forbidden": []
+    },
+    {
+      "concept": "co_interior_angles",
+      "preferred": "الزاويتان المتحالفتان",
+      "forbidden": []
+    },
+    {
+      "concept": "parallel_line",
+      "preferred": "مستقيم موازٍ",
+      "forbidden": []
+    },
+    {
+      "concept": "transversal",
+      "preferred": "قاطع",
+      "forbidden": []
+    },
+    {
+      "concept": "ratio",
+      "preferred": "نسبة",
+      "forbidden": []
+    },
+    {
+      "concept": "proportion",
+      "preferred": "تناسب",
+      "forbidden": []
+    },
+    {
+      "concept": "arithmetic_mean",
+      "preferred": "متوسط حسابي",
+      "forbidden": ["معدل حسابي"]
+    },
+    {
+      "concept": "equation",
+      "preferred": "معادلة",
+      "forbidden": []
+    },
+    {
+      "concept": "inequality",
+      "preferred": "متباينة",
+      "forbidden": []
+    },
+    {
+      "concept": "slope",
+      "preferred": "الميل",
+      "forbidden": []
+    },
+    {
+      "concept": "sample_space",
+      "preferred": "فضاء العينة",
+      "forbidden": []
+    },
+    {
+      "concept": "event",
+      "preferred": "حدث",
+      "forbidden": []
+    },
+    {
+      "concept": "probability",
+      "preferred": "احتمال",
+      "forbidden": []
+    },
+    {
+      "concept": "permutation",
+      "preferred": "تباديل",
+      "forbidden": []
+    },
+    {
+      "concept": "combination",
+      "preferred": "توافيق",
+      "forbidden": []
+    },
+    {
+      "concept": "median",
+      "preferred": "وسيط",
+      "forbidden": []
+    },
+    {
+      "concept": "mode",
+      "preferred": "منوال",
+      "forbidden": []
+    },
+    {
+      "concept": "range",
+      "preferred": "مدى",
+      "forbidden": []
+    },
+    {
+      "concept": "square_root",
+      "preferred": "الجذر التربيعي",
+      "forbidden": []
+    },
+    {
+      "concept": "exponent",
+      "preferred": "أس",
+      "forbidden": ["قوة"]
+    },
+    {
+      "concept": "base",
+      "preferred": "أساس",
+      "forbidden": []
+    },
+    {
+      "concept": "discount",
+      "preferred": "خصم",
+      "forbidden": []
+    },
+    {
+      "concept": "profit",
+      "preferred": "ربح",
+      "forbidden": []
+    },
+    {
+      "concept": "loss",
+      "preferred": "خسارة",
+      "forbidden": []
+    },
+    {
+      "concept": "average_speed",
+      "preferred": "السرعة المتوسطة",
+      "forbidden": []
+    },
+    {
+      "concept": "work_rate",
+      "preferred": "معدل العمل",
+      "forbidden": []
+    },
+    {
+      "concept": "unit_conversion",
+      "preferred": "تحويل الوحدات",
+      "forbidden": []
+    },
+    {
+      "concept": "least_common_multiple",
+      "preferred": "المضاعف المشترك الأصغر",
+      "forbidden": ["م م أ"]
+    },
+    {
+      "concept": "greatest_common_divisor",
+      "preferred": "القاسم المشترك الأكبر",
+      "forbidden": ["ق م أ"]
+    },
+    {
+      "concept": "pythagorean_theorem",
+      "preferred": "نظرية فيثاغورس",
+      "forbidden": []
+    }
+  ],
+  "numeric_and_symbol_style": {
+    "digits": "arabic_eastern",
+    "decimal_separator": "٫",
+    "percent_sign": "٪",
+    "multiply_sign": "×",
+    "divide_sign": "÷",
+    "fraction_slash": "⁄",
+    "approx_sign": "≈"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "fl8-phase2-rulepack-v1",
+  "phase": 2,
+  "style_guide_path": "docs/fl8_arabic_style_guide_v1.md",
+  "glossary_path": "docs/fl8_glossary_v1.json",
+  "mandatory_issue_checks": [
+    "low_explanation_variation",
+    "split_word_spacing",
+    "short_explanation",
+    "western_digits_in_student_text",
+    "missing_diagram_alt_text",
+    "mixed_latin_arabic"
+  ],
+  "split_word_prohibited_tokens": [
+    "حو ل",
+    "وح د",
+    "قس م",
+    "طب ق",
+    "قر ب",
+    "بد لت",
+    "صن فت",
+    "تكو ن"
+  ],
+  "split_word_ambiguous_tokens_ignored": [
+    "رب ع",
+    "أو ل"
+  ],
+  "student_text_constraints": {
+    "min_explanation_chars": 28,
+    "max_explanation_chars": 160,
+    "allow_western_digits": false,
+    "allow_mixed_latin": "only_if_required"
+  },
+  "rtl_constraints": {
+    "require_rtl_for_arabic_text": true,
+    "require_math_expression_readability": true,
+    "require_fraction_equation_sample_review": true
+  },
+  "human_review_required_samples": [
+    "مسألة نصية",
+    "معادلة",
+    "كسر",
+    "تعبير مركب"
+  ]
+}

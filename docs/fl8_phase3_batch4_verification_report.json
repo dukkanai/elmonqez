@@ -1,0 +1,71 @@
+{
+  "schema_version": "fl8-phase3-batch4-verification-v1",
+  "generated_at_utc": "2026-02-25T13:59:50.322Z",
+  "success": true,
+  "gates": [
+    {
+      "gate": "B4-PriorityCoverage",
+      "pass": true,
+      "details": {
+        "files": [
+          {
+            "file": "docs/fl8_guides_overrides/maaserFractionsPlaybookGuides.ts",
+            "parsed_axes": 10,
+            "expected_axes": 10
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserRootsRadicalsGuides.ts",
+            "parsed_axes": 10,
+            "expected_axes": 10
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserExponentsGuides.ts",
+            "parsed_axes": 13,
+            "expected_axes": 13
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserSpeedMotionGuides.ts",
+            "parsed_axes": 8,
+            "expected_axes": 8
+          }
+        ],
+        "total_axes": 41
+      }
+    },
+    {
+      "gate": "B4-GuideStructure",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    },
+    {
+      "gate": "B4-ArabicScriptAndDigits",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    },
+    {
+      "gate": "B4-FractionSlash",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    },
+    {
+      "gate": "B4-SplitWordScan",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    }
+  ],
+  "scanned_scope": "docs/fl8_guides_overrides/* (priority engines 9..12)",
+  "priority_files": [
+    "docs/fl8_guides_overrides/maaserFractionsPlaybookGuides.ts",
+    "docs/fl8_guides_overrides/maaserRootsRadicalsGuides.ts",
+    "docs/fl8_guides_overrides/maaserExponentsGuides.ts",
+    "docs/fl8_guides_overrides/maaserSpeedMotionGuides.ts"
+  ]
+}

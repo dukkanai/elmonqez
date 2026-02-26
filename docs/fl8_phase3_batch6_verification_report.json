@@ -1,0 +1,71 @@
+{
+  "schema_version": "fl8-phase3-batch6-verification-v1",
+  "generated_at_utc": "2026-02-25T13:59:50.533Z",
+  "success": true,
+  "gates": [
+    {
+      "gate": "B6-PriorityCoverage",
+      "pass": true,
+      "details": {
+        "files": [
+          {
+            "file": "docs/fl8_guides_overrides/maaserArithmeticMeanGuides.ts",
+            "parsed_axes": 9,
+            "expected_axes": 9
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserTrianglesGeometryGuides.ts",
+            "parsed_axes": 12,
+            "expected_axes": 12
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserRectangleGuides.ts",
+            "parsed_axes": 6,
+            "expected_axes": 6
+          },
+          {
+            "file": "docs/fl8_guides_overrides/maaserSquareRhombusGuides.ts",
+            "parsed_axes": 14,
+            "expected_axes": 14
+          }
+        ],
+        "total_axes": 41
+      }
+    },
+    {
+      "gate": "B6-GuideStructure",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    },
+    {
+      "gate": "B6-ArabicScriptAndDigits",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    },
+    {
+      "gate": "B6-FractionSlash",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    },
+    {
+      "gate": "B6-SplitWordScan",
+      "pass": true,
+      "details": {
+        "checked_rows": 41
+      }
+    }
+  ],
+  "scanned_scope": "docs/fl8_guides_overrides/* (priority engines 17..20)",
+  "priority_files": [
+    "docs/fl8_guides_overrides/maaserArithmeticMeanGuides.ts",
+    "docs/fl8_guides_overrides/maaserTrianglesGeometryGuides.ts",
+    "docs/fl8_guides_overrides/maaserRectangleGuides.ts",
+    "docs/fl8_guides_overrides/maaserSquareRhombusGuides.ts"
+  ]
+}

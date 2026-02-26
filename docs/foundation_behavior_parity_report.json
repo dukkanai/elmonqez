@@ -1,0 +1,20 @@
+{
+  "schema_version": "flutter-foundation-behavior-report-v1",
+  "generated_at_utc": "2026-02-24T14:03:15.123044Z",
+  "vectors_schema": "flutter-foundation-vectors-v1",
+  "totals": {
+    "vectors": 4680,
+    "matched": 4680,
+    "gaps": 0
+  },
+  "severity": {
+    "critical": 0,
+    "major": 0,
+    "minor": 0
+  },
+  "gaps_by_engine": {},
+  "gaps": [],
+  "summary": {
+    "ready_for_close": true
+  }
+}
