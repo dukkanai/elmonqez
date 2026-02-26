@@ -12,7 +12,7 @@ class BankExamDao {
 
   Future<int> upsertSession(Map<String, Object?> row) {
     return _raw.insert(
-      AppTables.bankExamSessions,
+      AppTables.bankSessions,
       row,
       conflictAlgorithm: ConflictAlgorithm.replace,
     );
@@ -20,7 +20,7 @@ class BankExamDao {
 
   Future<Map<String, Object?>?> getSession(String sessionId) async {
     final rows = await _raw.query(
-      AppTables.bankExamSessions,
+      AppTables.bankSessions,
       where: 'session_id = ?',
       whereArgs: [sessionId],
       limit: 1,
@@ -30,7 +30,7 @@ class BankExamDao {
 
   Future<List<Map<String, Object?>>> listSessionsByStatus(String status) {
     return _raw.query(
-      AppTables.bankExamSessions,
+      AppTables.bankSessions,
       where: 'status = ?',
       whereArgs: [status],
       orderBy: 'updated_at DESC',
@@ -43,7 +43,7 @@ class BankExamDao {
     if (statuses.isEmpty) return null;
     final placeholders = List.filled(statuses.length, '?').join(',');
     final rows = await _raw.query(
-      AppTables.bankExamSessions,
+      AppTables.bankSessions,
       where: 'status IN ($placeholders)',
       whereArgs: statuses,
       orderBy: 'updated_at DESC',
@@ -54,7 +54,7 @@ class BankExamDao {
 
   Future<Map<String, Object?>?> getLatestCompleted() async {
     final rows = await _raw.query(
-      AppTables.bankExamSessions,
+      AppTables.bankSessions,
       where: 'status = ?',
       whereArgs: const ['completed'],
       orderBy: 'completed_at DESC, updated_at DESC',

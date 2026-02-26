@@ -22,7 +22,7 @@ This document defines the production flow for automatic question-data updates.
       "url": "/updates/packages/1.0.0/core.json",
       "sha256": "<sha256_hex>",
       "bytes": 123456,
-      "tables": ["questions", "bank_question_axis"]
+      "tables": ["bank_questions"]
     }
   ]
 }
@@ -52,7 +52,7 @@ HOME=/tmp dart run tool/sign_manifest.dart /path/to/manifest.json
 ## Safety rules
 - `restore_strategy=merge` keeps existing rows and upserts incoming rows.
 - `restore_strategy=replace` deletes only tables present in package payload, then imports.
-- Use `replace` only for controlled full-table corrections (e.g. deleting removed questions).
+- Use `replace` only for controlled full-table corrections (for example `bank_questions` clean refresh).
 - Invalid signature/hash rejects update before import.
 - Failed checks are logged and recorded; startup continues.
 

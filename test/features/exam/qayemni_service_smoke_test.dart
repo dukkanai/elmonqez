@@ -5,10 +5,8 @@ import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 import 'package:flutter_app/data/local/app_database.dart';
 import 'package:flutter_app/data/local/dao/axis_eval_dao.dart';
-import 'package:flutter_app/data/local/dao/bank_dao.dart';
 import 'package:flutter_app/data/local/dao/questions_dao.dart';
 import 'package:flutter_app/data/local/mock_query_support.dart';
-import 'package:flutter_app/features/bank/application/bank_axis_service.dart';
 import 'package:flutter_app/features/exam/application/qayemni_service.dart';
 
 void main() {
@@ -29,7 +27,6 @@ void main() {
       axisEvalDao: axisEvalDao,
       questionsDao: questionsDao,
       querySupport: MockQuerySupport(db),
-      bankAxisService: BankAxisService(BankDao(db)),
     );
 
     await questionsDao.upsertMany([
@@ -86,19 +83,19 @@ void main() {
       },
     ]);
 
-    await db.raw.insert('bank_question_axis', {
+    await db.raw.insert('axis_eval_question_links', {
       'question_id': 'q-a-1',
       'engine_id': 'eng:1',
       'axis_id': 'axis:a',
       'updated_at': 'seed-1',
     });
-    await db.raw.insert('bank_question_axis', {
+    await db.raw.insert('axis_eval_question_links', {
       'question_id': 'q-b-1',
       'engine_id': 'eng:1',
       'axis_id': 'axis:b',
       'updated_at': 'seed-1',
     });
-    await db.raw.insert('bank_question_axis', {
+    await db.raw.insert('axis_eval_question_links', {
       'question_id': 'q-b-2',
       'engine_id': 'eng:1',
       'axis_id': 'axis:b',

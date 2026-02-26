@@ -21,7 +21,6 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
   BankExamQuestionLite? _currentQuestion;
   BankExamReportLite? _report;
   List<BankExamSessionLite> _paused = const <BankExamSessionLite>[];
-  Map<String, String> _axisLabelsByKey = const <String, String>{};
   String _selectedMode = BankExamModes.skillsAll;
   String _selectedSkillKey = kBankSkills.first.key;
   int? _selectedChoice;
@@ -49,14 +48,12 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
       final report = active == null
           ? await service.getLatestCompletedReport()
           : await service.getReport(active.sessionId);
-      final axisLabels = await service.getAxisDisplayNames();
       if (!mounted) return;
       setState(() {
         _session = active;
         _currentQuestion = current;
         _paused = paused;
         _report = report;
-        _axisLabelsByKey = axisLabels;
         _selectedChoice = null;
         _loading = false;
       });
@@ -439,31 +436,30 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
             style: Theme.of(context).textTheme.titleMedium,
           ),
           SizedBox(height: tokens.space2),
-          ArabicMathText(question.prompt),
-          if ((question.figureUrl ?? '').trim().isNotEmpty) ...<Widget>[
-            SizedBox(height: tokens.space2),
-            ClipRRect(
-              borderRadius: BorderRadius.circular(tokens.radiusMd),
-              child: Image.network(
-                question.figureUrl!,
-                height: 180,
-                width: double.infinity,
-                fit: BoxFit.cover,
-                errorBuilder: (context, error, stackTrace) {
-                  return Container(
-                    width: double.infinity,
-                    padding: const EdgeInsets.all(10),
-                    color: tokens.surface2,
-                    child: Text(
-                      question.figureAlt?.trim().isNotEmpty ?? false
-                          ? question.figureAlt!
-                          : 'تعذر عرض صورة السؤال.',
-                    ),
-                  );
-                },
-              ),
+          Text(
+            'المهارة: ${_skillLabel(question.skillKey)} • صعوبة: ${question.difficultyLevel}/5',
+            style: Theme.of(
+              context,
+            ).textTheme.bodySmall?.copyWith(color: tokens.muted),
+          ),
+          SizedBox(height: tokens.space2),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(tokens.radiusMd),
+            child: Image.asset(
+              question.imageAssetPath,
+              height: 220,
+              width: double.infinity,
+              fit: BoxFit.cover,
+              errorBuilder: (context, error, stackTrace) {
+                return Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.all(10),
+                  color: tokens.surface2,
+                  child: const Text('تعذر عرض صورة السؤال.'),
+                );
+              },
             ),
-          ],
+          ),
           SizedBox(height: tokens.space3),
           Wrap(
             spacing: 8,
@@ -513,34 +509,37 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
           Text('تمت الإجابة على: ${report.answeredQuestions}'),
           Text('إجابات صحيحة: ${report.correctAnswers}'),
           Text('نسبة الأداء: ${report.accuracyPct}%'),
+          Text('مستوى الطالب في البنك: ${report.bankLevel}'),
+          Text('نسبة التقدم: ${report.progressPct}%'),
+          Text('إتقان البنك العام: ${report.masteryScore}%'),
           SizedBox(height: tokens.space2),
           AppProgressBar(value: report.accuracyPct),
           SizedBox(height: tokens.space2),
           _statusLine(
             context,
-            title: 'محاور متقنة',
-            axes: report.masteredAxes,
+            title: 'مهارات متقنة',
+            keys: report.masteredSkills,
             bg: tokens.stateCorrectBg,
             fg: tokens.stateCorrectFg,
           ),
           _statusLine(
             context,
-            title: 'محاور تحتاج تقوية',
-            axes: report.hardAxes,
+            title: 'مهارات تحتاج تقوية',
+            keys: report.hardSkills,
             bg: tokens.primarySoft,
             fg: tokens.primaryStrong,
           ),
           _statusLine(
             context,
-            title: 'محاور ضعيفة',
-            axes: report.weakAxes,
+            title: 'مهارات ضعيفة',
+            keys: report.weakSkills,
             bg: tokens.stateWrongBg,
             fg: tokens.stateWrongFg,
           ),
           _statusLine(
             context,
-            title: 'محاور بياناتها غير كافية',
-            axes: report.insufficientAxes,
+            title: 'مهارات بياناتها غير كافية',
+            keys: report.insufficientSkills,
             bg: tokens.surface2,
             fg: tokens.muted,
           ),
@@ -550,6 +549,14 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
           for (final row in report.skillBreakdown) ...<Widget>[
             Text(
               '${row['skill_label']}: ${row['correct']}/${row['attempts']} (${row['accuracy_pct']}%)',
+            ),
+          ],
+          SizedBox(height: tokens.space2),
+          Text('الأداء حسب الصعوبة', style: Theme.of(context).textTheme.titleSmall),
+          SizedBox(height: tokens.space1),
+          for (final row in report.difficultyBreakdown) ...<Widget>[
+            Text(
+              'صعوبة ${row['difficulty_level']}: ${row['correct']}/${row['attempts']} (${row['accuracy_pct']}%)',
             ),
           ],
           SizedBox(height: tokens.space2),
@@ -567,7 +574,7 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
   Widget _statusLine(
     BuildContext context, {
     required String title,
-    required List<String> axes,
+    required List<String> keys,
     required Color bg,
     required Color fg,
   }) {
@@ -577,23 +584,23 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-          Text('$title: ${axes.length}'),
+          Text('$title: ${keys.length}'),
           SizedBox(height: tokens.space1),
-          if (axes.isEmpty)
+          if (keys.isEmpty)
             Text(
-              'لا توجد محاور ضمن هذه الحالة.',
+              'لا توجد مهارات ضمن هذه الحالة.',
               style: Theme.of(
                 context,
               ).textTheme.bodySmall?.copyWith(color: tokens.muted),
             ),
-          if (axes.isNotEmpty)
+          if (keys.isNotEmpty)
             Wrap(
               spacing: tokens.space1,
               runSpacing: tokens.space1,
               children: <Widget>[
-                for (final axis in axes)
+                for (final key in keys)
                   Chip(
-                    label: Text(_axisLabel(axis)),
+                    label: Text(_skillLabel(key)),
                     backgroundColor: bg,
                     side: BorderSide(color: Colors.transparent),
                     labelStyle: Theme.of(
@@ -605,14 +612,6 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
         ],
       ),
     );
-  }
-
-  String _axisLabel(String key) {
-    final label = _axisLabelsByKey[key];
-    if (label != null && label.trim().isNotEmpty) return label;
-    final parts = key.split('::');
-    if (parts.length != 2) return key;
-    return '${parts[0]} / ${parts[1]}';
   }
 
   String _sessionModeLabel(String mode, String? skillKey) {
@@ -644,13 +643,13 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
   }
 
   String _nextActionLine(BankExamReportLite report) {
-    if (report.weakAxes.isNotEmpty) {
-      return 'ماذا أفعل الآن؟ ابدأ أولًا بالمحاور الضعيفة لأنها أولوية التحسين.';
+    if (report.weakSkills.isNotEmpty) {
+      return 'ماذا أفعل الآن؟ ابدأ أولًا بالمهارات الضعيفة لأنها أولوية التحسين.';
     }
-    if (report.hardAxes.isNotEmpty) {
-      return 'ماذا أفعل الآن؟ درّب المحاور التي تحتاج تقوية ثم أعد الاختبار.';
+    if (report.hardSkills.isNotEmpty) {
+      return 'ماذا أفعل الآن؟ درّب المهارات التي تحتاج تقوية ثم أعد الاختبار.';
     }
-    if (report.insufficientAxes.isNotEmpty) {
+    if (report.insufficientSkills.isNotEmpty) {
       return 'ماذا أفعل الآن؟ أكمِل محاولات إضافية حتى تصبح البيانات كافية للحكم.';
     }
     return 'ماذا أفعل الآن؟ مستواك جيد، حافظ عليه بمراجعة قصيرة منتظمة.';

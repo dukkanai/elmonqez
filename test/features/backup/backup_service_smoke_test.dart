@@ -309,129 +309,141 @@ void main() {
     );
   });
 
-  test('keeps only valid question rows that match strict bank contract', () async {
-    final payload = jsonEncode({
-      'schema_version': 1,
-      'format_version': 2,
-      'exported_at': DateTime.utc(2026, 2, 23).toIso8601String(),
-      'tables': [
-        {
-          'name': 'questions',
-          'columns': [
-            'question_id',
-            'type',
-            'skill_tags_json',
-            'is_high_frequency',
-            'prompt',
-            'figure_url',
-            'figure_alt',
-            'choices_json',
-            'correct_index',
-            'is_leak',
-            'added_in_version',
-            'exposure_count',
-            'avg_time_ms',
-          ],
-          'rows': [
-            {
-              'question_id': 'q-valid',
-              'type': 'mcq',
-              'skill_tags_json': '["arithmetic"]',
-              'is_high_frequency': 1,
-              'prompt': '2 + 2 = ؟',
-              'figure_url': null,
-              'figure_alt': null,
-              'choices_json': '["1","2","3","4"]',
-              'correct_index': 3,
-              'is_leak': 0,
-              'added_in_version': 'v1',
-              'exposure_count': 0,
-              'avg_time_ms': 0,
-            },
-            {
-              'question_id': 'q-bad-choices',
-              'type': 'mcq',
-              'skill_tags_json': '["arithmetic"]',
-              'is_high_frequency': 0,
-              'prompt': 'سؤال غير صالح',
-              'figure_url': null,
-              'figure_alt': null,
-              'choices_json': '["1","2","3"]',
-              'correct_index': 2,
-              'is_leak': 0,
-              'added_in_version': 'v1',
-              'exposure_count': 0,
-              'avg_time_ms': 0,
-            },
-            {
-              'question_id': 'q-bad-skill',
-              'type': 'mcq',
-              'skill_tags_json': '["legacy_skill"]',
-              'is_high_frequency': 0,
-              'prompt': 'سؤال غير صالح',
-              'figure_url': null,
-              'figure_alt': null,
-              'choices_json': '["1","2","3","4"]',
-              'correct_index': 0,
-              'is_leak': 0,
-              'added_in_version': 'v1',
-              'exposure_count': 0,
-              'avg_time_ms': 0,
-            },
-          ],
-        },
-      ],
-    });
+  test(
+    'keeps only valid question rows that match strict bank contract',
+    () async {
+      final payload = jsonEncode({
+        'schema_version': 1,
+        'format_version': 2,
+        'exported_at': DateTime.utc(2026, 2, 23).toIso8601String(),
+        'tables': [
+          {
+            'name': 'questions',
+            'columns': [
+              'question_id',
+              'type',
+              'skill_tags_json',
+              'is_high_frequency',
+              'prompt',
+              'figure_url',
+              'figure_alt',
+              'choices_json',
+              'correct_index',
+              'is_leak',
+              'added_in_version',
+              'exposure_count',
+              'avg_time_ms',
+            ],
+            'rows': [
+              {
+                'question_id': 'q-valid',
+                'type': 'mcq',
+                'skill_tags_json': '["arithmetic"]',
+                'is_high_frequency': 1,
+                'prompt': '2 + 2 = ؟',
+                'figure_url': null,
+                'figure_alt': null,
+                'choices_json': '["1","2","3","4"]',
+                'correct_index': 3,
+                'is_leak': 0,
+                'added_in_version': 'v1',
+                'exposure_count': 0,
+                'avg_time_ms': 0,
+              },
+              {
+                'question_id': 'q-bad-choices',
+                'type': 'mcq',
+                'skill_tags_json': '["arithmetic"]',
+                'is_high_frequency': 0,
+                'prompt': 'سؤال غير صالح',
+                'figure_url': null,
+                'figure_alt': null,
+                'choices_json': '["1","2","3"]',
+                'correct_index': 2,
+                'is_leak': 0,
+                'added_in_version': 'v1',
+                'exposure_count': 0,
+                'avg_time_ms': 0,
+              },
+              {
+                'question_id': 'q-bad-skill',
+                'type': 'mcq',
+                'skill_tags_json': '["legacy_skill"]',
+                'is_high_frequency': 0,
+                'prompt': 'سؤال غير صالح',
+                'figure_url': null,
+                'figure_alt': null,
+                'choices_json': '["1","2","3","4"]',
+                'correct_index': 0,
+                'is_leak': 0,
+                'added_in_version': 'v1',
+                'exposure_count': 0,
+                'avg_time_ms': 0,
+              },
+            ],
+          },
+        ],
+      });
 
-    await service.importJson(payload, strategy: BackupRestoreStrategy.replace);
+      await service.importJson(
+        payload,
+        strategy: BackupRestoreStrategy.replace,
+      );
 
-    final rows = await db.raw.query('questions', orderBy: 'question_id ASC');
-    expect(rows, hasLength(1));
-    expect(rows.first['question_id'], 'q-valid');
-  });
+      final rows = await db.raw.query('questions', orderBy: 'question_id ASC');
+      expect(rows, hasLength(1));
+      expect(rows.first['question_id'], 'q-valid');
+    },
+  );
 
-  test('sanitizes bank_question_axis rows with strict identity checks', () async {
-    final payload = jsonEncode({
-      'schema_version': 1,
-      'format_version': 2,
-      'exported_at': DateTime.utc(2026, 2, 23).toIso8601String(),
-      'tables': [
-        {
-          'name': 'bank_question_axis',
-          'columns': ['question_id', 'engine_id', 'axis_id', 'updated_at'],
-          'rows': [
-            {
-              'question_id': 'q-valid',
-              'engine_id': kPrimaryFoundationEngineId,
-              'axis_id': 'axis:arith_numbers',
-              'updated_at': DateTime.utc(2026, 2, 23).toIso8601String(),
-            },
-            {
-              'question_id': '',
-              'engine_id': kPrimaryFoundationEngineId,
-              'axis_id': 'axis:arith_numbers',
-              'updated_at': DateTime.utc(2026, 2, 23).toIso8601String(),
-            },
-            {
-              'question_id': 'q-invalid-engine',
-              'engine_id': 'legacy_engine_x',
-              'axis_id': 'axis:arith_numbers',
-              'updated_at': DateTime.utc(2026, 2, 23).toIso8601String(),
-            },
-          ],
-        },
-      ],
-    });
+  test(
+    'sanitizes axis_eval_question_links rows with strict identity checks',
+    () async {
+      final payload = jsonEncode({
+        'schema_version': 1,
+        'format_version': 2,
+        'exported_at': DateTime.utc(2026, 2, 23).toIso8601String(),
+        'tables': [
+          {
+            'name': 'axis_eval_question_links',
+            'columns': ['question_id', 'engine_id', 'axis_id', 'updated_at'],
+            'rows': [
+              {
+                'question_id': 'q-valid',
+                'engine_id': kPrimaryFoundationEngineId,
+                'axis_id': 'axis:arith_numbers',
+                'updated_at': DateTime.utc(2026, 2, 23).toIso8601String(),
+              },
+              {
+                'question_id': '',
+                'engine_id': kPrimaryFoundationEngineId,
+                'axis_id': 'axis:arith_numbers',
+                'updated_at': DateTime.utc(2026, 2, 23).toIso8601String(),
+              },
+              {
+                'question_id': 'q-invalid-engine',
+                'engine_id': 'legacy_engine_x',
+                'axis_id': 'axis:arith_numbers',
+                'updated_at': DateTime.utc(2026, 2, 23).toIso8601String(),
+              },
+            ],
+          },
+        ],
+      });
 
-    await service.importJson(payload, strategy: BackupRestoreStrategy.replace);
+      await service.importJson(
+        payload,
+        strategy: BackupRestoreStrategy.replace,
+      );
 
-    final rows = await db.raw.query(
-      'bank_question_axis',
-      orderBy: 'question_id ASC',
-    );
-    expect(rows, hasLength(1));
-    expect(rows.first['question_id'], 'q-valid');
-  });
+      final rows = await db.raw.query(
+        'axis_eval_question_links',
+        orderBy: 'question_id ASC',
+      );
+      expect(rows, hasLength(1));
+      expect(rows.first['question_id'], 'q-valid');
+    },
+  );
 
   test('sanitizes legacy foundation engine rows during import', () async {
     final payload = jsonEncode({

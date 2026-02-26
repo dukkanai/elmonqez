@@ -1,26 +1,35 @@
 import 'dart:convert';
 
 import '../../../data/contracts/app_tables.dart';
-import '../../bank/domain/bank_skill_matcher.dart';
 import '../../foundation/domain/foundation_registry.dart';
 import '../domain/update_models.dart';
 
 class DataUpdatePayloadValidator {
   const DataUpdatePayloadValidator();
 
-  static const Set<String> _requiredQuestionColumns = <String>{
+  static const Set<String> _requiredBankQuestionColumns = <String>{
     'question_id',
-    'type',
-    'skill_tags_json',
-    'is_high_frequency',
-    'prompt',
+    'skill_key',
+    'difficulty_level',
+    'image_asset_path',
     'choices_json',
     'correct_index',
     'is_leak',
+    'is_high_frequency',
     'added_in_version',
     'exposure_count',
     'avg_time_ms',
+    'is_active',
+    'updated_at',
   };
+
+  static const Set<String> _allowedSkills = <String>{
+    'arith',
+    'algebra',
+    'geometry',
+    'stats_prob',
+  };
+
   static final Set<String> _validEngineIds = getAllFoundationEngines()
       .map((engine) => engine.engineId)
       .toSet();
@@ -28,8 +37,6 @@ class DataUpdatePayloadValidator {
   Future<void> validateOrThrow({
     required String payload,
     required DataUpdatePackageRef packageRef,
-    Future<Set<String>> Function(Set<String> questionIds)?
-    findExistingAxisLinkedQuestionIds,
   }) async {
     final decoded = jsonDecode(payload);
     if (decoded is! Map<String, dynamic>) {
@@ -44,43 +51,12 @@ class DataUpdatePayloadValidator {
       declaredTables: packageRef.tables,
     );
 
-    final questionIds = <String>{};
-    final payloadAxisLinkedQuestionIds = <String>{};
     for (final table in tables) {
       if (!packageRef.tables.contains(table.name)) continue;
-      if (table.name == AppTables.questions) {
-        _validateQuestionsTable(table);
-        questionIds.addAll(
-          table.rows
-              .map((row) => _asText(row['question_id']))
-              .whereType<String>()
-              .toSet(),
-        );
-      } else if (table.name == AppTables.bankQuestionAxis) {
-        _validateBankQuestionAxisTable(table);
-        payloadAxisLinkedQuestionIds.addAll(
-          table.rows
-              .map((row) => _asText(row['question_id']))
-              .whereType<String>()
-              .toSet(),
-        );
-      }
-    }
-    if (questionIds.isNotEmpty) {
-      final linked = <String>{...payloadAxisLinkedQuestionIds};
-      final resolver = findExistingAxisLinkedQuestionIds;
-      if (resolver != null) {
-        final unresolved = questionIds.difference(linked);
-        if (unresolved.isNotEmpty) {
-          linked.addAll(await resolver(unresolved));
-        }
-      }
-      if (!linked.containsAll(questionIds)) {
-        final missing = questionIds.difference(linked).toList(growable: false)
-          ..sort();
-        throw FormatException(
-          'missing_axis_link_for_question:${missing.join(",")}',
-        );
+      if (table.name == AppTables.bankQuestions) {
+        _validateBankQuestionsTable(table);
+      } else if (table.name == AppTables.axisEvalQuestionLinks) {
+        _validateAxisEvalQuestionLinksTable(table);
       }
     }
   }
@@ -97,7 +73,8 @@ class DataUpdatePayloadValidator {
     if (payloadSet.length != declaredSet.length) {
       throw const FormatException('tables_mismatch');
     }
-    if (!payloadSet.containsAll(declaredSet) || !declaredSet.containsAll(payloadSet)) {
+    if (!payloadSet.containsAll(declaredSet) ||
+        !declaredSet.containsAll(payloadSet)) {
       throw const FormatException('tables_mismatch');
     }
   }
@@ -187,20 +164,20 @@ class DataUpdatePayloadValidator {
     );
   }
 
-  void _validateQuestionsTable(_ParsedTable table) {
+  void _validateBankQuestionsTable(_ParsedTable table) {
     final columns = table.columns.toSet();
-    if (!columns.containsAll(_requiredQuestionColumns)) {
-      throw const FormatException('questions_columns_missing');
+    if (!columns.containsAll(_requiredBankQuestionColumns)) {
+      throw const FormatException('bank_questions_columns_missing');
     }
     for (final row in table.rows) {
-      if (!_isValidQuestionRow(row)) {
+      if (!_isValidBankQuestionRow(row)) {
         final id = _asText(row['question_id']) ?? 'unknown';
-        throw FormatException('questions_row_invalid:$id');
+        throw FormatException('bank_questions_row_invalid:$id');
       }
     }
   }
 
-  void _validateBankQuestionAxisTable(_ParsedTable table) {
+  void _validateAxisEvalQuestionLinksTable(_ParsedTable table) {
     for (final row in table.rows) {
       final questionId = _asText(row['question_id']);
       final axisId = _asText(row['axis_id']);
@@ -210,63 +187,64 @@ class DataUpdatePayloadValidator {
           engineId == null ||
           !_validEngineIds.contains(engineId)) {
         throw FormatException(
-          'bank_question_axis_row_invalid:${questionId ?? "unknown"}',
+          'axis_eval_question_links_row_invalid:${questionId ?? "unknown"}',
         );
       }
     }
   }
 
-  bool _isValidQuestionRow(Map<String, Object?> row) {
-    for (final key in _requiredQuestionColumns) {
+  bool _isValidBankQuestionRow(Map<String, Object?> row) {
+    for (final key in _requiredBankQuestionColumns) {
       if (!row.containsKey(key)) return false;
     }
+
     final questionId = _asText(row['question_id']);
-    final type = _asText(row['type']);
-    final prompt = _asText(row['prompt']);
+    final skillKey = _asText(row['skill_key']);
+    final imageAssetPath = _asText(row['image_asset_path']);
     final addedInVersion = _asText(row['added_in_version']);
+    final updatedAt = _asText(row['updated_at']);
     if (questionId == null ||
-        type == null ||
-        prompt == null ||
-        addedInVersion == null) {
+        skillKey == null ||
+        imageAssetPath == null ||
+        addedInVersion == null ||
+        updatedAt == null) {
       return false;
     }
 
-    final isHighFrequency = _asInt(row['is_high_frequency']);
+    if (!_allowedSkills.contains(skillKey)) return false;
+    if (!imageAssetPath.toLowerCase().endsWith('.png')) return false;
+    if (DateTime.tryParse(updatedAt) == null) return false;
+
+    final difficultyLevel = _asInt(row['difficulty_level']);
     final correctIndex = _asInt(row['correct_index']);
     final isLeak = _asInt(row['is_leak']);
+    final isHighFrequency = _asInt(row['is_high_frequency']);
     final exposureCount = _asInt(row['exposure_count']);
     final avgTimeMs = _asInt(row['avg_time_ms']);
-    if (isHighFrequency == null ||
+    final isActive = _asInt(row['is_active']);
+    if (difficultyLevel == null ||
         correctIndex == null ||
         isLeak == null ||
+        isHighFrequency == null ||
         exposureCount == null ||
-        avgTimeMs == null) {
+        avgTimeMs == null ||
+        isActive == null) {
       return false;
     }
 
-    if (correctIndex < 0 || correctIndex > 3) {
-      return false;
-    }
+    if (difficultyLevel < 1 || difficultyLevel > 5) return false;
+    if (correctIndex < 0 || correctIndex > 3) return false;
+    if (!(isLeak == 0 || isLeak == 1)) return false;
+    if (!(isHighFrequency == 0 || isHighFrequency == 1)) return false;
+    if (!(isActive == 0 || isActive == 1)) return false;
+    if (exposureCount < 0 || avgTimeMs < 0) return false;
 
     final choices = _decodeStringList(row['choices_json']);
     if (choices == null || choices.length != 4) {
       return false;
     }
 
-    final tags = _decodeStringList(row['skill_tags_json']);
-    if (tags == null || tags.isEmpty) {
-      return false;
-    }
-    final hasKnownSkill = tags.any(_matchesKnownSkillAlias);
-    if (!hasKnownSkill) {
-      return false;
-    }
-
     return true;
-  }
-
-  static bool _matchesKnownSkillAlias(String rawTag) {
-    return BankSkillMatcher.hasKnownSkillAlias(rawTag);
   }
 
   static String? _asText(Object? value) {

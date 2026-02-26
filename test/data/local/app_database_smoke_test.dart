@@ -45,13 +45,13 @@ void main() {
     expect(names.contains(AppTables.attempts), isTrue);
     expect(names.contains(AppTables.plans), isTrue);
     expect(names.contains(AppTables.blocks), isTrue);
-    expect(names.contains(AppTables.bankExamSessions), isTrue);
+    expect(names.contains(AppTables.bankSessions), isTrue);
     expect(names.contains(AppTables.foundationAttempts), isTrue);
     expect(names.contains(AppTables.placementSessions), isTrue);
   });
 
   test(
-    'schema uses composite keys for foundation axes and bank links',
+    'schema uses composite keys for foundation axes and axis-eval links',
     () async {
       final foundationAxesCols = await db.raw.rawQuery(
         'PRAGMA table_info(${AppTables.foundationAxes})',
@@ -66,7 +66,7 @@ void main() {
       expect(foundationPk['axis_id'], 2);
 
       final bankLinkCols = await db.raw.rawQuery(
-        'PRAGMA table_info(${AppTables.bankQuestionAxis})',
+        'PRAGMA table_info(${AppTables.axisEvalQuestionLinks})',
       );
       final bankPk = <String, int>{};
       for (final row in bankLinkCols) {
@@ -343,13 +343,13 @@ void main() {
       'count': 1,
       'last_seen_at': '2026-02-23T00:00:00.000Z',
     });
-    await legacy.insert(AppTables.bankQuestionAxis, {
+    await legacy.insert('bank_question_axis', {
       'question_id': 'q-legacy',
       'engine_id': 'legacy_engine_x',
       'axis_id': 'legacy_axis_x',
       'updated_at': '2026-02-23T00:00:00.000Z',
     });
-    await legacy.insert(AppTables.bankAxisState, {
+    await legacy.insert('bank_axis_state', {
       'engine_id': 'legacy_engine_x',
       'axis_id': 'legacy_axis_x',
       'attempts_n': 1,
@@ -413,10 +413,13 @@ void main() {
     );
     expect(leftInSessions, isEmpty);
 
+    final legacyBankStateTable = await upgraded.raw.rawQuery(
+      "SELECT name FROM sqlite_master WHERE type='table' AND name='bank_axis_state'",
+    );
+    expect(legacyBankStateTable, isEmpty);
+
     final leftInBankState = await upgraded.raw.query(
-      AppTables.bankAxisState,
-      where: 'engine_id = ?',
-      whereArgs: ['legacy_engine_x'],
+      AppTables.bankSkillState,
       limit: 1,
     );
     expect(leftInBankState, isEmpty);

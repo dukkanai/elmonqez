@@ -2,9 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 import 'package:flutter_app/data/local/app_database.dart';
-import 'package:flutter_app/data/local/dao/bank_dao.dart';
 import 'package:flutter_app/data/local/dao/foundation_dao.dart';
-import 'package:flutter_app/features/bank/application/bank_axis_service.dart';
 import 'package:flutter_app/features/foundation/application/foundation_service.dart';
 import 'package:flutter_app/features/foundation/domain/foundation_registry.dart';
 
@@ -19,10 +17,7 @@ void main() {
     db = AppDatabase(factory: databaseFactoryFfi, inMemory: true);
     await db.open();
     dao = FoundationDao(db);
-    service = FoundationService(
-      dao,
-      bankAxisService: BankAxisService(BankDao(db)),
-    );
+    service = FoundationService(dao);
   });
 
   tearDown(() async {
@@ -366,13 +361,6 @@ void main() {
       expect(stateRows, isNotEmpty);
       expect(stateRows.first['difficulty_level'], 3);
 
-      final bankRows = await db.raw.query(
-        'bank_axis_state',
-        where: 'engine_id = ? AND axis_id = ?',
-        whereArgs: [kPrimaryFoundationEngineId, 'axis:sop'],
-      );
-      expect(bankRows, isNotEmpty);
-      expect(bankRows.first['attempts_n'], 4);
     },
   );
 

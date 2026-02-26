@@ -2,22 +2,18 @@ import 'dart:convert';
 
 import '../../../data/local/dao/axis_eval_dao.dart';
 import '../../../data/local/dao/plan_rebalance_dao.dart';
-import '../../bank/application/bank_axis_service.dart';
 import '../../../data/repositories/planner_repository.dart';
 import '../domain/planner_models.dart';
 
 class PlannerService {
   PlannerService(
     this._repo, {
-    BankAxisService? bankAxisService,
     PlanRebalanceDao? planRebalanceDao,
     AxisEvalDao? axisEvalDao,
-  }) : _bankAxisService = bankAxisService,
-       _planRebalanceDao = planRebalanceDao,
+  }) : _planRebalanceDao = planRebalanceDao,
        _axisEvalDao = axisEvalDao;
 
   final PlannerRepository _repo;
-  final BankAxisService? _bankAxisService;
   final PlanRebalanceDao? _planRebalanceDao;
   final AxisEvalDao? _axisEvalDao;
 
@@ -141,25 +137,9 @@ class PlannerService {
 
     var touched = 0;
     var reason = 'no_changes';
-    if (plan.planMode == 'axis_learning' && _bankAxisService != null) {
-      final weakAxes = await _bankAxisService.topAxesForPlanning(limit: 5);
-      if (weakAxes.isNotEmpty) {
-        var i = 0;
-        for (final block in blocks) {
-          if (block.status == 'done') continue;
-          final axis = weakAxes[i % weakAxes.length];
-          await _repo.patchBlock(block.blockId, {
-            'engine_id': axis.engineId,
-            'current_question_id': axis.axisId,
-            'engine_policy': 'adaptive_rebalanced',
-          });
-          i++;
-          touched++;
-        }
-        reason = 'axis_learning_weak_focus';
-      } else {
-        reason = 'axis_learning_insufficient_data';
-      }
+    if (plan.planMode == 'axis_learning') {
+      // Axis learning is now isolated from bank metrics.
+      reason = 'axis_learning_no_bank_coupling';
     } else if (plan.planMode == 'bank_training') {
       final progress = await getPlanProgress(plan.planId);
       final boost = progress.accuracyPct < 60;

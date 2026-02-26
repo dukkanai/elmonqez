@@ -1,7 +1,6 @@
 import 'dart:convert';
 
 import '../../../data/local/dao/foundation_dao.dart';
-import '../../bank/application/bank_axis_service.dart';
 import '../domain/foundation_engine_adapter.dart';
 import '../domain/foundation_generator_contract.dart';
 import '../domain/foundation_models.dart';
@@ -13,13 +12,10 @@ class FoundationService {
   FoundationService(
     this._dao, {
     NowProvider? nowProvider,
-    BankAxisService? bankAxisService,
-  }) : _nowProvider = nowProvider ?? DateTime.now,
-       _bankAxisService = bankAxisService;
+  }) : _nowProvider = nowProvider ?? DateTime.now;
 
   final FoundationDao _dao;
   final NowProvider _nowProvider;
-  final BankAxisService? _bankAxisService;
   int _uidCounter = 0;
 
   DateTime _now([DateTime? now]) => now ?? _nowProvider();
@@ -373,20 +369,6 @@ class FoundationService {
       'last_mastered_at': mastered ? ts : null,
       'is_mastered': mastered ? 1 : 0,
     });
-
-    final bankAxisService = _bankAxisService;
-    if (bankAxisService != null) {
-      // Keep core foundation session flow resilient if bank sync is unavailable.
-      try {
-        await bankAxisService.recordAxisAttempt(
-          engineId: engineId,
-          axisId: axisId,
-          isCorrect: isCorrect,
-          timeMs: timeMs,
-          now: now,
-        );
-      } catch (_) {}
-    }
 
     final nextStep = _asInt(session['step_index']) + 1;
     final completed = _asInt(session['completed_questions']) + 1;

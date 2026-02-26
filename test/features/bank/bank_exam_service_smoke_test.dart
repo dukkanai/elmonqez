@@ -4,14 +4,12 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 import 'package:flutter_app/data/local/app_database.dart';
-import 'package:flutter_app/data/local/dao/attempts_dao.dart';
-import 'package:flutter_app/data/local/dao/bank_dao.dart';
+import 'package:flutter_app/data/local/dao/bank_attempts_dao.dart';
 import 'package:flutter_app/data/local/dao/bank_exam_dao.dart';
-import 'package:flutter_app/data/local/dao/foundation_dao.dart';
-import 'package:flutter_app/data/local/dao/questions_dao.dart';
-import 'package:flutter_app/data/local/mock_query_support.dart';
-import 'package:flutter_app/features/bank/application/bank_axis_service.dart';
+import 'package:flutter_app/data/local/dao/bank_progress_dao.dart';
+import 'package:flutter_app/data/local/dao/bank_questions_dao.dart';
 import 'package:flutter_app/features/bank/application/bank_exam_service.dart';
+import 'package:flutter_app/features/bank/application/bank_progress_service.dart';
 import 'package:flutter_app/features/bank/domain/bank_exam_models.dart';
 
 void main() {
@@ -19,127 +17,67 @@ void main() {
 
   late AppDatabase db;
   late BankExamService service;
-  late QuestionsDao questionsDao;
+  late BankQuestionsDao bankQuestionsDao;
 
   setUp(() async {
     db = AppDatabase(factory: databaseFactoryFfi, inMemory: true);
     await db.open();
 
-    questionsDao = QuestionsDao(db);
+    bankQuestionsDao = BankQuestionsDao(db);
     service = BankExamService(
       bankExamDao: BankExamDao(db),
-      questionsDao: questionsDao,
-      bankDao: BankDao(db),
-      attemptsDao: AttemptsDao(db),
-      bankAxisService: BankAxisService(BankDao(db)),
-      foundationDao: FoundationDao(db),
-      querySupport: MockQuerySupport(db),
+      bankQuestionsDao: bankQuestionsDao,
+      bankAttemptsDao: BankAttemptsDao(db),
+      bankProgressService: BankProgressService(BankProgressDao(db)),
     );
 
-    await questionsDao.upsertMany([
+    await bankQuestionsDao.upsertMany([
       {
-        'question_id': 'q1',
-        'section': 'quant',
-        'type': 'Arithmetic',
-        'skill_tags_json': '["arithmetic"]',
-        'importance': 1,
-        'is_high_frequency': 1,
-        'prompt': '2+2 = ؟',
-        'figure_url': null,
-        'figure_alt': null,
+        'question_id': 'bq1',
+        'skill_key': 'arith',
+        'difficulty_level': 2,
+        'image_asset_path': 'assets/bank/questions/placeholder.png',
         'choices_json': '["3","4","5","6"]',
         'correct_index': 1,
         'is_leak': 0,
+        'is_high_frequency': 1,
         'added_in_version': 'seed-1',
         'exposure_count': 0,
         'avg_time_ms': 0,
+        'is_active': 1,
+        'updated_at': '2026-02-23T00:00:00.000Z',
       },
       {
-        'question_id': 'q2',
-        'section': 'quant',
-        'type': 'Geometry',
-        'skill_tags_json': '["geometry"]',
-        'importance': 1,
-        'is_high_frequency': 0,
-        'prompt': 'ما مجموع زوايا المثلث؟',
-        'figure_url': null,
-        'figure_alt': null,
+        'question_id': 'bq2',
+        'skill_key': 'geometry',
+        'difficulty_level': 3,
+        'image_asset_path': 'assets/bank/questions/placeholder.png',
         'choices_json': '["90","180","270","360"]',
         'correct_index': 1,
         'is_leak': 1,
+        'is_high_frequency': 0,
         'added_in_version': 'seed-1',
         'exposure_count': 0,
         'avg_time_ms': 0,
+        'is_active': 1,
+        'updated_at': '2026-02-23T00:00:00.000Z',
       },
       {
-        'question_id': 'q3-invalid',
-        'section': 'quant',
-        'type': 'Algebra',
-        'skill_tags_json': '["algebra"]',
-        'importance': 1,
-        'is_high_frequency': 1,
-        'prompt': 'س + 1 = 3',
-        'figure_url': null,
-        'figure_alt': null,
+        'question_id': 'bq3-invalid',
+        'skill_key': 'algebra',
+        'difficulty_level': 2,
+        'image_asset_path': 'assets/bank/questions/placeholder.png',
         'choices_json': '["1","2","3"]',
         'correct_index': 1,
         'is_leak': 0,
+        'is_high_frequency': 1,
         'added_in_version': 'seed-1',
         'exposure_count': 0,
         'avg_time_ms': 0,
+        'is_active': 1,
+        'updated_at': '2026-02-23T00:00:00.000Z',
       },
     ]);
-
-    await db.raw.insert('bank_question_axis', {
-      'question_id': 'q1',
-      'engine_id': 'eng:1',
-      'axis_id': 'axis:a',
-      'updated_at': 'seed-1',
-    });
-    await db.raw.insert('bank_question_axis', {
-      'question_id': 'q2',
-      'engine_id': 'eng:2',
-      'axis_id': 'axis:g',
-      'updated_at': 'seed-1',
-    });
-    await db.raw.insert('foundation_engines', {
-      'engine_id': 'eng:1',
-      'title_ar': 'محرك 1',
-      'description_ar': 'وصف',
-      'version': '1.0.0',
-      'ordering': 1,
-      'section': 'quant',
-      'is_active': 1,
-      'updated_at': 'seed-1',
-    });
-    await db.raw.insert('foundation_axes', {
-      'axis_id': 'axis:a',
-      'engine_id': 'eng:1',
-      'title_ar': 'محور أ',
-      'description_ar': 'وصف',
-      'ordering': 1,
-      'kpi_label_ar': 'الدقة',
-      'updated_at': 'seed-1',
-    });
-    await db.raw.insert('foundation_engines', {
-      'engine_id': 'eng:2',
-      'title_ar': 'محرك 2',
-      'description_ar': 'وصف',
-      'version': '1.0.0',
-      'ordering': 2,
-      'section': 'quant',
-      'is_active': 1,
-      'updated_at': 'seed-1',
-    });
-    await db.raw.insert('foundation_axes', {
-      'axis_id': 'axis:g',
-      'engine_id': 'eng:2',
-      'title_ar': 'محور هندسة',
-      'description_ar': 'وصف',
-      'ordering': 1,
-      'kpi_label_ar': 'الدقة',
-      'updated_at': 'seed-1',
-    });
   });
 
   tearDown(() async {
@@ -147,18 +85,18 @@ void main() {
   });
 
   test(
-    'runs full skills_all session, persists report, and syncs axis states',
+    'runs full skills_all session, persists report, and updates standalone bank state',
     () async {
       final session = await service.startSession(mode: BankExamModes.skillsAll);
       expect(session.questionIds, hasLength(2));
-      expect(session.questionIds.first, 'q1');
+      expect(session.questionIds.first, 'bq1');
 
       var current = await service.getCurrentQuestion(session.sessionId);
-      expect(current?.questionId, 'q1');
+      expect(current?.questionId, 'bq1');
       await service.submitAnswer(sessionId: session.sessionId, chosenIndex: 1);
 
       current = await service.getCurrentQuestion(session.sessionId);
-      expect(current?.questionId, 'q2');
+      expect(current?.questionId, 'bq2');
       await service.submitAnswer(sessionId: session.sessionId, chosenIndex: 0);
 
       final completed = await service.getSession(session.sessionId);
@@ -170,28 +108,29 @@ void main() {
       expect(report?.totalQuestions, 2);
       expect(report?.answeredQuestions, 2);
       expect(report?.correctAnswers, 1);
+      expect(report?.bankLevel, isNotEmpty);
 
       final summary = jsonDecode(report!.summaryJson) as Map<String, dynamic>;
       expect(summary['mode'], BankExamModes.skillsAll);
       expect((summary['skill_breakdown'] as List<dynamic>).length, 4);
 
-      final bankState = await db.raw.query(
-        'bank_axis_state',
-        where: 'engine_id = ? AND axis_id = ?',
-        whereArgs: ['eng:1', 'axis:a'],
+      final skillStateRows = await db.raw.query(
+        'bank_skill_state',
+        where: 'skill_key = ?',
+        whereArgs: ['arith'],
         limit: 1,
       );
-      expect(bankState, isNotEmpty);
-      expect(bankState.first['attempts_n'], 1);
+      expect(skillStateRows, isNotEmpty);
+      expect(skillStateRows.first['attempts_n'], 1);
 
-      final foundationState = await db.raw.query(
-        'foundation_axis_state',
-        where: 'engine_id = ? AND axis_id = ?',
-        whereArgs: ['eng:1', 'axis:a'],
+      final studentState = await db.raw.query(
+        'bank_student_state',
+        where: 'id = ?',
+        whereArgs: const ['singleton'],
         limit: 1,
       );
-      expect(foundationState, isNotEmpty);
-      expect(foundationState.first['total_attempts'], 1);
+      expect(studentState, isNotEmpty);
+      expect(studentState.first['total_attempts'], 2);
     },
   );
 
@@ -201,7 +140,7 @@ void main() {
       skillKey: 'geometry',
     );
     expect(skillSession.questionIds, hasLength(1));
-    expect(skillSession.questionIds.first, 'q2');
+    expect(skillSession.questionIds.first, 'bq2');
 
     await service.pauseSession(skillSession.sessionId);
     final paused = await service.listPausedSessions();
@@ -209,7 +148,7 @@ void main() {
 
     final leaksSession = await service.startSession(mode: BankExamModes.leaks);
     expect(leaksSession.questionIds, hasLength(1));
-    expect(leaksSession.questionIds.first, 'q2');
+    expect(leaksSession.questionIds.first, 'bq2');
 
     final pausedAfterStart = await service.getSession(skillSession.sessionId);
     expect(pausedAfterStart?.status, 'paused');

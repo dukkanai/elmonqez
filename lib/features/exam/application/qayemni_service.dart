@@ -3,7 +3,6 @@ import 'dart:convert';
 import '../../../data/local/dao/axis_eval_dao.dart';
 import '../../../data/local/dao/questions_dao.dart';
 import '../../../data/local/mock_query_support.dart';
-import '../../bank/application/bank_axis_service.dart';
 import '../domain/qayemni_models.dart';
 
 class QayemniService {
@@ -11,16 +10,13 @@ class QayemniService {
     required AxisEvalDao axisEvalDao,
     required QuestionsDao questionsDao,
     required MockQuerySupport querySupport,
-    required BankAxisService bankAxisService,
   }) : _axisEvalDao = axisEvalDao,
        _questionsDao = questionsDao,
-       _querySupport = querySupport,
-       _bankAxisService = bankAxisService;
+       _querySupport = querySupport;
 
   final AxisEvalDao _axisEvalDao;
   final QuestionsDao _questionsDao;
   final MockQuerySupport _querySupport;
-  final BankAxisService _bankAxisService;
 
   static const int minAttemptsForClassification = 2;
   static const int hardThresholdPct = 40;
@@ -236,12 +232,6 @@ class QayemniService {
       isCorrect: isCorrect,
       sessionId: sessionId,
       timestampIso: ts,
-    );
-    await _bankAxisService.recordAttempt(
-      questionId: item.questionId,
-      isCorrect: isCorrect,
-      timeMs: timeMs,
-      now: now,
     );
 
     var nextIndex = session.currentItemIndex + 1;

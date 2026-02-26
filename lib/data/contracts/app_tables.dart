@@ -24,10 +24,13 @@ class AppTables {
   static const String axisEvalAxisState = 'axis_eval_axis_state';
   static const String axisEvalReports = 'axis_eval_reports';
   static const String axisEvalRecommendations = 'axis_eval_recommendations';
+  static const String axisEvalQuestionLinks = 'axis_eval_question_links';
 
-  static const String bankQuestionAxis = 'bank_question_axis';
-  static const String bankAxisState = 'bank_axis_state';
-  static const String bankExamSessions = 'bank_exam_sessions';
+  static const String bankQuestions = 'bank_questions';
+  static const String bankSessions = 'bank_sessions';
+  static const String bankAttempts = 'bank_attempts';
+  static const String bankSkillState = 'bank_skill_state';
+  static const String bankStudentState = 'bank_student_state';
 
   static const String foundationSessions = 'foundation_sessions';
   static const String foundationSessionItems = 'foundation_session_items';

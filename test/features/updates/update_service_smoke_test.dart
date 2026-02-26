@@ -499,44 +499,44 @@ void main() {
     expect(plans, hasLength(1));
   });
 
-  test('rejects invalid question rows before database apply', () async {
+  test('rejects invalid bank_questions rows before database apply', () async {
     final payload = jsonEncode({
       'schema_version': 1,
       'format_version': 2,
       'exported_at': DateTime.utc(2026, 2, 22).toIso8601String(),
       'tables': [
         {
-          'name': 'questions',
+          'name': 'bank_questions',
           'columns': [
             'question_id',
-            'type',
-            'skill_tags_json',
-            'is_high_frequency',
-            'prompt',
-            'figure_url',
-            'figure_alt',
+            'skill_key',
+            'difficulty_level',
+            'image_asset_path',
             'choices_json',
             'correct_index',
             'is_leak',
+            'is_high_frequency',
             'added_in_version',
             'exposure_count',
             'avg_time_ms',
+            'is_active',
+            'updated_at',
           ],
           'rows': [
             {
               'question_id': 'q-invalid',
-              'type': 'mcq',
-              'skill_tags_json': '["arithmetic"]',
-              'is_high_frequency': 0,
-              'prompt': 'invalid',
-              'figure_url': null,
-              'figure_alt': null,
+              'skill_key': 'arith',
+              'difficulty_level': 2,
+              'image_asset_path': 'assets/bank/questions/q-invalid.png',
               'choices_json': '["1","2","3"]',
               'correct_index': 1,
               'is_leak': 0,
+              'is_high_frequency': 0,
               'added_in_version': 'new',
               'exposure_count': 0,
               'avg_time_ms': 0,
+              'is_active': 1,
+              'updated_at': DateTime.utc(2026, 2, 22, 12).toIso8601String(),
             },
           ],
         },
@@ -554,11 +554,11 @@ void main() {
         restoreStrategy: 'merge',
         packages: [
           {
-            'name': 'questions-only',
-            'url': '/updates/packages/questions-only.json',
+            'name': 'bank-questions-only',
+            'url': '/updates/packages/bank-questions-only.json',
             'sha256': hash,
             'bytes': payloadBytes.length,
-            'tables': ['questions'],
+            'tables': ['bank_questions'],
           },
         ],
       ),
@@ -570,7 +570,7 @@ void main() {
         return http.Response(manifest, 200);
       }
       if (request.url.toString() ==
-          'https://elmonqez.online/updates/packages/questions-only.json') {
+          'https://elmonqez.online/updates/packages/bank-questions-only.json') {
         return http.Response(payload, 200);
       }
       return http.Response('not-found', 404);
@@ -595,86 +595,89 @@ void main() {
     expect(result.reason, 'failed');
     expect(applyCalled, isFalse);
     final rows = await db.raw.query(
-      'questions',
+      'bank_questions',
       where: 'question_id = ?',
       whereArgs: ['q-invalid'],
     );
     expect(rows, isEmpty);
   });
 
-  test('rejects invalid bank_question_axis rows before database apply', () async {
-    final payload = jsonEncode({
-      'schema_version': 1,
-      'format_version': 2,
-      'exported_at': DateTime.utc(2026, 2, 22).toIso8601String(),
-      'tables': [
-        {
-          'name': 'bank_question_axis',
-          'columns': ['question_id', 'engine_id', 'axis_id', 'updated_at'],
-          'rows': [
-            {
-              'question_id': 'q1',
-              'engine_id': 'legacy_engine_x',
-              'axis_id': 'axis:arith_numbers',
-              'updated_at': DateTime.utc(2026, 2, 22).toIso8601String(),
-            },
-          ],
-        },
-      ],
-    });
-    final payloadBytes = utf8.encode(payload);
-    final hash = sha256.convert(payloadBytes).toString();
-    final manifest = jsonEncode({
-      ..._signedManifest(
-        dataVersion: '1.0.32',
-        publishedAt: DateTime.utc(2026, 2, 22, 12).toIso8601String(),
-        minAppVersion: '1.0.0',
-        enabled: true,
-        rolloutPercent: 100,
-        restoreStrategy: 'merge',
-        packages: [
+  test(
+    'rejects invalid axis_eval_question_links rows before database apply',
+    () async {
+      final payload = jsonEncode({
+        'schema_version': 1,
+        'format_version': 2,
+        'exported_at': DateTime.utc(2026, 2, 22).toIso8601String(),
+        'tables': [
           {
-            'name': 'axis-only',
-            'url': '/updates/packages/axis-only.json',
-            'sha256': hash,
-            'bytes': payloadBytes.length,
-            'tables': ['bank_question_axis'],
+            'name': 'axis_eval_question_links',
+            'columns': ['question_id', 'engine_id', 'axis_id', 'updated_at'],
+            'rows': [
+              {
+                'question_id': 'q1',
+                'engine_id': 'legacy_engine_x',
+                'axis_id': 'axis:arith_numbers',
+                'updated_at': DateTime.utc(2026, 2, 22).toIso8601String(),
+              },
+            ],
           },
         ],
-      ),
-    });
+      });
+      final payloadBytes = utf8.encode(payload);
+      final hash = sha256.convert(payloadBytes).toString();
+      final manifest = jsonEncode({
+        ..._signedManifest(
+          dataVersion: '1.0.32',
+          publishedAt: DateTime.utc(2026, 2, 22, 12).toIso8601String(),
+          minAppVersion: '1.0.0',
+          enabled: true,
+          rolloutPercent: 100,
+          restoreStrategy: 'merge',
+          packages: [
+            {
+              'name': 'axis-only',
+              'url': '/updates/packages/axis-only.json',
+              'sha256': hash,
+              'bytes': payloadBytes.length,
+              'tables': ['axis_eval_question_links'],
+            },
+          ],
+        ),
+      });
 
-    final client = MockClient((request) async {
-      if (request.url.toString() ==
-          'https://elmonqez.online/updates/manifest.json') {
-        return http.Response(manifest, 200);
-      }
-      if (request.url.toString() ==
-          'https://elmonqez.online/updates/packages/axis-only.json') {
-        return http.Response(payload, 200);
-      }
-      return http.Response('not-found', 404);
-    });
-    service = UpdateService(
-      UpdatesDao(db),
-      remoteSource: DataUpdateRemoteSource(client: client),
-      appVersion: '1.0.0',
-    );
+      final client = MockClient((request) async {
+        if (request.url.toString() ==
+            'https://elmonqez.online/updates/manifest.json') {
+          return http.Response(manifest, 200);
+        }
+        if (request.url.toString() ==
+            'https://elmonqez.online/updates/packages/axis-only.json') {
+          return http.Response(payload, 200);
+        }
+        return http.Response('not-found', 404);
+      });
+      service = UpdateService(
+        UpdatesDao(db),
+        remoteSource: DataUpdateRemoteSource(client: client),
+        appVersion: '1.0.0',
+      );
 
-    var applyCalled = false;
-    final result = await service.tryApplyRemoteDataUpdate(
-      force: true,
-      applyPayload: (json, strategy) {
-        applyCalled = true;
-        return backupService.importJson(json, strategy: strategy);
-      },
-      now: DateTime.utc(2026, 2, 22, 12),
-    );
+      var applyCalled = false;
+      final result = await service.tryApplyRemoteDataUpdate(
+        force: true,
+        applyPayload: (json, strategy) {
+          applyCalled = true;
+          return backupService.importJson(json, strategy: strategy);
+        },
+        now: DateTime.utc(2026, 2, 22, 12),
+      );
 
-    expect(result.applied, isFalse);
-    expect(result.reason, 'failed');
-    expect(applyCalled, isFalse);
-  });
+      expect(result.applied, isFalse);
+      expect(result.reason, 'failed');
+      expect(applyCalled, isFalse);
+    },
+  );
 
   test('accepts valid bank package and applies payload', () async {
     final payload = jsonEncode({
@@ -683,42 +686,42 @@ void main() {
       'exported_at': DateTime.utc(2026, 2, 22).toIso8601String(),
       'tables': [
         {
-          'name': 'questions',
+          'name': 'bank_questions',
           'columns': [
             'question_id',
-            'type',
-            'skill_tags_json',
-            'is_high_frequency',
-            'prompt',
-            'figure_url',
-            'figure_alt',
+            'skill_key',
+            'difficulty_level',
+            'image_asset_path',
             'choices_json',
             'correct_index',
             'is_leak',
+            'is_high_frequency',
             'added_in_version',
             'exposure_count',
             'avg_time_ms',
+            'is_active',
+            'updated_at',
           ],
           'rows': [
             {
               'question_id': 'q-pass',
-              'type': 'mcq',
-              'skill_tags_json': '["arithmetic"]',
-              'is_high_frequency': 1,
-              'prompt': '2 + 2 = ?',
-              'figure_url': null,
-              'figure_alt': null,
+              'skill_key': 'arith',
+              'difficulty_level': 2,
+              'image_asset_path': 'assets/bank/questions/q-pass.png',
               'choices_json': '["1","2","3","4"]',
               'correct_index': 3,
               'is_leak': 1,
+              'is_high_frequency': 1,
               'added_in_version': 'new',
               'exposure_count': 0,
               'avg_time_ms': 0,
+              'is_active': 1,
+              'updated_at': DateTime.utc(2026, 2, 22, 12).toIso8601String(),
             },
           ],
         },
         {
-          'name': 'bank_question_axis',
+          'name': 'axis_eval_question_links',
           'columns': ['question_id', 'engine_id', 'axis_id', 'updated_at'],
           'rows': [
             {
@@ -747,7 +750,7 @@ void main() {
             'url': '/updates/packages/bank-core.json',
             'sha256': hash,
             'bytes': payloadBytes.length,
-            'tables': ['questions', 'bank_question_axis'],
+            'tables': ['bank_questions', 'axis_eval_question_links'],
           },
         ],
       ),
@@ -783,64 +786,57 @@ void main() {
     expect(result.applied, isTrue);
     expect(applyCalled, isTrue);
     final questionRows = await db.raw.query(
-      'questions',
+      'bank_questions',
       where: 'question_id = ?',
       whereArgs: ['q-pass'],
     );
     expect(questionRows, hasLength(1));
     final axisRows = await db.raw.query(
-      'bank_question_axis',
+      'axis_eval_question_links',
       where: 'question_id = ?',
       whereArgs: ['q-pass'],
     );
     expect(axisRows, hasLength(1));
   });
 
-  test('accepts questions-only package when axis link exists already', () async {
-    await db.raw.insert('bank_question_axis', {
-      'question_id': 'q-existing-link',
-      'engine_id': kPrimaryFoundationEngineId,
-      'axis_id': 'axis:arith_numbers',
-      'updated_at': DateTime.utc(2026, 2, 21).toIso8601String(),
-    });
-
+  test('accepts bank_questions package without axis links', () async {
     final payload = jsonEncode({
       'schema_version': 1,
       'format_version': 2,
       'exported_at': DateTime.utc(2026, 2, 22).toIso8601String(),
       'tables': [
         {
-          'name': 'questions',
+          'name': 'bank_questions',
           'columns': [
             'question_id',
-            'type',
-            'skill_tags_json',
-            'is_high_frequency',
-            'prompt',
-            'figure_url',
-            'figure_alt',
+            'skill_key',
+            'difficulty_level',
+            'image_asset_path',
             'choices_json',
             'correct_index',
             'is_leak',
+            'is_high_frequency',
             'added_in_version',
             'exposure_count',
             'avg_time_ms',
+            'is_active',
+            'updated_at',
           ],
           'rows': [
             {
               'question_id': 'q-existing-link',
-              'type': 'mcq',
-              'skill_tags_json': '["arithmetic"]',
-              'is_high_frequency': 0,
-              'prompt': 'existing link',
-              'figure_url': null,
-              'figure_alt': null,
+              'skill_key': 'arith',
+              'difficulty_level': 1,
+              'image_asset_path': 'assets/bank/questions/q-existing-link.png',
               'choices_json': '["1","2","3","4"]',
               'correct_index': 0,
               'is_leak': 0,
+              'is_high_frequency': 0,
               'added_in_version': 'new',
               'exposure_count': 0,
               'avg_time_ms': 0,
+              'is_active': 1,
+              'updated_at': DateTime.utc(2026, 2, 22, 12).toIso8601String(),
             },
           ],
         },
@@ -862,7 +858,7 @@ void main() {
             'url': '/updates/packages/questions-linked.json',
             'sha256': hash,
             'bytes': payloadBytes.length,
-            'tables': ['questions'],
+            'tables': ['bank_questions'],
           },
         ],
       ),
@@ -890,57 +886,56 @@ void main() {
       applyPayload: (json, strategy) {
         return backupService.importJson(json, strategy: strategy);
       },
-      findExistingAxisLinkedQuestionIds: backupService.findQuestionsWithAxisLinks,
       now: DateTime.utc(2026, 2, 22, 12),
     );
 
     expect(result.applied, isTrue);
     final rows = await db.raw.query(
-      'questions',
+      'bank_questions',
       where: 'question_id = ?',
       whereArgs: ['q-existing-link'],
     );
     expect(rows, hasLength(1));
   });
 
-  test('records precise reason when question axis link is missing', () async {
+  test('records precise reason when bank question row is invalid', () async {
     final payload = jsonEncode({
       'schema_version': 1,
       'format_version': 2,
       'exported_at': DateTime.utc(2026, 2, 22).toIso8601String(),
       'tables': [
         {
-          'name': 'questions',
+          'name': 'bank_questions',
           'columns': [
             'question_id',
-            'type',
-            'skill_tags_json',
-            'is_high_frequency',
-            'prompt',
-            'figure_url',
-            'figure_alt',
+            'skill_key',
+            'difficulty_level',
+            'image_asset_path',
             'choices_json',
             'correct_index',
             'is_leak',
+            'is_high_frequency',
             'added_in_version',
             'exposure_count',
             'avg_time_ms',
+            'is_active',
+            'updated_at',
           ],
           'rows': [
             {
               'question_id': 'q-no-axis',
-              'type': 'mcq',
-              'skill_tags_json': '["arithmetic"]',
-              'is_high_frequency': 0,
-              'prompt': 'no axis link',
-              'figure_url': null,
-              'figure_alt': null,
+              'skill_key': 'arith',
+              'difficulty_level': 2,
+              'image_asset_path': 'assets/bank/questions/q-no-axis.jpg',
               'choices_json': '["1","2","3","4"]',
               'correct_index': 0,
               'is_leak': 0,
+              'is_high_frequency': 0,
               'added_in_version': 'new',
               'exposure_count': 0,
               'avg_time_ms': 0,
+              'is_active': 1,
+              'updated_at': DateTime.utc(2026, 2, 22, 12).toIso8601String(),
             },
           ],
         },
@@ -962,7 +957,7 @@ void main() {
             'url': '/updates/packages/questions-no-axis.json',
             'sha256': hash,
             'bytes': payloadBytes.length,
-            'tables': ['questions'],
+            'tables': ['bank_questions'],
           },
         ],
       ),
@@ -1003,7 +998,7 @@ void main() {
     );
     expect(
       meta.first['last_data_error'],
-      'missing_axis_link_for_question:q-no-axis',
+      'bank_questions_row_invalid:q-no-axis',
     );
     final audit = await db.raw.query(
       'update_audit',
@@ -1012,111 +1007,111 @@ void main() {
       limit: 1,
     );
     expect(audit, hasLength(1));
-    expect(
-      audit.first['reason'],
-      'missing_axis_link_for_question:q-no-axis',
-    );
-  });
-
-  test('rejects package when declared tables mismatch payload tables', () async {
-    final payload = jsonEncode({
-      'schema_version': 1,
-      'format_version': 2,
-      'exported_at': DateTime.utc(2026, 2, 22).toIso8601String(),
-      'tables': [
-        {
-          'name': 'questions',
-          'columns': [
-            'question_id',
-            'type',
-            'skill_tags_json',
-            'is_high_frequency',
-            'prompt',
-            'figure_url',
-            'figure_alt',
-            'choices_json',
-            'correct_index',
-            'is_leak',
-            'added_in_version',
-            'exposure_count',
-            'avg_time_ms',
-          ],
-          'rows': [
-            {
-              'question_id': 'q-mismatch',
-              'type': 'mcq',
-              'skill_tags_json': '["arithmetic"]',
-              'is_high_frequency': 0,
-              'prompt': 'mismatch',
-              'figure_url': null,
-              'figure_alt': null,
-              'choices_json': '["1","2","3","4"]',
-              'correct_index': 0,
-              'is_leak': 0,
-              'added_in_version': 'new',
-              'exposure_count': 0,
-              'avg_time_ms': 0,
-            },
-          ],
-        },
-      ],
-    });
-    final payloadBytes = utf8.encode(payload);
-    final hash = sha256.convert(payloadBytes).toString();
-    final manifest = jsonEncode({
-      ..._signedManifest(
-        dataVersion: '1.0.34',
-        publishedAt: DateTime.utc(2026, 2, 22, 12).toIso8601String(),
-        minAppVersion: '1.0.0',
-        enabled: true,
-        rolloutPercent: 100,
-        restoreStrategy: 'merge',
-        packages: [
-          {
-            'name': 'mismatch',
-            'url': '/updates/packages/mismatch.json',
-            'sha256': hash,
-            'bytes': payloadBytes.length,
-            'tables': ['plans'],
-          },
-        ],
-      ),
-    });
-
-    final client = MockClient((request) async {
-      if (request.url.toString() ==
-          'https://elmonqez.online/updates/manifest.json') {
-        return http.Response(manifest, 200);
-      }
-      if (request.url.toString() ==
-          'https://elmonqez.online/updates/packages/mismatch.json') {
-        return http.Response(payload, 200);
-      }
-      return http.Response('not-found', 404);
-    });
-    service = UpdateService(
-      UpdatesDao(db),
-      remoteSource: DataUpdateRemoteSource(client: client),
-      appVersion: '1.0.0',
-    );
-
-    var applyCalled = false;
-    final result = await service.tryApplyRemoteDataUpdate(
-      force: true,
-      applyPayload: (json, strategy) {
-        applyCalled = true;
-        return backupService.importJson(json, strategy: strategy);
-      },
-      now: DateTime.utc(2026, 2, 22, 12),
-    );
-
-    expect(result.applied, isFalse);
-    expect(result.reason, 'failed');
-    expect(applyCalled, isFalse);
+    expect(audit.first['reason'], 'bank_questions_row_invalid:q-no-axis');
   });
 
   test(
-    'rejects replace package when questions exist without bank_question_axis',
+    'rejects package when declared tables mismatch payload tables',
+    () async {
+      final payload = jsonEncode({
+        'schema_version': 1,
+        'format_version': 2,
+        'exported_at': DateTime.utc(2026, 2, 22).toIso8601String(),
+        'tables': [
+          {
+            'name': 'questions',
+            'columns': [
+              'question_id',
+              'type',
+              'skill_tags_json',
+              'is_high_frequency',
+              'prompt',
+              'figure_url',
+              'figure_alt',
+              'choices_json',
+              'correct_index',
+              'is_leak',
+              'added_in_version',
+              'exposure_count',
+              'avg_time_ms',
+            ],
+            'rows': [
+              {
+                'question_id': 'q-mismatch',
+                'type': 'mcq',
+                'skill_tags_json': '["arithmetic"]',
+                'is_high_frequency': 0,
+                'prompt': 'mismatch',
+                'figure_url': null,
+                'figure_alt': null,
+                'choices_json': '["1","2","3","4"]',
+                'correct_index': 0,
+                'is_leak': 0,
+                'added_in_version': 'new',
+                'exposure_count': 0,
+                'avg_time_ms': 0,
+              },
+            ],
+          },
+        ],
+      });
+      final payloadBytes = utf8.encode(payload);
+      final hash = sha256.convert(payloadBytes).toString();
+      final manifest = jsonEncode({
+        ..._signedManifest(
+          dataVersion: '1.0.34',
+          publishedAt: DateTime.utc(2026, 2, 22, 12).toIso8601String(),
+          minAppVersion: '1.0.0',
+          enabled: true,
+          rolloutPercent: 100,
+          restoreStrategy: 'merge',
+          packages: [
+            {
+              'name': 'mismatch',
+              'url': '/updates/packages/mismatch.json',
+              'sha256': hash,
+              'bytes': payloadBytes.length,
+              'tables': ['plans'],
+            },
+          ],
+        ),
+      });
+
+      final client = MockClient((request) async {
+        if (request.url.toString() ==
+            'https://elmonqez.online/updates/manifest.json') {
+          return http.Response(manifest, 200);
+        }
+        if (request.url.toString() ==
+            'https://elmonqez.online/updates/packages/mismatch.json') {
+          return http.Response(payload, 200);
+        }
+        return http.Response('not-found', 404);
+      });
+      service = UpdateService(
+        UpdatesDao(db),
+        remoteSource: DataUpdateRemoteSource(client: client),
+        appVersion: '1.0.0',
+      );
+
+      var applyCalled = false;
+      final result = await service.tryApplyRemoteDataUpdate(
+        force: true,
+        applyPayload: (json, strategy) {
+          applyCalled = true;
+          return backupService.importJson(json, strategy: strategy);
+        },
+        now: DateTime.utc(2026, 2, 22, 12),
+      );
+
+      expect(result.applied, isFalse);
+      expect(result.reason, 'failed');
+      expect(applyCalled, isFalse);
+    },
+  );
+
+  test(
+    'accepts replace package for questions without axis-link requirement',
     () async {
       final payload = jsonEncode({
         'schema_version': 1,
@@ -1209,16 +1204,16 @@ void main() {
         now: DateTime.utc(2026, 2, 22, 12),
       );
 
-      expect(result.applied, isFalse);
-      expect(result.reason, 'failed');
-      expect(applyCalled, isFalse);
+      expect(result.applied, isTrue);
+      expect(result.reason, 'applied');
+      expect(applyCalled, isTrue);
       final meta = await db.raw.query(
         'updates_meta',
         where: 'id = ?',
         whereArgs: ['singleton'],
         limit: 1,
       );
-      expect(meta.first['last_data_error'], 'replace_requires_bank_question_axis');
+      expect(meta.first['last_data_error'], isNull);
     },
   );
 
@@ -1282,7 +1277,7 @@ void main() {
             ],
           },
           {
-            'name': 'bank_question_axis',
+            'name': 'axis_eval_question_links',
             'columns': ['question_id', 'engine_id', 'axis_id', 'updated_at'],
             'rows': [
               {
@@ -1311,7 +1306,7 @@ void main() {
               'url': '/updates/packages/questions-only.json',
               'sha256': hash,
               'bytes': payloadBytes.length,
-              'tables': ['questions', 'bank_question_axis'],
+              'tables': ['questions', 'axis_eval_question_links'],
             },
           ],
         ),

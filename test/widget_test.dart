@@ -8,13 +8,11 @@ import 'package:flutter_app/app/bootstrap/app_providers.dart';
 import 'package:flutter_app/data/local/app_database.dart';
 import 'package:flutter_app/data/local/dao/attempts_dao.dart';
 import 'package:flutter_app/data/local/dao/axis_eval_dao.dart';
-import 'package:flutter_app/data/local/dao/bank_dao.dart';
 import 'package:flutter_app/data/local/dao/blocks_dao.dart';
 import 'package:flutter_app/data/local/dao/plans_dao.dart';
 import 'package:flutter_app/data/local/dao/questions_dao.dart';
 import 'package:flutter_app/data/local/mock_query_support.dart';
 import 'package:flutter_app/data/repositories/planner_repository.dart';
-import 'package:flutter_app/features/bank/application/bank_axis_service.dart';
 import 'package:flutter_app/features/exam/application/qayemni_service.dart';
 import 'package:flutter_app/features/home/application/home_controller.dart';
 import 'package:flutter_app/features/home/presentation/home_screen.dart';
@@ -650,7 +648,6 @@ class _NoopQayemniService extends QayemniService {
         axisEvalDao: AxisEvalDao(_NoopAppDatabase()),
         questionsDao: QuestionsDao(_NoopAppDatabase()),
         querySupport: MockQuerySupport(_NoopAppDatabase()),
-        bankAxisService: BankAxisService(BankDao(_NoopAppDatabase())),
       );
 
   @override

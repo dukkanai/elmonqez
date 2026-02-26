@@ -1,5 +1,6 @@
 import 'package:sqflite/sqflite.dart';
 
+import '../contracts/app_tables.dart';
 import '../../features/foundation/domain/foundation_registry.dart';
 import 'app_database.dart';
 
@@ -33,7 +34,7 @@ class MockQuerySupport {
 
   Future<List<AxisQuestionLink>> listAxisQuestionLinks() async {
     final rows = await _raw.query(
-      'bank_question_axis',
+      AppTables.axisEvalQuestionLinks,
       orderBy: 'engine_id ASC, axis_id ASC',
     );
     return rows
@@ -49,7 +50,7 @@ class MockQuerySupport {
 
   Future<List<AxisQuestionLink>> getLinksByQuestionId(String questionId) async {
     final rows = await _raw.query(
-      'bank_question_axis',
+      AppTables.axisEvalQuestionLinks,
       where: 'question_id = ?',
       whereArgs: [questionId],
       orderBy: 'engine_id ASC, axis_id ASC',
@@ -72,7 +73,7 @@ class MockQuerySupport {
         bqa.axis_id AS axis_id,
         fe.title_ar AS engine_title_ar,
         fa.title_ar AS axis_title_ar
-      FROM bank_question_axis bqa
+      FROM axis_eval_question_links bqa
       LEFT JOIN foundation_engines fe
         ON fe.engine_id = bqa.engine_id
       LEFT JOIN foundation_axes fa

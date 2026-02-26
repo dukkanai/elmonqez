@@ -9,9 +9,10 @@ import 'migration_v6.dart';
 import 'migration_v7.dart';
 import 'migration_v8.dart';
 import 'migration_v9.dart';
+import 'migration_v10.dart';
 
 class MigrationRunner {
-  static const int latestVersion = MigrationV9.version;
+  static const int latestVersion = MigrationV10.version;
 
   static Future<void> onCreate(Database db, int version) async {
     await _applyToVersion(db, version);
@@ -58,6 +59,9 @@ class MigrationRunner {
           break;
         case 9:
           await MigrationV9.apply(db);
+          break;
+        case 10:
+          await MigrationV10.apply(db);
           break;
         default:
           throw UnsupportedError('Unsupported migration version: $v');

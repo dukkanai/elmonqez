@@ -4,12 +4,10 @@ import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 import 'package:flutter_app/data/local/app_database.dart';
 import 'package:flutter_app/data/local/dao/attempts_dao.dart';
 import 'package:flutter_app/data/local/dao/axis_eval_dao.dart';
-import 'package:flutter_app/data/local/dao/bank_dao.dart';
 import 'package:flutter_app/data/local/dao/blocks_dao.dart';
 import 'package:flutter_app/data/local/dao/plan_rebalance_dao.dart';
 import 'package:flutter_app/data/local/dao/plans_dao.dart';
 import 'package:flutter_app/data/repositories/planner_repository.dart';
-import 'package:flutter_app/features/bank/application/bank_axis_service.dart';
 import 'package:flutter_app/features/planner/application/planner_service.dart';
 
 void main() {
@@ -22,7 +20,6 @@ void main() {
   late AttemptsDao attemptsDao;
   late AxisEvalDao axisEvalDao;
   late PlanRebalanceDao rebalanceDao;
-  late BankDao bankDao;
 
   setUp(() async {
     db = AppDatabase(factory: databaseFactoryFfi, inMemory: true);
@@ -33,14 +30,12 @@ void main() {
     attemptsDao = AttemptsDao(db);
     axisEvalDao = AxisEvalDao(db);
     rebalanceDao = PlanRebalanceDao(db);
-    bankDao = BankDao(db);
     service = PlannerService(
       PlannerRepository(
         plansDao: plansDao,
         blocksDao: blocksDao,
         attemptsDao: attemptsDao,
       ),
-      bankAxisService: BankAxisService(bankDao),
       planRebalanceDao: rebalanceDao,
       axisEvalDao: axisEvalDao,
     );
@@ -352,19 +347,8 @@ void main() {
   );
 
   test(
-    'rebalances axis plan by focusing weak axes in upcoming blocks',
+    'axis_learning rebalance no longer depends on bank metrics',
     () async {
-      await bankDao.upsertAxisState({
-        'engine_id': 'eng:1',
-        'axis_id': 'axis:a',
-        'attempts_n': 5,
-        'correct_n': 1,
-        'avg_time_ms': 20000,
-        'mastery_score': 20,
-        'error_streak': 2,
-        'last_attempt_at': '2026-02-23T00:00:00.000Z',
-      });
-
       final planId = await service.createPlan(
         title: 'خطة محاور للتوازن',
         planMode: 'axis_learning',
@@ -380,52 +364,16 @@ void main() {
       final changed = await service.rebalanceActivePlan(
         now: DateTime.utc(2026, 2, 23, 10),
       );
-      expect(changed, isTrue);
+      expect(changed, isFalse);
 
       final blocks = await blocksDao.listByPlanId(planId);
       expect(blocks, isNotEmpty);
       for (final block in blocks) {
-        expect(block['engine_policy'], 'adaptive_rebalanced');
-        expect(block['engine_id'], 'eng:1');
-        expect(block['current_question_id'], 'axis:a');
+        expect(block['engine_policy'], isNot('adaptive_rebalanced'));
       }
-    },
-  );
-
-  test(
-    'skips axis rebalance when bank data is insufficient for reliable focus',
-    () async {
-      await bankDao.upsertAxisState({
-        'engine_id': 'eng:1',
-        'axis_id': 'axis:early',
-        'attempts_n': 1,
-        'correct_n': 0,
-        'avg_time_ms': 20000,
-        'mastery_score': 10,
-        'error_streak': 1,
-        'last_attempt_at': '2026-02-23T00:00:00.000Z',
-      });
-
-      final planId = await service.createPlan(
-        title: 'خطة محاور ببيانات أولية',
-        planMode: 'axis_learning',
-        durationWeeks: 1,
-        studyDays: const [1, 2, 3],
-        config: const {
-          'engine_id': 'eng:foundation:quant:maaser_core',
-          'axis_ids': ['axis:sop'],
-        },
-        now: DateTime.utc(2026, 2, 23, 9),
-      );
-
-      final changed = await service.rebalanceActivePlan(
-        now: DateTime.utc(2026, 2, 23, 10),
-      );
-      expect(changed, isFalse);
-
       final event = await rebalanceDao.getLatestEventByPlanReason(
         planId: planId,
-        reason: 'axis_learning_insufficient_data',
+        reason: 'axis_learning_no_bank_coupling',
       );
       expect(event, isNotNull);
     },

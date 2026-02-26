@@ -3,7 +3,6 @@ import 'dart:convert';
 import 'package:crypto/crypto.dart';
 
 import '../../../core/logging/app_logger.dart';
-import '../../../data/contracts/app_tables.dart';
 import '../../../data/local/dao/updates_dao.dart';
 import '../../backup/application/backup_service.dart';
 import '../domain/update_models.dart';
@@ -115,8 +114,6 @@ class UpdateService {
       BackupRestoreStrategy strategy,
     )
     applyPayload,
-    Future<Set<String>> Function(Set<String> questionIds)?
-    findExistingAxisLinkedQuestionIds,
     DateTime? now,
   }) async {
     final checkDecision = await shouldCheck(force: force, now: now);
@@ -165,20 +162,9 @@ class UpdateService {
       if (computedHash != packageRef.sha256) {
         throw const FormatException('Package hash mismatch');
       }
-      if (manifest.restoreStrategy == 'replace' &&
-          packageRef.tables.contains(AppTables.questions) &&
-          !packageRef.tables.contains(AppTables.bankQuestionAxis)) {
-        throw const FormatException('replace_requires_bank_question_axis');
-      }
-      final allowExistingAxisLinks =
-          manifest.restoreStrategy != 'replace' ||
-          !packageRef.tables.contains(AppTables.bankQuestionAxis);
       await _payloadValidator.validateOrThrow(
         payload: payload,
         packageRef: packageRef,
-        findExistingAxisLinkedQuestionIds: allowExistingAxisLinks
-            ? findExistingAxisLinkedQuestionIds
-            : null,
       );
 
       final restoreStrategy = manifest.restoreStrategy == 'replace'

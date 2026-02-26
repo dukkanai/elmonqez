@@ -27,7 +27,6 @@ class StartupCoordinator {
       applyPayload: (payload, strategy) {
         return _backupService.importJson(payload, strategy: strategy);
       },
-      findExistingAxisLinkedQuestionIds: _backupService.findQuestionsWithAxisLinks,
     );
     await _foundationService.ensureSeedFoundation();
   }

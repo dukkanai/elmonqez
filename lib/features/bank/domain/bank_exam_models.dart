@@ -42,23 +42,21 @@ const List<BankSkillDef> kBankSkills = <BankSkillDef>[
 class BankExamQuestionLite {
   BankExamQuestionLite({
     required this.questionId,
-    required this.prompt,
+    required this.imageAssetPath,
     required this.choices,
     required this.correctIndex,
-    required this.skills,
+    required this.skillKey,
+    required this.difficultyLevel,
     required this.isLeak,
-    this.figureUrl,
-    this.figureAlt,
   });
 
   final String questionId;
-  final String prompt;
+  final String imageAssetPath;
   final List<String> choices;
   final int correctIndex;
-  final List<String> skills;
+  final String skillKey;
+  final int difficultyLevel;
   final bool isLeak;
-  final String? figureUrl;
-  final String? figureAlt;
 }
 
 class BankExamAnswerLite {
@@ -118,11 +116,15 @@ class BankExamReportLite {
     required this.answeredQuestions,
     required this.correctAnswers,
     required this.accuracyPct,
-    required this.masteredAxes,
-    required this.hardAxes,
-    required this.weakAxes,
-    required this.insufficientAxes,
+    required this.masteredSkills,
+    required this.hardSkills,
+    required this.weakSkills,
+    required this.insufficientSkills,
     required this.skillBreakdown,
+    required this.difficultyBreakdown,
+    required this.bankLevel,
+    required this.progressPct,
+    required this.masteryScore,
     required this.summaryJson,
   });
 
@@ -133,10 +135,14 @@ class BankExamReportLite {
   final int answeredQuestions;
   final int correctAnswers;
   final int accuracyPct;
-  final List<String> masteredAxes;
-  final List<String> hardAxes;
-  final List<String> weakAxes;
-  final List<String> insufficientAxes;
+  final List<String> masteredSkills;
+  final List<String> hardSkills;
+  final List<String> weakSkills;
+  final List<String> insufficientSkills;
   final List<Map<String, Object?>> skillBreakdown;
+  final List<Map<String, Object?>> difficultyBreakdown;
+  final String bankLevel;
+  final int progressPct;
+  final int masteryScore;
   final String summaryJson;
 }

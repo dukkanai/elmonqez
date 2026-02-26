@@ -168,8 +168,6 @@ class _SettingsTabScreenState extends ConsumerState<SettingsTabScreen> {
         applyPayload: (payload, strategy) {
           return backupService.importJson(payload, strategy: strategy);
         },
-        findExistingAxisLinkedQuestionIds:
-            backupService.findQuestionsWithAxisLinks,
       );
       final meta = await updateService.ensureDefaults();
       if (!mounted) return;

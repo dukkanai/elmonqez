@@ -19,6 +19,27 @@ class BackupService {
   static final Set<String> _validFoundationEngineIds = getAllFoundationEngines()
       .map((engine) => engine.engineId)
       .toSet();
+  static const Set<String> _requiredBankQuestionColumns = <String>{
+    'question_id',
+    'skill_key',
+    'difficulty_level',
+    'image_asset_path',
+    'choices_json',
+    'correct_index',
+    'is_leak',
+    'is_high_frequency',
+    'added_in_version',
+    'exposure_count',
+    'avg_time_ms',
+    'is_active',
+    'updated_at',
+  };
+  static const Set<String> _allowedBankSkills = <String>{
+    'arith',
+    'algebra',
+    'geometry',
+    'stats_prob',
+  };
   static const Set<String> _requiredQuestionColumns = <String>{
     'question_id',
     'type',
@@ -54,9 +75,12 @@ class BackupService {
     AppTables.axisEvalAxisState,
     AppTables.axisEvalReports,
     AppTables.axisEvalRecommendations,
-    AppTables.bankQuestionAxis,
-    AppTables.bankAxisState,
-    AppTables.bankExamSessions,
+    AppTables.axisEvalQuestionLinks,
+    AppTables.bankQuestions,
+    AppTables.bankSessions,
+    AppTables.bankAttempts,
+    AppTables.bankSkillState,
+    AppTables.bankStudentState,
     AppTables.foundationSessions,
     AppTables.foundationSessionItems,
     AppTables.foundationAttempts,
@@ -251,7 +275,7 @@ class BackupService {
     final raw = _db.raw;
     final placeholders = List.filled(questionIds.length, '?').join(',');
     final rows = await raw.query(
-      AppTables.bankQuestionAxis,
+      AppTables.axisEvalQuestionLinks,
       columns: ['question_id', 'engine_id'],
       where: 'question_id IN ($placeholders)',
       whereArgs: questionIds.toList(growable: false),
@@ -418,8 +442,12 @@ class BackupService {
       return rows.where(_isValidQuestionRow).toList(growable: false);
     }
 
-    if (table == AppTables.bankQuestionAxis) {
-      return rows.where(_isValidBankQuestionAxisRow).toList(growable: false);
+    if (table == AppTables.bankQuestions) {
+      return rows.where(_isValidBankQuestionRow).toList(growable: false);
+    }
+
+    if (table == AppTables.axisEvalQuestionLinks) {
+      return rows.where(_isValidAxisEvalQuestionLinkRow).toList(growable: false);
     }
 
     if (_engineScopedTables.contains(table)) {
@@ -534,11 +562,61 @@ class BackupService {
     return true;
   }
 
-  bool _isValidBankQuestionAxisRow(Map<String, Object?> row) {
+  bool _isValidAxisEvalQuestionLinkRow(Map<String, Object?> row) {
     final questionId = _asNonEmptyText(row['question_id']);
     final axisId = _asNonEmptyText(row['axis_id']);
     if (questionId == null || axisId == null) return false;
     return _isValidEngineIdValue(row['engine_id']);
+  }
+
+  bool _isValidBankQuestionRow(Map<String, Object?> row) {
+    for (final column in _requiredBankQuestionColumns) {
+      if (!row.containsKey(column)) return false;
+    }
+
+    final questionId = _asNonEmptyText(row['question_id']);
+    final skillKey = _asNonEmptyText(row['skill_key']);
+    final imagePath = _asNonEmptyText(row['image_asset_path']);
+    final addedInVersion = _asNonEmptyText(row['added_in_version']);
+    final updatedAt = _asNonEmptyText(row['updated_at']);
+    if (questionId == null ||
+        skillKey == null ||
+        imagePath == null ||
+        addedInVersion == null ||
+        updatedAt == null) {
+      return false;
+    }
+    if (!_allowedBankSkills.contains(skillKey)) return false;
+    if (!imagePath.toLowerCase().endsWith('.png')) return false;
+    if (DateTime.tryParse(updatedAt) == null) return false;
+
+    final difficulty = _asInt(row['difficulty_level']);
+    final correctIndex = _asInt(row['correct_index']);
+    final isLeak = _asInt(row['is_leak']);
+    final isHighFrequency = _asInt(row['is_high_frequency']);
+    final exposureCount = _asInt(row['exposure_count']);
+    final avgTimeMs = _asInt(row['avg_time_ms']);
+    final isActive = _asInt(row['is_active']);
+    if (difficulty == null ||
+        correctIndex == null ||
+        isLeak == null ||
+        isHighFrequency == null ||
+        exposureCount == null ||
+        avgTimeMs == null ||
+        isActive == null) {
+      return false;
+    }
+
+    if (difficulty < 1 || difficulty > 5) return false;
+    if (correctIndex < 0 || correctIndex > 3) return false;
+    if (!(isLeak == 0 || isLeak == 1)) return false;
+    if (!(isHighFrequency == 0 || isHighFrequency == 1)) return false;
+    if (!(isActive == 0 || isActive == 1)) return false;
+    if (exposureCount < 0 || avgTimeMs < 0) return false;
+
+    final choices = _decodeJsonStringList(row['choices_json']);
+    if (choices == null || choices.length != 4) return false;
+    return true;
   }
 
   static bool _matchesKnownSkillAlias(String rawTag) {
@@ -588,8 +666,7 @@ class BackupService {
     AppTables.foundationEngineState,
     AppTables.foundationDailyRollup,
     AppTables.foundationMisconceptions,
-    AppTables.bankQuestionAxis,
-    AppTables.bankAxisState,
+    AppTables.axisEvalQuestionLinks,
   };
 
   Future<List<String>> _tableColumns(DatabaseExecutor db, String table) async {

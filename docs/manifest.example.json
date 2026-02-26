@@ -12,7 +12,7 @@
       "url": "/updates/packages/1.0.0/core.json",
       "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       "bytes": 123456,
-      "tables": ["questions", "bank_question_axis"]
+      "tables": ["bank_questions"]
     }
   ]
 }
