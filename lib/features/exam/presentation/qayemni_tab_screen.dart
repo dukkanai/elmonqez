@@ -213,7 +213,7 @@ class _QayemniTabScreenState extends ConsumerState<QayemniTabScreen> {
         ),
         Transform.translate(
           offset: Offset(0, -tokens.firstCardLift),
-          child: Padding(
+          child: AppPageContent(
             padding: EdgeInsets.symmetric(horizontal: tokens.space4),
             child: Column(
               children: <Widget>[
@@ -282,27 +282,28 @@ class _QayemniTabScreenState extends ConsumerState<QayemniTabScreen> {
                         SizedBox(height: tokens.space2),
                         ArabicMathText(_currentQuestion!.prompt),
                         SizedBox(height: tokens.space3),
-                        Wrap(
-                          spacing: 8,
-                          runSpacing: 8,
+                        Column(
                           children: <Widget>[
                             for (
                               var i = 0;
                               i < _currentQuestion!.choices.length;
                               i++
-                            )
-                              ChoiceChip(
+                            ) ...<Widget>[
+                              AppAnswerOption(
                                 label: ArabicMathText(
                                   _currentQuestion!.choices[i],
                                   textAlign: TextAlign.center,
                                 ),
                                 selected: _selectedChoice == i,
-                                onSelected: (_) {
+                                onTap: () {
                                   setState(() {
                                     _selectedChoice = i;
                                   });
                                 },
                               ),
+                              if (i != _currentQuestion!.choices.length - 1)
+                                SizedBox(height: tokens.space2),
+                            ],
                           ],
                         ),
                         SizedBox(height: tokens.space3),

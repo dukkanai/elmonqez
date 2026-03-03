@@ -739,7 +739,7 @@ class _PlannerTabScreenState extends ConsumerState<PlannerTabScreen> {
         ),
         Transform.translate(
           offset: Offset(0, -tokens.firstCardLift),
-          child: Padding(
+          child: AppPageContent(
             padding: EdgeInsets.symmetric(horizontal: tokens.space4),
             child: Column(
               children: <Widget>[
@@ -917,7 +917,7 @@ class _PlannerTabScreenState extends ConsumerState<PlannerTabScreen> {
                                       : Icons.radio_button_unchecked,
                                   size: 18,
                                   color: block.status == 'done'
-                                      ? Colors.green
+                                      ? tokens.stateCorrectFg
                                       : block.status == 'in_progress'
                                       ? tokens.primaryStrong
                                       : tokens.muted,

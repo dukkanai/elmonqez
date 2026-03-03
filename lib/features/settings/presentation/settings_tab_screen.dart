@@ -239,7 +239,7 @@ class _SettingsTabScreenState extends ConsumerState<SettingsTabScreen> {
         ),
         Transform.translate(
           offset: Offset(0, -tokens.firstCardLift),
-          child: Padding(
+          child: AppPageContent(
             padding: EdgeInsets.symmetric(horizontal: tokens.space4),
             child: Column(
               children: <Widget>[
@@ -290,32 +290,34 @@ class _SettingsTabScreenState extends ConsumerState<SettingsTabScreen> {
                         style: Theme.of(context).textTheme.titleMedium,
                       ),
                       SizedBox(height: tokens.space2),
-                      Wrap(
-                        spacing: 8,
-                        runSpacing: 8,
-                        children: <Widget>[
-                          ChoiceChip(
-                            label: const Text('فاتح'),
-                            selected: themeMode == ThemeMode.light,
-                            onSelected: (_) => ref
+                      SizedBox(
+                        width: double.infinity,
+                        child: SegmentedButton<ThemeMode>(
+                          segments: const <ButtonSegment<ThemeMode>>[
+                            ButtonSegment<ThemeMode>(
+                              value: ThemeMode.light,
+                              label: Text('فاتح'),
+                              icon: Icon(Icons.light_mode_outlined),
+                            ),
+                            ButtonSegment<ThemeMode>(
+                              value: ThemeMode.dark,
+                              label: Text('داكن'),
+                              icon: Icon(Icons.dark_mode_outlined),
+                            ),
+                            ButtonSegment<ThemeMode>(
+                              value: ThemeMode.system,
+                              label: Text('تلقائي'),
+                              icon: Icon(Icons.brightness_auto_outlined),
+                            ),
+                          ],
+                          selected: <ThemeMode>{themeMode},
+                          onSelectionChanged: (selection) {
+                            if (selection.isEmpty) return;
+                            ref
                                 .read(appThemeModeProvider.notifier)
-                                .setMode(ThemeMode.light),
-                          ),
-                          ChoiceChip(
-                            label: const Text('داكن'),
-                            selected: themeMode == ThemeMode.dark,
-                            onSelected: (_) => ref
-                                .read(appThemeModeProvider.notifier)
-                                .setMode(ThemeMode.dark),
-                          ),
-                          ChoiceChip(
-                            label: const Text('تلقائي'),
-                            selected: themeMode == ThemeMode.system,
-                            onSelected: (_) => ref
-                                .read(appThemeModeProvider.notifier)
-                                .setMode(ThemeMode.system),
-                          ),
-                        ],
+                                .setMode(selection.first);
+                          },
+                        ),
                       ),
                     ],
                   ),

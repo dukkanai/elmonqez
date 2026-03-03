@@ -34,6 +34,8 @@ migrate_working_dir/
 /coverage/
 .android-home/
 .gradle-home/
+test/failures/
+assets/bank/questions/q1.zip
 
 # Symbolication related
 app.*.symbols

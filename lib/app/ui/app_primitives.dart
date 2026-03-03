@@ -2,6 +2,33 @@ import 'package:flutter/material.dart';
 
 import '../theme/elmonqez_tokens.dart';
 
+class AppPageContent extends StatelessWidget {
+  const AppPageContent({
+    super.key,
+    required this.child,
+    this.maxWidth = 960,
+    this.padding,
+  });
+
+  final Widget child;
+  final double maxWidth;
+  final EdgeInsetsGeometry? padding;
+
+  @override
+  Widget build(BuildContext context) {
+    return Align(
+      alignment: Alignment.topCenter,
+      child: ConstrainedBox(
+        constraints: BoxConstraints(maxWidth: maxWidth),
+        child: Padding(
+          padding: padding ?? EdgeInsets.zero,
+          child: child,
+        ),
+      ),
+    );
+  }
+}
+
 class AppGradientHero extends StatelessWidget {
   const AppGradientHero({
     super.key,
@@ -24,53 +51,45 @@ class AppGradientHero extends StatelessWidget {
   Widget build(BuildContext context) {
     final tokens = context.tokens;
     final topPadding = MediaQuery.paddingOf(context).top;
+    final textScale = MediaQuery.textScalerOf(context).scale(1);
     final resolvedHeight = height ?? 230;
-    final compactHero = resolvedHeight <= 180;
-    final heroTopPadding =
-        topPadding + (compactHero ? tokens.space3 : tokens.space4);
-    final heroBottomPadding = compactHero ? tokens.space4 : tokens.space8;
-    final imageHeight = compactHero ? 88.0 : 120.0;
-    final titleSize = compactHero ? 24.0 : 28.0;
-    final subtitleSize = compactHero ? 12.0 : 13.0;
-    final subtitleSpacing = compactHero ? 6.0 : 8.0;
     return Container(
-      height: resolvedHeight + topPadding,
       width: double.infinity,
-      padding:
-          padding ??
-          EdgeInsets.fromLTRB(
-            tokens.space4,
-            heroTopPadding,
-            tokens.space4,
-            heroBottomPadding,
-          ),
       decoration: BoxDecoration(gradient: tokens.gradientPrimary),
-      child: Row(
-        children: <Widget>[
-          if (assetPath != null)
-            Expanded(
-              child: Align(
-                alignment: Alignment.bottomLeft,
-                child: Image.asset(
-                  assetPath!,
-                  height: imageHeight,
-                  fit: BoxFit.contain,
-                  errorBuilder: (context, error, stackTrace) {
-                    return const SizedBox.shrink();
-                  },
-                ),
-              ),
-            ),
-          Expanded(
-            flex: 2,
-            child: Column(
+      child: SafeArea(
+        bottom: false,
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            final compactHero = resolvedHeight <= 180;
+            final narrow = constraints.maxWidth < 430 || textScale > 1.12;
+            final heroTopPadding =
+                compactHero ? tokens.space3 : tokens.space4;
+            final heroBottomPadding = narrow
+                ? tokens.space4
+                : compactHero
+                ? tokens.space4
+                : tokens.space8;
+            final imageHeight = narrow
+                ? (compactHero ? 72.0 : 88.0)
+                : (compactHero ? 88.0 : 120.0);
+            final titleSize = narrow
+                ? (compactHero ? 22.0 : 24.0)
+                : (compactHero ? 24.0 : 28.0);
+            final subtitleSize = narrow ? 12.0 : (compactHero ? 12.0 : 13.0);
+            final subtitleSpacing = compactHero ? 6.0 : 8.0;
+
+            Widget titleBlock = Column(
               crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
               children: <Widget>[
                 Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: <Widget>[
                     Expanded(
                       child: Text(
                         title,
+                        maxLines: narrow ? 2 : 1,
+                        overflow: TextOverflow.ellipsis,
                         style: TextStyle(
                           color: Colors.white,
                           fontSize: titleSize,
@@ -79,13 +98,18 @@ class AppGradientHero extends StatelessWidget {
                         ),
                       ),
                     ),
-                    ...?(trailing == null ? null : <Widget>[trailing!]),
+                    if (trailing != null) ...<Widget>[
+                      SizedBox(width: tokens.space2),
+                      trailing!,
+                    ],
                   ],
                 ),
                 if (subtitle != null) ...<Widget>[
                   SizedBox(height: subtitleSpacing),
                   Text(
                     subtitle!,
+                    maxLines: narrow ? 3 : 2,
+                    overflow: TextOverflow.ellipsis,
                     style: TextStyle(
                       color: Colors.white,
                       fontSize: subtitleSize,
@@ -95,9 +119,60 @@ class AppGradientHero extends StatelessWidget {
                   ),
                 ],
               ],
-            ),
-          ),
-        ],
+            );
+
+            final image = assetPath == null
+                ? null
+                : Image.asset(
+                    assetPath!,
+                    height: imageHeight,
+                    fit: BoxFit.contain,
+                    errorBuilder: (context, error, stackTrace) {
+                      return const SizedBox.shrink();
+                    },
+                  );
+
+            final content = narrow
+                ? Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisSize: MainAxisSize.min,
+                    children: <Widget>[
+                      titleBlock,
+                      if (image != null) ...<Widget>[
+                        SizedBox(height: tokens.space3),
+                        Align(alignment: Alignment.bottomLeft, child: image),
+                      ],
+                    ],
+                  )
+                : Row(
+                    children: <Widget>[
+                      if (image != null)
+                        Expanded(
+                          child: Align(
+                            alignment: Alignment.bottomLeft,
+                            child: image,
+                          ),
+                        ),
+                      Expanded(flex: 2, child: titleBlock),
+                    ],
+                  );
+
+            return ConstrainedBox(
+              constraints: BoxConstraints(minHeight: resolvedHeight),
+              child: Padding(
+                padding:
+                    padding ??
+                    EdgeInsets.fromLTRB(
+                      tokens.space4,
+                      heroTopPadding,
+                      tokens.space4,
+                      heroBottomPadding,
+                    ),
+                child: content,
+              ),
+            );
+          },
+        ),
       ),
     );
   }
@@ -122,6 +197,7 @@ class AppSurfaceCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tokens = context.tokens;
+    final isDark = Theme.of(context).brightness == Brightness.dark;
     return Container(
       width: double.infinity,
       padding: padding ?? const EdgeInsets.all(14),
@@ -131,13 +207,71 @@ class AppSurfaceCard extends StatelessWidget {
         border: Border.all(color: borderColor ?? tokens.border),
         boxShadow: <BoxShadow>[
           BoxShadow(
-            color: Colors.black.withValues(alpha: 0.05),
-            blurRadius: 16,
-            offset: const Offset(0, 4),
+            color: Colors.black.withValues(alpha: isDark ? 0.16 : 0.05),
+            blurRadius: isDark ? 24 : 16,
+            offset: Offset(0, isDark ? 8 : 4),
           ),
         ],
       ),
       child: child,
+    );
+  }
+}
+
+class AppAnswerOption extends StatelessWidget {
+  const AppAnswerOption({
+    super.key,
+    required this.label,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final Widget label;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final tokens = context.tokens;
+    final backgroundColor = selected ? tokens.primarySoft : tokens.surface2;
+    final borderColor = selected
+        ? tokens.primaryStrong
+        : tokens.border.withValues(alpha: 0.9);
+    final textColor = selected ? tokens.primaryStrong : tokens.text;
+
+    return Material(
+      color: Colors.transparent,
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(tokens.radiusMd),
+        child: AnimatedContainer(
+          duration: const Duration(milliseconds: 160),
+          width: double.infinity,
+          padding: EdgeInsets.symmetric(
+            horizontal: tokens.space3,
+            vertical: tokens.space3,
+          ),
+          decoration: BoxDecoration(
+            color: backgroundColor,
+            borderRadius: BorderRadius.circular(tokens.radiusMd),
+            border: Border.all(color: borderColor, width: selected ? 1.6 : 1),
+          ),
+          child: DefaultTextStyle.merge(
+            style: Theme.of(
+              context,
+            ).textTheme.bodyMedium?.copyWith(
+                  color: textColor,
+                  fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
+                ) ??
+                TextStyle(
+                  color: textColor,
+                  fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
+                ),
+            textAlign: TextAlign.center,
+            child: label,
+          ),
+        ),
+      ),
     );
   }
 }

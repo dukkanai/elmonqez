@@ -66,33 +66,88 @@ class _MainShellState extends State<_MainShell> {
       const SettingsTabScreen(),
     ];
 
-    return Scaffold(
-      body: IndexedStack(index: _index, children: screens),
-      bottomNavigationBar: NavigationBar(
-        selectedIndex: _index,
-        onDestinationSelected: (value) {
-          setState(() {
-            _index = value;
-          });
-        },
-        destinations: const [
-          NavigationDestination(
-            icon: Icon(Icons.home_outlined),
-            label: 'الرئيسية',
+    final textScale = MediaQuery.textScalerOf(context).scale(1);
+    final destinations = const <NavigationDestination>[
+      NavigationDestination(icon: Icon(Icons.home_outlined), label: 'الرئيسية'),
+      NavigationDestination(icon: Icon(Icons.event_note), label: 'الخطة'),
+      NavigationDestination(icon: Icon(Icons.quiz_outlined), label: 'قيمني'),
+      NavigationDestination(icon: Icon(Icons.account_balance), label: 'البنك'),
+      NavigationDestination(icon: Icon(Icons.auto_graph), label: 'التأسيس'),
+      NavigationDestination(icon: Icon(Icons.settings), label: 'الإعدادات'),
+    ];
+
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final useRail = constraints.maxWidth >= 900;
+        final compactNav =
+            constraints.maxWidth < 390 || textScale > 1.15;
+
+        if (useRail) {
+          return Scaffold(
+            body: Row(
+              children: <Widget>[
+                NavigationRail(
+                  selectedIndex: _index,
+                  onDestinationSelected: (value) {
+                    setState(() {
+                      _index = value;
+                    });
+                  },
+                  labelType: NavigationRailLabelType.all,
+                  minWidth: 88,
+                  minExtendedWidth: 160,
+                  destinations: const <NavigationRailDestination>[
+                    NavigationRailDestination(
+                      icon: Icon(Icons.home_outlined),
+                      label: Text('الرئيسية'),
+                    ),
+                    NavigationRailDestination(
+                      icon: Icon(Icons.event_note),
+                      label: Text('الخطة'),
+                    ),
+                    NavigationRailDestination(
+                      icon: Icon(Icons.quiz_outlined),
+                      label: Text('قيمني'),
+                    ),
+                    NavigationRailDestination(
+                      icon: Icon(Icons.account_balance),
+                      label: Text('البنك'),
+                    ),
+                    NavigationRailDestination(
+                      icon: Icon(Icons.auto_graph),
+                      label: Text('التأسيس'),
+                    ),
+                    NavigationRailDestination(
+                      icon: Icon(Icons.settings),
+                      label: Text('الإعدادات'),
+                    ),
+                  ],
+                ),
+                const VerticalDivider(width: 1),
+                Expanded(
+                  child: IndexedStack(index: _index, children: screens),
+                ),
+              ],
+            ),
+          );
+        }
+
+        return Scaffold(
+          body: IndexedStack(index: _index, children: screens),
+          bottomNavigationBar: NavigationBar(
+            selectedIndex: _index,
+            labelBehavior: compactNav
+                ? NavigationDestinationLabelBehavior.onlyShowSelected
+                : NavigationDestinationLabelBehavior.alwaysShow,
+            onDestinationSelected: (value) {
+              setState(() {
+                _index = value;
+              });
+            },
+            destinations: destinations,
           ),
-          NavigationDestination(icon: Icon(Icons.event_note), label: 'الخطة'),
-          NavigationDestination(
-            icon: Icon(Icons.quiz_outlined),
-            label: 'قيمني',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.account_balance),
-            label: 'البنك',
-          ),
-          NavigationDestination(icon: Icon(Icons.auto_graph), label: 'التأسيس'),
-          NavigationDestination(icon: Icon(Icons.settings), label: 'الإعدادات'),
-        ],
-      ),
+        );
+      },
     );
   }
 }

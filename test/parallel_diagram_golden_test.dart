@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:flutter_app/app/theme/app_theme.dart';
 import 'package:flutter_app/features/foundation/diagram/parallel_diagram_spec.dart';
 import 'package:flutter_app/features/foundation/presentation/widgets/parallel_diagram_view.dart';
 
@@ -45,29 +46,40 @@ void main() {
       tester.view.resetDevicePixelRatio();
     });
 
-    await tester.pumpWidget(
-      MaterialApp(
-        home: Scaffold(
-          body: Center(
-            child: SizedBox(
-              width: 360,
-              child: Card(
-                child: Padding(
-                  padding: const EdgeInsets.all(12),
-                  child: ParallelDiagramView(spec: spec, altAr: 'رسم توازي'),
+    Future<void> pumpWithTheme(ThemeData theme) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: theme,
+          home: Scaffold(
+            body: Center(
+              child: SizedBox(
+                width: 360,
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(12),
+                    child: ParallelDiagramView(spec: spec, altAr: 'رسم توازي'),
+                  ),
                 ),
               ),
             ),
           ),
         ),
-      ),
-    );
+      );
+      await tester.pumpAndSettle();
+    }
 
-    await tester.pumpAndSettle();
+    await pumpWithTheme(AppTheme.light());
 
     await expectLater(
       find.byType(MaterialApp),
       matchesGoldenFile('goldens/parallel_diagram.png'),
+    );
+
+    await pumpWithTheme(AppTheme.dark());
+
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('goldens/parallel_diagram_dark.png'),
     );
   });
 }

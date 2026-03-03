@@ -80,7 +80,7 @@ class _FoundationTabScreenState extends ConsumerState<FoundationTabScreen> {
         ),
         Transform.translate(
           offset: Offset(0, -tokens.firstCardLift),
-          child: Padding(
+          child: AppPageContent(
             padding: EdgeInsets.symmetric(horizontal: tokens.space4),
             child: Column(
               children: <Widget>[

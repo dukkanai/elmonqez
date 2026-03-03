@@ -190,7 +190,7 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
         ),
         Transform.translate(
           offset: Offset(0, -tokens.firstCardLift),
-          child: Padding(
+          child: AppPageContent(
             padding: EdgeInsets.symmetric(horizontal: tokens.space4),
             child: Column(
               children: <Widget>[
@@ -224,22 +224,25 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
                   ),
                 ],
                 SizedBox(height: tokens.space3),
-                _modeSelectorCard(context),
+                if (session != null) ...<Widget>[
+                  _sessionStatusCard(context, session),
+                  SizedBox(height: tokens.space3),
+                  if (question != null) _questionCard(context, session, question),
+                ],
+                if (session == null) ...<Widget>[
+                  _modeSelectorCard(context),
+                ],
                 if (_paused.isNotEmpty) ...<Widget>[
                   SizedBox(height: tokens.space3),
                   _pausedSessionsCard(context),
                 ],
-                if (session != null) ...<Widget>[
-                  SizedBox(height: tokens.space3),
-                  _sessionStatusCard(context, session),
-                ],
-                if (question != null && session != null) ...<Widget>[
-                  SizedBox(height: tokens.space3),
-                  _questionCard(context, session, question),
-                ],
                 if (_report != null) ...<Widget>[
                   SizedBox(height: tokens.space3),
                   _reportCard(context, _report!),
+                ],
+                if (session != null) ...<Widget>[
+                  SizedBox(height: tokens.space3),
+                  _modeSelectorCard(context),
                 ],
                 SizedBox(height: tokens.space3),
                 AppSurfaceCard(
@@ -443,41 +446,51 @@ class _BankTabScreenState extends ConsumerState<BankTabScreen> {
             ).textTheme.bodySmall?.copyWith(color: tokens.muted),
           ),
           SizedBox(height: tokens.space2),
-          ClipRRect(
-            borderRadius: BorderRadius.circular(tokens.radiusMd),
-            child: Image.asset(
-              question.imageAssetPath,
-              height: 220,
-              width: double.infinity,
-              fit: BoxFit.cover,
-              errorBuilder: (context, error, stackTrace) {
-                return Container(
-                  width: double.infinity,
-                  padding: const EdgeInsets.all(10),
-                  color: tokens.surface2,
-                  child: const Text('تعذر عرض صورة السؤال.'),
-                );
-              },
+          Container(
+            width: double.infinity,
+            padding: EdgeInsets.all(tokens.space2),
+            decoration: BoxDecoration(
+              color: tokens.surface2,
+              borderRadius: BorderRadius.circular(tokens.radiusMd),
+              border: Border.all(color: tokens.border),
+            ),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(tokens.radiusMd),
+              child: Image.asset(
+                question.imageAssetPath,
+                height: 220,
+                width: double.infinity,
+                fit: BoxFit.contain,
+                errorBuilder: (context, error, stackTrace) {
+                  return Container(
+                    width: double.infinity,
+                    padding: const EdgeInsets.all(10),
+                    color: tokens.surface2,
+                    child: const Text('تعذر عرض صورة السؤال.'),
+                  );
+                },
+              ),
             ),
           ),
           SizedBox(height: tokens.space3),
-          Wrap(
-            spacing: 8,
-            runSpacing: 8,
+          Column(
             children: <Widget>[
-              for (var i = 0; i < question.choices.length; i++)
-                ChoiceChip(
+              for (var i = 0; i < question.choices.length; i++) ...<Widget>[
+                AppAnswerOption(
                   label: ArabicMathText(
                     question.choices[i],
                     textAlign: TextAlign.center,
                   ),
                   selected: _selectedChoice == i,
-                  onSelected: (_) {
+                  onTap: () {
                     setState(() {
                       _selectedChoice = i;
                     });
                   },
                 ),
+                if (i != question.choices.length - 1)
+                  SizedBox(height: tokens.space2),
+              ],
             ],
           ),
           SizedBox(height: tokens.space3),

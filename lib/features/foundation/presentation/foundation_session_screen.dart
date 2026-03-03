@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../app/bootstrap/app_providers.dart';
+import '../../../app/theme/elmonqez_tokens.dart';
+import '../../../app/ui/app_primitives.dart';
 import '../../../core/text/arabic_math_text.dart';
 import '../diagram/foundation_diagram_extract.dart';
 import '../domain/foundation_engine_adapter.dart';
@@ -159,79 +161,104 @@ class _FoundationSessionScreenState
   Widget build(BuildContext context) {
     final item = _item;
     final diagram = extractFoundationDiagram(item?.params);
+    final tokens = context.tokens;
 
     return Scaffold(
       appBar: AppBar(title: const Text('جلسة تأسيس')),
       body: _busy
           ? const Center(child: CircularProgressIndicator())
-          : Padding(
-              padding: const EdgeInsets.all(16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    'التقدم: $_completed / $_target',
-                    style: Theme.of(context).textTheme.titleMedium,
-                  ),
-                  const SizedBox(height: 8),
-                  Text(
-                    'المحاولات: $_attempts • الصحيح: $_correct • الدقة: $_accuracy%',
-                  ),
-                  const SizedBox(height: 8),
-                  if (_error != null)
-                    Text(
-                      _error!,
-                      style: TextStyle(
-                        color: Theme.of(context).colorScheme.error,
-                      ),
-                    ),
-                  const SizedBox(height: 12),
-                  if (item == null)
-                    const Expanded(
-                      child: Center(child: Text('اكتملت الجلسة بنجاح.')),
-                    )
-                  else
-                    Expanded(
-                      child: ListView(
-                        children: [
-                          Card(
-                            child: Padding(
-                              padding: const EdgeInsets.all(12),
-                              child: ArabicMathText(
-                                item.promptAr,
-                                style: Theme.of(context).textTheme.titleLarge,
-                              ),
+          : ListView(
+              padding: EdgeInsets.fromLTRB(
+                tokens.space4,
+                tokens.space4,
+                tokens.space4,
+                tokens.space4,
+              ),
+              children: <Widget>[
+                AppPageContent(
+                  maxWidth: 920,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: <Widget>[
+                      AppSurfaceCard(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: <Widget>[
+                            Text(
+                              'التقدم: $_completed / $_target',
+                              style: Theme.of(context).textTheme.titleMedium,
                             ),
-                          ),
-                          if (diagram != null) ...[
-                            const SizedBox(height: 10),
-                            Card(
-                              child: Padding(
-                                padding: const EdgeInsets.all(8),
-                                child: ParallelDiagramView(
-                                  spec: diagram.spec,
-                                  altAr: diagram.altAr ?? 'رسم هندسي',
-                                ),
-                              ),
+                            SizedBox(height: tokens.space2),
+                            AppProgressBar(
+                              value: _target == 0
+                                  ? 0
+                                  : ((_completed / _target) * 100).round(),
+                            ),
+                            SizedBox(height: tokens.space2),
+                            Text(
+                              'المحاولات: $_attempts • الصحيح: $_correct • الدقة: $_accuracy%',
                             ),
                           ],
-                          const SizedBox(height: 12),
-                          for (var i = 0; i < item.choicesAr.length; i++)
-                            Padding(
-                              padding: const EdgeInsets.only(bottom: 8),
-                              child: FilledButton(
-                                onPressed: () => _answer(i),
-                                child: ArabicMathText(
-                                  item.choicesAr[i],
-                                  textAlign: TextAlign.center,
-                                ),
-                              ),
-                            ),
-                        ],
+                        ),
                       ),
-                    ),
-                ],
-              ),
+                      if (_error != null) ...<Widget>[
+                        SizedBox(height: tokens.space3),
+                        AppSurfaceCard(
+                          backgroundColor: tokens.stateWrongBg,
+                          borderColor: tokens.stateWrongFg.withValues(
+                            alpha: 0.35,
+                          ),
+                          child: Text(
+                            _error!,
+                            style: TextStyle(color: tokens.stateWrongFg),
+                          ),
+                        ),
+                      ],
+                      SizedBox(height: tokens.space3),
+                      if (item == null)
+                        AppSurfaceCard(
+                          child: Text(
+                            'اكتملت الجلسة بنجاح.',
+                            style: Theme.of(context).textTheme.titleMedium,
+                          ),
+                        )
+                      else ...<Widget>[
+                        AppSurfaceCard(
+                          child: ArabicMathText(
+                            item.promptAr,
+                            style: Theme.of(context).textTheme.titleLarge,
+                          ),
+                        ),
+                        if (diagram != null) ...<Widget>[
+                          SizedBox(height: tokens.space3),
+                          AppSurfaceCard(
+                            padding: EdgeInsets.all(tokens.space2),
+                            child: ParallelDiagramView(
+                              spec: diagram.spec,
+                              altAr: diagram.altAr ?? 'رسم هندسي',
+                            ),
+                          ),
+                        ],
+                        SizedBox(height: tokens.space3),
+                        for (var i = 0; i < item.choicesAr.length; i++) ...<
+                          Widget
+                        >[
+                          AppAnswerOption(
+                            label: ArabicMathText(
+                              item.choicesAr[i],
+                              textAlign: TextAlign.center,
+                            ),
+                            selected: false,
+                            onTap: () => _answer(i),
+                          ),
+                          if (i != item.choicesAr.length - 1)
+                            SizedBox(height: tokens.space2),
+                        ],
+                      ],
+                    ],
+                  ),
+                ),
+              ],
             ),
     );
   }

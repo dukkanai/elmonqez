@@ -21,7 +21,25 @@ void main() {
     test('isolates Arabic-Indic fraction runs with operators', () {
       const input = 'ناتج ٣⁄٤ + ١⁄٢ يساوي كم؟';
       final output = stabilizeMathRuns(input);
-      expect(output, contains('\u2066٣⁄٤\u2069 + \u2066١⁄٢\u2069'));
+      expect(output, contains('\u2066٣⁄٤ + ١⁄٢\u2069'));
+    });
+
+    test('isolates radical expressions with implicit multiplication', () {
+      const input = 'النتيجة ٢√٥ أو ١٦√٣ + ١٦ ط';
+      final output = stabilizeMathRuns(input);
+      expect(output, contains('\u2066٢√٥\u2069'));
+      expect(output, contains('\u2066١٦√٣ + ١٦ ط\u2069'));
+    });
+
+    test('isolates radical expressions with parentheses and exponents', () {
+      const input = 'تحقق من √(٣ أس ٢ + ٤ أس ٢) = ٥';
+      final output = stabilizeMathRuns(input);
+      expect(output, contains('\u2066√(٣ أس ٢ + ٤ أس ٢) = ٥\u2069'));
+    });
+
+    test('does not wrap an already isolated math run again', () {
+      const input = 'القيمة \u2066٢√٥\u2069 ثابتة';
+      expect(stabilizeMathRuns(input), input);
     });
   });
 }

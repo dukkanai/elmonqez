@@ -191,7 +191,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 ),
                 Transform.translate(
                   offset: Offset(0, -tokens.firstCardLift),
-                  child: Padding(
+                  child: AppPageContent(
                     padding: EdgeInsets.symmetric(horizontal: tokens.space4),
                     child: Column(
                       children: [

@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import '../../../../app/theme/elmonqez_tokens.dart';
 import '../../diagram/parallel_diagram_spec.dart';
 
 class ParallelDiagramView extends StatelessWidget {
@@ -22,6 +23,8 @@ class ParallelDiagramView extends StatelessWidget {
           builder: (context, constraints) {
             final scaleX = constraints.maxWidth / spec.width;
             final scaleY = constraints.maxHeight / spec.height;
+            final tokens = context.tokens;
+            final minScale = math.min(scaleX, scaleY);
             return Stack(
               fit: StackFit.expand,
               children: [
@@ -30,38 +33,18 @@ class ParallelDiagramView extends StatelessWidget {
                     spec: spec,
                     scaleX: scaleX,
                     scaleY: scaleY,
+                    minScale: minScale,
                     textStyle: Theme.of(context).textTheme.bodySmall,
+                    primaryColor: tokens.text,
+                    accentColor: tokens.primaryStrong,
                   ),
                 ),
-                ..._buildLabels(context, scaleX, scaleY),
               ],
             );
           },
         ),
       ),
     );
-  }
-
-  List<Widget> _buildLabels(BuildContext context, double sx, double sy) {
-    final out = <Widget>[];
-    for (final label in spec.textLabels) {
-      out.add(
-        Positioned(
-          left: label.x * sx - 24,
-          top: label.y * sy - 10,
-          child: IgnorePointer(
-            child: Text(
-              label.textAr,
-              style: Theme.of(
-                context,
-              ).textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w700),
-              textDirection: TextDirection.rtl,
-            ),
-          ),
-        ),
-      );
-    }
-    return out;
   }
 }
 
@@ -70,32 +53,40 @@ class _ParallelPainter extends CustomPainter {
     required this.spec,
     required this.scaleX,
     required this.scaleY,
+    required this.minScale,
     required this.textStyle,
+    required this.primaryColor,
+    required this.accentColor,
   });
 
   final ParallelDiagramSpec spec;
   final double scaleX;
   final double scaleY;
+  final double minScale;
   final TextStyle? textStyle;
+  final Color primaryColor;
+  final Color accentColor;
 
   @override
   void paint(Canvas canvas, Size size) {
     final points = <String, Offset>{
       for (final p in spec.points) p.id: Offset(p.x * scaleX, p.y * scaleY),
     };
+    final strokeWidth = minScale < 1 ? 1.6 : 2.0;
+    final dotRadius = minScale < 1 ? 2.6 : 3.2;
 
     final linePaint = Paint()
-      ..color = const Color(0xFF111111)
-      ..strokeWidth = 2
+      ..color = primaryColor
+      ..strokeWidth = strokeWidth
       ..strokeCap = StrokeCap.round
       ..style = PaintingStyle.stroke;
     final auxPaint = Paint()
-      ..color = const Color(0xFF0F766E)
-      ..strokeWidth = 2
+      ..color = accentColor
+      ..strokeWidth = strokeWidth
       ..strokeCap = StrokeCap.round
       ..style = PaintingStyle.stroke;
     final dotPaint = Paint()
-      ..color = const Color(0xFF111111)
+      ..color = primaryColor
       ..style = PaintingStyle.fill;
 
     for (final line in spec.lines) {
@@ -161,10 +152,18 @@ class _ParallelPainter extends CustomPainter {
       canvas.drawPath(path, auxPaint);
     }
 
+    for (final label in spec.textLabels) {
+      _drawText(
+        canvas,
+        label.textAr,
+        Offset(label.x * scaleX, label.y * scaleY),
+      );
+    }
+
     for (final point in spec.points) {
       final p = points[point.id];
       if (p == null) continue;
-      canvas.drawCircle(p, 3.2, dotPaint);
+      canvas.drawCircle(p, dotRadius, dotPaint);
       final label = point.labelAr;
       if (label != null && label.trim().isNotEmpty) {
         _drawText(canvas, label, Offset(p.dx + 10, p.dy - 10));
@@ -213,18 +212,20 @@ class _ParallelPainter extends CustomPainter {
   }
 
   void _drawText(Canvas canvas, String text, Offset anchor) {
+    final fontSize = ((textStyle?.fontSize ?? 12) * minScale.clamp(0.9, 1.15))
+        .clamp(10.0, 14.0);
     final painter = TextPainter(
       text: TextSpan(
         text: text,
         style:
             textStyle?.copyWith(
-              fontSize: (textStyle?.fontSize ?? 12),
+              fontSize: fontSize,
               fontWeight: FontWeight.w700,
-              color: const Color(0xFF111111),
+              color: primaryColor,
             ) ??
-            const TextStyle(
-              color: Color(0xFF111111),
-              fontSize: 12,
+            TextStyle(
+              color: primaryColor,
+              fontSize: fontSize,
               fontWeight: FontWeight.w700,
             ),
       ),
